@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-28T14:00:22Z",
-  "generated_at_local": "2026-11-28 22:00 (UTC+8)",
+  "generated_at": "2026-11-28T19:51:09Z",
+  "generated_at_local": "2026-11-29 03:51 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -119,6 +119,18 @@
           "final_price": 37.2,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/61fda2e598f865ba6e985830661b98f3167e4ccc/capsule_231x87.jpg?t=1793774936",
           "store_url": "https://store.steampowered.com/app/2909400/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "1142710",
+          "name": "全面战争：战锤3",
+          "discount_percent": 85,
+          "original_price": 298.0,
+          "final_price": 44.7,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142710/capsule_231x87.jpg?t=1795791045",
+          "store_url": "https://store.steampowered.com/app/1142710/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -357,10 +369,10 @@
           "discount_percent": 50,
           "original_price": 248.0,
           "final_price": 124.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1793610006",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1793610006",
           "store_url": "https://store.steampowered.com/app/4080220/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796320800,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -369,10 +381,10 @@
           "discount_percent": 50,
           "original_price": 298.0,
           "final_price": 149.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1795703859",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795703859",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796666400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -501,10 +513,10 @@
           "discount_percent": 25,
           "original_price": 298.0,
           "final_price": 223.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/c53fe3362cc3267a5d34aca3e796b90963e0e23f/header_alt_assets_6.jpg?t=1795104806",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/d0e851e9a3d316fb587984f22d81e6288b2f1485/capsule_231x87_alt_assets_6.jpg?t=1795104806",
           "store_url": "https://store.steampowered.com/app/2483190/",
-          "expires_at": 1796320800,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -515,18 +527,6 @@
           "final_price": 22.4,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5527800/4035626db4bbe9b8fb5140e6815c9d08665e67c9/capsule_231x87.jpg?t=1795785016",
           "store_url": "https://store.steampowered.com/app/5527800/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "4019220",
-          "name": "针影裁梦",
-          "discount_percent": 20,
-          "original_price": 59.0,
-          "final_price": 47.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/b2315a87fda958d35d59628bb23ddbe8191e9db1/capsule_231x87_schinese.jpg?t=1794041965",
-          "store_url": "https://store.steampowered.com/app/4019220/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -781,18 +781,6 @@
           "type": "app"
         },
         {
-          "id": "292030",
-          "name": "The Witcher 3: Wild Hunt — Remastered",
-          "discount_percent": 60,
-          "original_price": 49.99,
-          "final_price": 19.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/292030/18d06e8c33631b92a9727ac73cce3f4d81168ce8/capsule_231x87.jpg?t=1793900434",
-          "store_url": "https://store.steampowered.com/app/292030/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1817070",
           "name": "Marvel’s Spider-Man Remastered",
           "discount_percent": 60,
@@ -872,6 +860,18 @@
           "final_price": 24.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1144200/2f6ca7ad511531beb421122efb376141f068ebbb/capsule_231x87.jpg?t=1790846188",
           "store_url": "https://store.steampowered.com/app/1144200/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "374320",
+          "name": "DARK SOULS™ III",
+          "discount_percent": 50,
+          "original_price": 59.99,
+          "final_price": 29.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/capsule_231x87.jpg?t=1748630784",
+          "store_url": "https://store.steampowered.com/app/374320/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1110,10 +1110,10 @@
           "discount_percent": 15,
           "original_price": 69.99,
           "final_price": 59.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/50d218e79ead2650bc6b7360995cc8dd3fbe2c29/capsule_231x87.jpg?t=1794873974",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": 1796148000,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
