@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T08:16:16Z",
-  "generated_at_local": "2026-11-29 16:16 (UTC+8)",
+  "generated_at": "2026-11-29T14:02:20Z",
+  "generated_at_local": "2026-11-29 22:02 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,7 +13,7 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 47,
+      "count": 46,
       "items": [
         {
           "id": "1238840",
@@ -268,18 +268,6 @@
           "type": "app"
         },
         {
-          "id": "1412913",
-          "name": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-          "discount_percent": 65,
-          "original_price": 448.0,
-          "final_price": 156.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-          "store_url": "https://store.steampowered.com/bundle/1412913/",
-          "expires_at": 1796839200,
-          "source": "featured",
-          "type": "bundle"
-        },
-        {
           "id": "962130",
           "name": "Grounded",
           "discount_percent": 60,
@@ -297,10 +285,10 @@
           "discount_percent": 60,
           "original_price": 198.0,
           "final_price": 79.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1551360/capsule_231x87.jpg?t=1788546569",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1551360/header.jpg?t=1788546569",
           "store_url": "https://store.steampowered.com/app/1551360/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796320800,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -381,10 +369,10 @@
           "discount_percent": 50,
           "original_price": 298.0,
           "final_price": 149.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795703859",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1795703859",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": 1796666400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -484,18 +472,6 @@
           "type": "app"
         },
         {
-          "id": "1145350",
-          "name": "Hades II",
-          "discount_percent": 30,
-          "original_price": 108.0,
-          "final_price": 75.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1145350/10c9138570a8d7ac9144f601ab0f2ccbc820337e/capsule_231x87.jpg?t=1779901265",
-          "store_url": "https://store.steampowered.com/app/1145350/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1086940",
           "name": "博德之门3",
           "discount_percent": 30,
@@ -508,15 +484,27 @@
           "type": "app"
         },
         {
+          "id": "553850",
+          "name": "HELLDIVERS™ 绝地潜兵2",
+          "discount_percent": 25,
+          "original_price": 198.0,
+          "final_price": 148.5,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/0c2cc5fd31661f00aa661283137d1535af318c49/capsule_231x87_schinese.jpg?t=1793395133",
+          "store_url": "https://store.steampowered.com/app/553850/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "2483190",
           "name": "极限竞速：地平线 6",
           "discount_percent": 25,
           "original_price": 298.0,
           "final_price": 223.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/d0e851e9a3d316fb587984f22d81e6288b2f1485/capsule_231x87_alt_assets_6.jpg?t=1795104806",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/c53fe3362cc3267a5d34aca3e796b90963e0e23f/header_alt_assets_6.jpg?t=1795104806",
           "store_url": "https://store.steampowered.com/app/2483190/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796320800,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -649,18 +637,6 @@
           "type": "app"
         },
         {
-          "id": "306130",
-          "name": "The Elder Scrolls® Online",
-          "discount_percent": 75,
-          "original_price": 19.99,
-          "final_price": 4.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/306130/6fab2d1598b64e2b39ce9b5693e2fb96182af88f/capsule_231x87.jpg?t=1792607369",
-          "store_url": "https://store.steampowered.com/app/306130/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1361210",
           "name": "Warhammer 40,000: Darktide",
           "discount_percent": 75,
@@ -704,6 +680,18 @@
           "final_price": 14.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/35cf8a49a5e2038f45cb4829dc35c0bf26702ef9/capsule_231x87_alt_assets_15.jpg?t=1795711428",
           "store_url": "https://store.steampowered.com/app/2183900/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2124490",
+          "name": "SILENT HILL 2",
+          "discount_percent": 72,
+          "original_price": 69.99,
+          "final_price": 19.59,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_231x87.jpg?t=1744248682",
+          "store_url": "https://store.steampowered.com/app/2124490/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -764,18 +752,6 @@
           "final_price": 8.24,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/capsule_231x87.jpg?t=1791475448",
           "store_url": "https://store.steampowered.com/app/632360/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1151340",
-          "name": "Fallout 76",
-          "discount_percent": 67,
-          "original_price": 59.99,
-          "final_price": 19.79,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151340/5ff8cf414a0d102dbc2024613d7f5bd27c6609db/capsule_231x87.jpg?t=1791379859",
-          "store_url": "https://store.steampowered.com/app/1151340/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -922,6 +898,18 @@
           "store_url": "https://store.steampowered.com/app/2138330/",
           "expires_at": 1796950800,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "1401590",
+          "name": "Disney Dreamlight Valley",
+          "discount_percent": 40,
+          "original_price": 39.99,
+          "final_price": 23.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1401590/3123208e8eb330678e8d14314447758ded91cd0b/capsule_231x87_alt_assets_11.jpg?t=1795532345",
+          "store_url": "https://store.steampowered.com/app/1401590/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1074,10 +1062,10 @@
           "discount_percent": 20,
           "original_price": 59.99,
           "final_price": 47.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1795526138",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/13ac6002a7cd1c867f8bf2f650101fe9d91ce4f9/capsule_231x87.jpg?t=1795526138",
           "store_url": "https://store.steampowered.com/app/4078430/",
-          "expires_at": 1796839200,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1086,10 +1074,10 @@
           "discount_percent": 20,
           "original_price": 69.99,
           "final_price": 55.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/9fef3b5648defc30432d4b3221296350354b8742/capsule_231x87.jpg?t=1795743151",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1795743151",
           "store_url": "https://store.steampowered.com/app/3321460/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796025600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1110,10 +1098,10 @@
           "discount_percent": 15,
           "original_price": 69.99,
           "final_price": 59.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/50d218e79ead2650bc6b7360995cc8dd3fbe2c29/capsule_231x87.jpg?t=1794873974",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": 1796148000,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
