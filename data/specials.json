@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-29T19:53:29Z",
-  "generated_at_local": "2026-11-30 03:53 (UTC+8)",
+  "generated_at": "2026-11-30T02:23:15Z",
+  "generated_at_local": "2026-11-30 10:23 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,7 +13,7 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 48,
+      "count": 47,
       "items": [
         {
           "id": "1238840",
@@ -220,18 +220,6 @@
           "type": "app"
         },
         {
-          "id": "281990",
-          "name": "Stellaris",
-          "discount_percent": 70,
-          "original_price": 198.0,
-          "final_price": 59.4,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281990/9a96200a6597d2d520db119ac2f50926e5c17b42/capsule_231x87_alt_assets_15_schinese.jpg?t=1795768358",
-          "store_url": "https://store.steampowered.com/app/281990/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1091500",
           "name": "赛博朋克 2077",
           "discount_percent": 70,
@@ -301,18 +289,6 @@
           "store_url": "https://store.steampowered.com/app/1551360/",
           "expires_at": null,
           "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "32470",
-          "name": "《赛博朋克 2077：终极版》",
-          "discount_percent": 60,
-          "original_price": 447.0,
-          "final_price": 164.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/d27752ef0c3c2eafe700bc2c8b8fcc17aa7a6828/header_ratio_schinese.jpg?t=1746520128",
-          "store_url": "https://store.steampowered.com/app/32470/",
-          "expires_at": null,
-          "source": "featured",
           "type": "app"
         },
         {
@@ -508,6 +484,18 @@
           "type": "app"
         },
         {
+          "id": "553850",
+          "name": "HELLDIVERS™ 绝地潜兵2",
+          "discount_percent": 25,
+          "original_price": 198.0,
+          "final_price": 148.5,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/0c2cc5fd31661f00aa661283137d1535af318c49/capsule_231x87_schinese.jpg?t=1793395133",
+          "store_url": "https://store.steampowered.com/app/553850/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "2483190",
           "name": "极限竞速：地平线 6",
           "discount_percent": 25,
@@ -644,18 +632,6 @@
           "final_price": 8.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142710/capsule_231x87.jpg?t=1795791045",
           "store_url": "https://store.steampowered.com/app/1142710/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1462040",
-          "name": "FINAL FANTASY VII REMAKE INTERGRADE",
-          "discount_percent": 82,
-          "original_price": 39.99,
-          "final_price": 7.19,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/ec805ec87558eb40c712c7cca4eabc2e83cb57f7/capsule_231x87.jpg?t=1789446715",
-          "store_url": "https://store.steampowered.com/app/1462040/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -901,6 +877,18 @@
           "type": "app"
         },
         {
+          "id": "4032350",
+          "name": "EA SPORTS™ College Football 27",
+          "discount_percent": 50,
+          "original_price": 69.99,
+          "final_price": 34.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4032350/9f4204508665c21b654877ee8fced0952cf67631/capsule_231x87.jpg?t=1790875781",
+          "store_url": "https://store.steampowered.com/app/4032350/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3940610",
           "name": "EA SPORTS™ Madden NFL 27",
           "discount_percent": 50,
@@ -944,18 +932,6 @@
           "final_price": 29.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/1988bcdc421d71cbe4c8c07940967e7a0cd752be/capsule_231x87.jpg?t=1763484567",
           "store_url": "https://store.steampowered.com/app/2001120/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2623190",
-          "name": "The Elder Scrolls IV: Oblivion Remastered",
-          "discount_percent": 40,
-          "original_price": 49.99,
-          "final_price": 29.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2623190/4efc3257aabd776d4624da40146fb021d1ef5b38/capsule_231x87.jpg?t=1786648304",
-          "store_url": "https://store.steampowered.com/app/2623190/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1028,6 +1004,18 @@
           "final_price": 52.49,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/d0e851e9a3d316fb587984f22d81e6288b2f1485/capsule_231x87_alt_assets_6.jpg?t=1795104806",
           "store_url": "https://store.steampowered.com/app/2483190/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "5472080",
+          "name": "SHRED A BILLION",
+          "discount_percent": 20,
+          "original_price": 6.99,
+          "final_price": 5.59,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5472080/4241e6a58cf5461b96f9ed399e661fa16391d0fa/capsule_231x87.jpg?t=1795992769",
+          "store_url": "https://store.steampowered.com/app/5472080/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1122,10 +1110,10 @@
           "discount_percent": 15,
           "original_price": 69.99,
           "final_price": 59.49,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/50d218e79ead2650bc6b7360995cc8dd3fbe2c29/capsule_231x87.jpg?t=1794873974",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796148000,
+          "source": "featured",
           "type": "app"
         },
         {
