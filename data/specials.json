@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T03:13:15Z",
-  "generated_at_local": "2026-12-01 11:13 (UTC+8)",
+  "generated_at": "2026-12-01T09:36:43Z",
+  "generated_at_local": "2026-12-01 17:36 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,7 +13,7 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 48,
+      "count": 46,
       "items": [
         {
           "id": "1238840",
@@ -244,18 +244,6 @@
           "type": "app"
         },
         {
-          "id": "1412913",
-          "name": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-          "discount_percent": 65,
-          "original_price": 448.0,
-          "final_price": 156.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-          "store_url": "https://store.steampowered.com/bundle/1412913/",
-          "expires_at": 1796839200,
-          "source": "featured",
-          "type": "bundle"
-        },
-        {
           "id": "962130",
           "name": "Grounded",
           "discount_percent": 60,
@@ -277,18 +265,6 @@
           "store_url": "https://store.steampowered.com/app/1551360/",
           "expires_at": null,
           "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "32470",
-          "name": "《赛博朋克 2077：终极版》",
-          "discount_percent": 60,
-          "original_price": 447.0,
-          "final_price": 164.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/d27752ef0c3c2eafe700bc2c8b8fcc17aa7a6828/header_ratio_schinese.jpg?t=1746520128",
-          "store_url": "https://store.steampowered.com/app/32470/",
-          "expires_at": null,
-          "source": "featured",
           "type": "app"
         },
         {
@@ -357,10 +333,10 @@
           "discount_percent": 50,
           "original_price": 298.0,
           "final_price": 149.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1795703859",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1795703859",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": 1796666400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -484,6 +460,18 @@
           "type": "app"
         },
         {
+          "id": "1874880",
+          "name": "武装突袭 重铸者",
+          "discount_percent": 30,
+          "original_price": 149.0,
+          "final_price": 104.3,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1874880/header.jpg?t=1793882747",
+          "store_url": "https://store.steampowered.com/app/1874880/",
+          "expires_at": 1796396400,
+          "source": "featured",
+          "type": "app"
+        },
+        {
           "id": "553850",
           "name": "HELLDIVERS™ 绝地潜兵2",
           "discount_percent": 25,
@@ -501,10 +489,10 @@
           "discount_percent": 25,
           "original_price": 298.0,
           "final_price": 223.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/d0e851e9a3d316fb587984f22d81e6288b2f1485/capsule_231x87_alt_assets_6.jpg?t=1795104806",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/c53fe3362cc3267a5d34aca3e796b90963e0e23f/header_alt_assets_6.jpg?t=1795104806",
           "store_url": "https://store.steampowered.com/app/2483190/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796320800,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -515,18 +503,6 @@
           "final_price": 22.4,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5527800/4035626db4bbe9b8fb5140e6815c9d08665e67c9/capsule_231x87.jpg?t=1796064209",
           "store_url": "https://store.steampowered.com/app/5527800/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "4019220",
-          "name": "针影裁梦",
-          "discount_percent": 20,
-          "original_price": 59.0,
-          "final_price": 47.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/b2315a87fda958d35d59628bb23ddbe8191e9db1/capsule_231x87_schinese.jpg?t=1794041965",
-          "store_url": "https://store.steampowered.com/app/4019220/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -561,10 +537,10 @@
           "discount_percent": 15,
           "original_price": 298.0,
           "final_price": 253.3,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/7b6bd5b490991f24d46bd4a9542a0656a60a70a2/capsule_231x87_schinese.jpg?t=1794873974",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/79d905167ca63114aea0e52cf12111c3c3f5b81e/header_schinese.jpg?t=1794873974",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796148000,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -598,7 +574,7 @@
       "label": "美国区",
       "currency": "USD",
       "symbol": "$",
-      "count": 46,
+      "count": 47,
       "items": [
         {
           "id": "990080",
@@ -613,27 +589,15 @@
           "type": "app"
         },
         {
-          "id": "518790",
-          "name": "theHunter: Call of the Wild™",
-          "discount_percent": 85,
-          "original_price": 19.99,
-          "final_price": 2.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/e3cfdc7d56d1ee6f809b0a1f11ce51fc15308500/capsule_231x87_alt_assets_11.jpg?t=1796044028",
-          "store_url": "https://store.steampowered.com/app/518790/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2909400",
           "name": "FINAL FANTASY VII REBIRTH",
           "discount_percent": 85,
           "original_price": 49.99,
           "final_price": 7.49,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/61fda2e598f865ba6e985830661b98f3167e4ccc/capsule_231x87.jpg?t=1793774936",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
           "store_url": "https://store.steampowered.com/app/2909400/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796234400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -642,10 +606,10 @@
           "discount_percent": 82,
           "original_price": 39.99,
           "final_price": 7.19,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/ec805ec87558eb40c712c7cca4eabc2e83cb57f7/capsule_231x87.jpg?t=1789446715",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1789446715",
           "store_url": "https://store.steampowered.com/app/1462040/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796234400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -666,10 +630,10 @@
           "discount_percent": 75,
           "original_price": 59.99,
           "final_price": 14.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/311210/header.jpg?t=1780963650",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/capsule_231x87.jpg?t=1780963650",
           "store_url": "https://store.steampowered.com/app/311210/",
-          "expires_at": 1796148000,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -781,6 +745,18 @@
           "type": "app"
         },
         {
+          "id": "32470",
+          "name": "Cyberpunk 2077: Ultimate Edition",
+          "discount_percent": 60,
+          "original_price": 89.98,
+          "final_price": 33.1,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/67f4f047da1935d1efe1c4a4697011951be5b534/header_ratio.jpg?t=1746520128",
+          "store_url": "https://store.steampowered.com/app/32470/",
+          "expires_at": null,
+          "source": "featured",
+          "type": "app"
+        },
+        {
           "id": "3240220",
           "name": "Grand Theft Auto V Enhanced",
           "discount_percent": 56,
@@ -812,6 +788,18 @@
           "final_price": 19.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1808500/542a243d39bd7ed791359be9e96c82f419b81475/capsule_231x87.jpg?t=1795511323",
           "store_url": "https://store.steampowered.com/app/1808500/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "374320",
+          "name": "DARK SOULS™ III",
+          "discount_percent": 50,
+          "original_price": 59.99,
+          "final_price": 29.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/capsule_231x87.jpg?t=1748630784",
+          "store_url": "https://store.steampowered.com/app/374320/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -860,18 +848,6 @@
           "final_price": 34.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1793610006",
           "store_url": "https://store.steampowered.com/app/4080220/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "4032350",
-          "name": "EA SPORTS™ College Football 27",
-          "discount_percent": 50,
-          "original_price": 69.99,
-          "final_price": 34.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4032350/9f4204508665c21b654877ee8fced0952cf67631/capsule_231x87.jpg?t=1790875781",
-          "store_url": "https://store.steampowered.com/app/4032350/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -956,6 +932,18 @@
           "final_price": 40.19,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/379bd114fe5c23850555d1eb67fa8ac996bf702b/capsule_231x87.jpg?t=1763569811",
           "store_url": "https://store.steampowered.com/app/2651280/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "3489700",
+          "name": "Stellar Blade™",
+          "discount_percent": 33,
+          "original_price": 59.99,
+          "final_price": 40.19,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3489700/75914656cad450124a18fef914c5a5f4866ffb67/capsule_231x87.jpg?t=1776466244",
+          "store_url": "https://store.steampowered.com/app/3489700/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1086,10 +1074,10 @@
           "discount_percent": 20,
           "original_price": 59.99,
           "final_price": 47.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1795526138",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/13ac6002a7cd1c867f8bf2f650101fe9d91ce4f9/capsule_231x87.jpg?t=1795526138",
           "store_url": "https://store.steampowered.com/app/4078430/",
-          "expires_at": 1796839200,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1098,7 +1086,7 @@
           "discount_percent": 20,
           "original_price": 69.99,
           "final_price": 55.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3751260/9f27869ccdf38981edd24a8b91c5915aefacba4e/capsule_231x87_alt_assets_1.jpg?t=1795190297",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3751260/512cea7b8d6470681fc081ab933290bf14a8f956/capsule_231x87.jpg?t=1795190297",
           "store_url": "https://store.steampowered.com/app/3751260/",
           "expires_at": null,
           "source": "deep",
@@ -1110,10 +1098,10 @@
           "discount_percent": 15,
           "original_price": 69.99,
           "final_price": 59.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1794873974",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/50d218e79ead2650bc6b7360995cc8dd3fbe2c29/capsule_231x87.jpg?t=1794873974",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": 1796148000,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
