@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-02T09:34:05Z",
-  "generated_at_local": "2026-12-02 17:34 (UTC+8)",
+  "generated_at": "2026-12-02T15:16:21Z",
+  "generated_at_local": "2026-12-02 23:16 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -64,18 +64,6 @@
           "type": "app"
         },
         {
-          "id": "289070",
-          "name": "Sid Meier’s Civilization® VI",
-          "discount_percent": 90,
-          "original_price": 220.0,
-          "final_price": 22.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/289070/capsule_231x87.jpg?t=1792718069",
-          "store_url": "https://store.steampowered.com/app/289070/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "990080",
           "name": "霍格沃茨之遗",
           "discount_percent": 90,
@@ -131,18 +119,6 @@
           "final_price": 35.64,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/ec805ec87558eb40c712c7cca4eabc2e83cb57f7/capsule_231x87.jpg?t=1789446715",
           "store_url": "https://store.steampowered.com/app/1462040/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1289670",
-          "name": "EA Play",
-          "discount_percent": 80,
-          "original_price": 38.0,
-          "final_price": 7.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1289670/a942121d6596c400553f7e875f2d1d61f0e264ae/capsule_231x87.jpg?t=1795103973",
-          "store_url": "https://store.steampowered.com/app/1289670/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -364,6 +340,18 @@
           "type": "app"
         },
         {
+          "id": "602960",
+          "name": "Barotrauma 潜渊症",
+          "discount_percent": 50,
+          "original_price": 130.0,
+          "final_price": 65.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/602960/2d7a0b1a312df99e96f4e065750235dedd5deadd/capsule_231x87_alt_assets_23_schinese.jpg?t=1796221614",
+          "store_url": "https://store.steampowered.com/app/602960/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "4080220",
           "name": "EA SPORTS FC™ 27",
           "discount_percent": 50,
@@ -405,10 +393,10 @@
           "discount_percent": 40,
           "original_price": 149.0,
           "final_price": 89.4,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/d0d6f4824d0e819f68d46000e83fb9391d56d4b1/header_schinese.jpg?t=1794474915",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/81d31c2f205f707d6767d0a87fe363e8c33dd525/capsule_231x87_schinese.jpg?t=1794474915",
           "store_url": "https://store.steampowered.com/app/2138330/",
-          "expires_at": 1796950800,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -424,15 +412,27 @@
           "type": "app"
         },
         {
+          "id": "881020",
+          "name": "Granblue Fantasy: Relink",
+          "discount_percent": 35,
+          "original_price": 258.0,
+          "final_price": 167.7,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/881020/6c0fd615d362313d08d76e530ceb72265bbade2f/capsule_231x87.jpg?t=1792403376",
+          "store_url": "https://store.steampowered.com/app/881020/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1647220",
           "name": "隐藏真探",
           "discount_percent": 25,
           "original_price": 72.0,
           "final_price": 54.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647220/b6fa4d3e6df2d898255641aa983efe74462eabb0/capsule_231x87_schinese.jpg?t=1796199257",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1647220/924e72565c1a6d2fa0317f75c26c305f9dce6c01/header_schinese.jpg?t=1796199257",
           "store_url": "https://store.steampowered.com/app/1647220/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797357615,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -441,10 +441,10 @@
           "discount_percent": 25,
           "original_price": 298.0,
           "final_price": 223.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/c53fe3362cc3267a5d34aca3e796b90963e0e23f/header_alt_assets_6.jpg?t=1795104806",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/d0e851e9a3d316fb587984f22d81e6288b2f1485/capsule_231x87_alt_assets_6.jpg?t=1795104806",
           "store_url": "https://store.steampowered.com/app/2483190/",
-          "expires_at": 1796320800,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -460,13 +460,13 @@
           "type": "app"
         },
         {
-          "id": "4019220",
-          "name": "针影裁梦",
+          "id": "5279840",
+          "name": "SCRAPSCRAP",
           "discount_percent": 20,
-          "original_price": 59.0,
-          "final_price": 47.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/b2315a87fda958d35d59628bb23ddbe8191e9db1/capsule_231x87_schinese.jpg?t=1794041965",
-          "store_url": "https://store.steampowered.com/app/4019220/",
+          "original_price": 28.0,
+          "final_price": 22.4,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/110fb9ac70aedd95c09aff7901290485034aac33/capsule_231x87.jpg?t=1796141133",
+          "store_url": "https://store.steampowered.com/app/5279840/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -496,24 +496,12 @@
           "type": "app"
         },
         {
-          "id": "3891160",
-          "name": "恸哭幽光／CRYMELIGHT",
-          "discount_percent": 20,
-          "original_price": 144.0,
-          "final_price": 115.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3891160/a8bc0cc065dd4a112cf90c23ad972156ac053212/capsule_231x87.jpg?t=1796193178",
-          "store_url": "https://store.steampowered.com/app/3891160/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3161310",
           "name": "Hela：鼠鼠奇旅",
           "discount_percent": 15,
           "original_price": 88.0,
           "final_price": 74.8,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg?t=1796185061",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg?t=1796224442",
           "store_url": "https://store.steampowered.com/app/3161310/",
           "expires_at": null,
           "source": "deep",
@@ -541,6 +529,18 @@
           "store_url": "https://store.steampowered.com/app/4742120/",
           "expires_at": null,
           "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "3714450",
+          "name": "潜渊症 Barotrauma：港以为家扩展包",
+          "discount_percent": 10,
+          "original_price": 77.0,
+          "final_price": 69.3,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3714450/f360c2fb38b5263fdec8dc629bd576476ebe9e52/header_schinese.jpg?t=1796219297",
+          "store_url": "https://store.steampowered.com/app/3714450/",
+          "expires_at": 1797444014,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -613,27 +613,15 @@
           "type": "app"
         },
         {
-          "id": "1289670",
-          "name": "EA Play",
-          "discount_percent": 83,
-          "original_price": 5.99,
-          "final_price": 0.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1289670/a942121d6596c400553f7e875f2d1d61f0e264ae/capsule_231x87.jpg?t=1795103973",
-          "store_url": "https://store.steampowered.com/app/1289670/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1462040",
           "name": "FINAL FANTASY VII REMAKE INTERGRADE",
           "discount_percent": 82,
           "original_price": 39.99,
           "final_price": 7.19,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1462040/67aebedbdfc261278fc5e3cd45b519212ac0555a/header.jpg?t=1789446715",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1462040/ec805ec87558eb40c712c7cca4eabc2e83cb57f7/capsule_231x87.jpg?t=1789446715",
           "store_url": "https://store.steampowered.com/app/1462040/",
-          "expires_at": 1796234400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -805,6 +793,18 @@
           "type": "app"
         },
         {
+          "id": "602960",
+          "name": "Barotrauma",
+          "discount_percent": 50,
+          "original_price": 34.99,
+          "final_price": 17.49,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/602960/ab260d19b22c06a036d3c8ae7a82c1850e0b610e/capsule_231x87_alt_assets_23.jpg?t=1796221614",
+          "store_url": "https://store.steampowered.com/app/602960/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1808500",
           "name": "ARC Raiders",
           "discount_percent": 50,
@@ -920,18 +920,6 @@
           "final_price": 29.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/1988bcdc421d71cbe4c8c07940967e7a0cd752be/capsule_231x87.jpg?t=1763484567",
           "store_url": "https://store.steampowered.com/app/2001120/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2124120",
-          "name": "SULFUR",
-          "discount_percent": 33,
-          "original_price": 34.98,
-          "final_price": 23.38,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124120/a2a718d4b0bf2f4b7eb00c9936b098df243de4f2/capsule_231x87_alt_assets_10.jpg?t=1795864392",
-          "store_url": "https://store.steampowered.com/app/2124120/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1062,7 +1050,7 @@
           "discount_percent": 15,
           "original_price": 29.99,
           "final_price": 25.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796185061",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796217270",
           "store_url": "https://store.steampowered.com/app/3161310/",
           "expires_at": 1797357602,
           "source": "featured",
@@ -1102,6 +1090,18 @@
           "store_url": "https://store.steampowered.com/app/3224600/",
           "expires_at": null,
           "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "3714450",
+          "name": "Barotrauma - Home & Harbor Expansion",
+          "discount_percent": 10,
+          "original_price": 19.99,
+          "final_price": 17.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3714450/39e330d72bb387d55dbabfff54fb7ee5241382f0/header.jpg?t=1796219297",
+          "store_url": "https://store.steampowered.com/app/3714450/",
+          "expires_at": 1797444014,
+          "source": "featured",
           "type": "app"
         },
         {
