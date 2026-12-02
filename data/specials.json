@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-01T21:02:53Z",
-  "generated_at_local": "2026-12-02 05:02 (UTC+8)",
+  "generated_at": "2026-12-02T03:21:26Z",
+  "generated_at_local": "2026-12-02 11:21 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,7 +13,7 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 46,
+      "count": 47,
       "items": [
         {
           "id": "1238840",
@@ -304,6 +304,18 @@
           "type": "app"
         },
         {
+          "id": "1412913",
+          "name": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
+          "discount_percent": 65,
+          "original_price": 448.0,
+          "final_price": 156.8,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
+          "store_url": "https://store.steampowered.com/bundle/1412913/",
+          "expires_at": 1796839200,
+          "source": "featured",
+          "type": "bundle"
+        },
+        {
           "id": "962130",
           "name": "Grounded",
           "discount_percent": 60,
@@ -424,13 +436,13 @@
           "type": "app"
         },
         {
-          "id": "1874880",
-          "name": "武装突袭 重铸者",
-          "discount_percent": 30,
-          "original_price": 149.0,
-          "final_price": 104.3,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1874880/capsule_231x87.jpg?t=1793882747",
-          "store_url": "https://store.steampowered.com/app/1874880/",
+          "id": "881020",
+          "name": "Granblue Fantasy: Relink",
+          "discount_percent": 35,
+          "original_price": 258.0,
+          "final_price": 167.7,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/881020/6c0fd615d362313d08d76e530ceb72265bbade2f/capsule_231x87.jpg?t=1792403376",
+          "store_url": "https://store.steampowered.com/app/881020/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -441,10 +453,10 @@
           "discount_percent": 25,
           "original_price": 298.0,
           "final_price": 223.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/c53fe3362cc3267a5d34aca3e796b90963e0e23f/header_alt_assets_6.jpg?t=1795104806",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/d0e851e9a3d316fb587984f22d81e6288b2f1485/capsule_231x87_alt_assets_6.jpg?t=1795104806",
           "store_url": "https://store.steampowered.com/app/2483190/",
-          "expires_at": 1796320800,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -455,18 +467,6 @@
           "final_price": 22.4,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5527800/4035626db4bbe9b8fb5140e6815c9d08665e67c9/capsule_231x87.jpg?t=1796064209",
           "store_url": "https://store.steampowered.com/app/5527800/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "4253570",
-          "name": "拾光修复",
-          "discount_percent": 20,
-          "original_price": 36.0,
-          "final_price": 28.8,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4253570/ae28480f4d55fc2a297dc77936a2bdc02d2e0e73/capsule_231x87_alt_assets_1.jpg?t=1795802478",
-          "store_url": "https://store.steampowered.com/app/4253570/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -529,6 +529,18 @@
           "store_url": "https://store.steampowered.com/app/3161310/",
           "expires_at": 1797357602,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "5460910",
+          "name": "Mayday Airways",
+          "discount_percent": 10,
+          "original_price": 36.67,
+          "final_price": 33.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5460910/5cc25914bf847bca9280caf44619415a50e6bcf0/capsule_231x87.jpg?t=1796129758",
+          "store_url": "https://store.steampowered.com/app/5460910/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -606,10 +618,10 @@
           "discount_percent": 85,
           "original_price": 49.99,
           "final_price": 7.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2909400/64a1006a85342c7d3e4b1e1b8e562fee2dc86578/header.jpg?t=1793774936",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2909400/61fda2e598f865ba6e985830661b98f3167e4ccc/capsule_231x87.jpg?t=1793774936",
           "store_url": "https://store.steampowered.com/app/2909400/",
-          "expires_at": 1796234400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1009,30 +1021,6 @@
           "type": "app"
         },
         {
-          "id": "4653750",
-          "name": "The Brave Few",
-          "discount_percent": 20,
-          "original_price": 24.99,
-          "final_price": 19.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4653750/72b42292950471ceefa23c218b0744dd87f81128/capsule_231x87.jpg?t=1796052452",
-          "store_url": "https://store.steampowered.com/app/4653750/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2661300",
-          "name": "Grounded 2",
-          "discount_percent": 20,
-          "original_price": 29.99,
-          "final_price": 23.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2661300/75319f2fdb61134e51d37337a1beb610f05225a3/capsule_231x87.jpg?t=1792539149",
-          "store_url": "https://store.steampowered.com/app/2661300/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "294100",
           "name": "RimWorld",
           "discount_percent": 20,
@@ -1062,10 +1050,10 @@
           "discount_percent": 20,
           "original_price": 59.99,
           "final_price": 47.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/13ac6002a7cd1c867f8bf2f650101fe9d91ce4f9/capsule_231x87.jpg?t=1795526138",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/97215eb609882139ce6a28419116be23fcf5ac86/header.jpg?t=1795526138",
           "store_url": "https://store.steampowered.com/app/4078430/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796839200,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1090,6 +1078,30 @@
           "store_url": "https://store.steampowered.com/app/3161310/",
           "expires_at": 1797357602,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "4742120",
+          "name": "Kingdom Two Crowns: Pharaoh Lands",
+          "discount_percent": 10,
+          "original_price": 8.99,
+          "final_price": 8.09,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4742120/8466661239ad0b917b0f3eaec76fae725405465c/capsule_231x87.jpg?t=1796137558",
+          "store_url": "https://store.steampowered.com/app/4742120/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2849750",
+          "name": "KILLDOZER SIMULATOR",
+          "discount_percent": 10,
+          "original_price": 9.99,
+          "final_price": 8.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2849750/facc108db6f82238d5e4b30beb723c4daea64979/capsule_231x87.jpg?t=1796145890",
+          "store_url": "https://store.steampowered.com/app/2849750/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
