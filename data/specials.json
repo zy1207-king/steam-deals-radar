@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-03T09:42:55Z",
-  "generated_at_local": "2026-12-03 17:42 (UTC+8)",
+  "generated_at": "2026-12-03T15:25:21Z",
+  "generated_at_local": "2026-12-03 23:25 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -124,6 +124,18 @@
           "type": "app"
         },
         {
+          "id": "1222700",
+          "name": "A Way Out",
+          "discount_percent": 80,
+          "original_price": 158.0,
+          "final_price": 31.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222700/capsule_231x87.jpg?t=1777323433",
+          "store_url": "https://store.steampowered.com/app/1222700/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1426210",
           "name": "双人成行",
           "discount_percent": 80,
@@ -133,6 +145,18 @@
           "store_url": "https://store.steampowered.com/app/1426210/",
           "expires_at": 1796320800,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "668580",
+          "name": "原子之心",
+          "discount_percent": 80,
+          "original_price": 239.0,
+          "final_price": 47.8,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/668580/capsule_231x87.jpg?t=1786632138",
+          "store_url": "https://store.steampowered.com/app/668580/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -328,18 +352,6 @@
           "type": "app"
         },
         {
-          "id": "374320",
-          "name": "DARK SOULS™ III",
-          "discount_percent": 50,
-          "original_price": 268.0,
-          "final_price": 134.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/capsule_231x87.jpg?t=1748630784",
-          "store_url": "https://store.steampowered.com/app/374320/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3768760",
           "name": "007 初露锋芒",
           "discount_percent": 50,
@@ -347,18 +359,6 @@
           "final_price": 149.0,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1796125511",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1285190",
-          "name": "无主之地®4",
-          "discount_percent": 50,
-          "original_price": 428.0,
-          "final_price": 214.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285190/7f4b1a9cbe01d19fdcbf10ef5dce492098ef0ba8/capsule_231x87.jpg?t=1795638417",
-          "store_url": "https://store.steampowered.com/app/1285190/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -412,6 +412,18 @@
           "type": "app"
         },
         {
+          "id": "739630",
+          "name": "Phasmophobia 恐鬼症",
+          "discount_percent": 30,
+          "original_price": 68.0,
+          "final_price": 47.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/739630/ba9a76830cdff3b99ea8e83a440f245beae5b513/capsule_231x87_alt_assets_14.jpg?t=1795522435",
+          "store_url": "https://store.steampowered.com/app/739630/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1647220",
           "name": "隐藏真探",
           "discount_percent": 25,
@@ -436,18 +448,6 @@
           "type": "app"
         },
         {
-          "id": "5527800",
-          "name": "No Asteroids",
-          "discount_percent": 20,
-          "original_price": 28.0,
-          "final_price": 22.4,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5527800/4035626db4bbe9b8fb5140e6815c9d08665e67c9/capsule_231x87.jpg?t=1796064209",
-          "store_url": "https://store.steampowered.com/app/5527800/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "5279840",
           "name": "SCRAPSCRAP",
           "discount_percent": 20,
@@ -465,7 +465,7 @@
           "discount_percent": 20,
           "original_price": 59.0,
           "final_price": 47.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/b2315a87fda958d35d59628bb23ddbe8191e9db1/capsule_231x87_schinese.jpg?t=1794041965",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/b2315a87fda958d35d59628bb23ddbe8191e9db1/capsule_231x87_schinese.jpg?t=1796307568",
           "store_url": "https://store.steampowered.com/app/4019220/",
           "expires_at": null,
           "source": "deep",
@@ -484,12 +484,24 @@
           "type": "app"
         },
         {
+          "id": "5575420",
+          "name": "Put Out The Sun",
+          "discount_percent": 15,
+          "original_price": 36.0,
+          "final_price": 30.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5575420/0ba65e3c462707e2e7abf83004f70fdafd279919/capsule_231x87.jpg?t=1796260997",
+          "store_url": "https://store.steampowered.com/app/5575420/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3161310",
           "name": "Hela：鼠鼠奇旅",
           "discount_percent": 15,
           "original_price": 88.0,
           "final_price": 74.8,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg?t=1796224442",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg?t=1796310992",
           "store_url": "https://store.steampowered.com/app/3161310/",
           "expires_at": null,
           "source": "deep",
@@ -508,18 +520,6 @@
           "type": "app"
         },
         {
-          "id": "4742120",
-          "name": "王国：两位君主 - 法老之地",
-          "discount_percent": 10,
-          "original_price": 39.0,
-          "final_price": 35.1,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4742120/d3c4cf4a0df0c6c23a16b1ede0c50bc01eaee6e7/capsule_231x87_schinese.jpg?t=1796137558",
-          "store_url": "https://store.steampowered.com/app/4742120/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3714450",
           "name": "潜渊症 Barotrauma：港以为家扩展包",
           "discount_percent": 10,
@@ -532,13 +532,13 @@
           "type": "app"
         },
         {
-          "id": "4004820",
-          "name": "自由足球2",
+          "id": "1752080",
+          "name": "HUNGER",
           "discount_percent": 10,
-          "original_price": 160.0,
-          "final_price": 144.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4004820/1de83fe8a5ad5a91e60bc609c398f4e188d19d14/capsule_231x87.jpg?t=1796217592",
-          "store_url": "https://store.steampowered.com/app/4004820/",
+          "original_price": 168.0,
+          "final_price": 151.2,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg?t=1796291355",
+          "store_url": "https://store.steampowered.com/app/1752080/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -574,7 +574,7 @@
       "label": "美国区",
       "currency": "USD",
       "symbol": "$",
-      "count": 46,
+      "count": 47,
       "items": [
         {
           "id": "1693980",
@@ -822,7 +822,7 @@
           "discount_percent": 50,
           "original_price": 59.99,
           "final_price": 29.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101960/de89981f2e25c881a638a46241a75031c9b4fa0c/capsule_231x87_alt_assets_5.jpg?t=1794824819",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101960/de89981f2e25c881a638a46241a75031c9b4fa0c/capsule_231x87_alt_assets_5.jpg?t=1796310152",
           "store_url": "https://store.steampowered.com/app/2101960/",
           "expires_at": null,
           "source": "deep",
@@ -889,18 +889,6 @@
           "type": "app"
         },
         {
-          "id": "1285190",
-          "name": "Borderlands 4",
-          "discount_percent": 50,
-          "original_price": 99.99,
-          "final_price": 49.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285190/7f4b1a9cbe01d19fdcbf10ef5dce492098ef0ba8/capsule_231x87.jpg?t=1795638417",
-          "store_url": "https://store.steampowered.com/app/1285190/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2138330",
           "name": "Cyberpunk 2077: Phantom Liberty",
           "discount_percent": 40,
@@ -937,13 +925,13 @@
           "type": "app"
         },
         {
-          "id": "3784030",
-          "name": "RACCOIN: Coin Pusher Roguelike",
+          "id": "739630",
+          "name": "Phasmophobia",
           "discount_percent": 30,
-          "original_price": 11.99,
-          "final_price": 8.39,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3784030/dfb53b10d59e7cd25002754a7ebb8fafd0eed902/capsule_231x87.jpg?t=1794320501",
-          "store_url": "https://store.steampowered.com/app/3784030/",
+          "original_price": 19.99,
+          "final_price": 13.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/739630/ba9a76830cdff3b99ea8e83a440f245beae5b513/capsule_231x87_alt_assets_14.jpg?t=1795522435",
+          "store_url": "https://store.steampowered.com/app/739630/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -966,7 +954,7 @@
           "discount_percent": 20,
           "original_price": 6.99,
           "final_price": 5.59,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5472080/4241e6a58cf5461b96f9ed399e661fa16391d0fa/capsule_231x87.jpg?t=1796166652",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5472080/4241e6a58cf5461b96f9ed399e661fa16391d0fa/capsule_231x87.jpg?t=1796292569",
           "store_url": "https://store.steampowered.com/app/5472080/",
           "expires_at": null,
           "source": "deep",
@@ -1002,7 +990,7 @@
           "discount_percent": 20,
           "original_price": 14.99,
           "final_price": 11.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/7f07d1dd7a97e00694481ee7747940989dc5820c/capsule_231x87.jpg?t=1794041965",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/7f07d1dd7a97e00694481ee7747940989dc5820c/capsule_231x87.jpg?t=1796307568",
           "store_url": "https://store.steampowered.com/app/4019220/",
           "expires_at": null,
           "source": "deep",
@@ -1062,10 +1050,10 @@
           "discount_percent": 15,
           "original_price": 29.99,
           "final_price": 25.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796224442",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg?t=1796310992",
           "store_url": "https://store.steampowered.com/app/3161310/",
-          "expires_at": 1797357602,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1105,6 +1093,18 @@
           "type": "app"
         },
         {
+          "id": "1752080",
+          "name": "HUNGER",
+          "discount_percent": 10,
+          "original_price": 39.95,
+          "final_price": 35.95,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796291355",
+          "store_url": "https://store.steampowered.com/app/1752080/",
+          "expires_at": 1797530440,
+          "source": "featured",
+          "type": "app"
+        },
+        {
           "id": "2272360",
           "name": "Warhammer 40,000: Dawn of War IV",
           "discount_percent": 10,
@@ -1127,6 +1127,18 @@
           "expires_at": 1796313600,
           "source": "featured",
           "type": "bundle"
+        },
+        {
+          "id": "96769",
+          "name": "HUNGER - Imperial Edition",
+          "discount_percent": 4,
+          "original_price": 94.06,
+          "final_price": 76.55,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/96769/6hosn2e9gobsrklw/011ceca9b6d556eb931d1558f4f10bb284aee4e1/header_ratio.jpg?t=1794248180",
+          "store_url": "https://store.steampowered.com/app/96769/",
+          "expires_at": null,
+          "source": "featured",
+          "type": "app"
         }
       ]
     }
