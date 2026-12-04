@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T03:01:51Z",
-  "generated_at_local": "2026-12-04 11:01 (UTC+8)",
+  "generated_at": "2026-12-04T08:33:03Z",
+  "generated_at_local": "2026-12-04 16:33 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -76,13 +76,25 @@
           "type": "app"
         },
         {
-          "id": "668580",
-          "name": "原子之心",
+          "id": "1446780",
+          "name": "MONSTER HUNTER RISE",
           "discount_percent": 80,
-          "original_price": 239.0,
-          "final_price": 47.8,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/668580/capsule_231x87.jpg?t=1786632138",
-          "store_url": "https://store.steampowered.com/app/668580/",
+          "original_price": 198.0,
+          "final_price": 39.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1446780/capsule_231x87.jpg?t=1792548454",
+          "store_url": "https://store.steampowered.com/app/1446780/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "883710",
+          "name": "Resident Evil 2",
+          "discount_percent": 80,
+          "original_price": 198.0,
+          "final_price": 39.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/capsule_231x87_schinese.jpg?t=1779433152",
+          "store_url": "https://store.steampowered.com/app/883710/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -117,10 +129,10 @@
           "discount_percent": 75,
           "original_price": 198.0,
           "final_price": 49.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_231x87.jpg?t=1772502922",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/header.jpg?t=1772502922",
           "store_url": "https://store.steampowered.com/app/2050650/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -145,6 +157,18 @@
           "store_url": "https://store.steampowered.com/app/1174180/",
           "expires_at": 1796666400,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "582010",
+          "name": "Monster Hunter: World",
+          "discount_percent": 74,
+          "original_price": 148.0,
+          "final_price": 38.48,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/capsule_231x87.jpg?t=1791439347",
+          "store_url": "https://store.steampowered.com/app/582010/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -184,30 +208,6 @@
           "type": "app"
         },
         {
-          "id": "632360",
-          "name": "雨中冒险 2",
-          "discount_percent": 67,
-          "original_price": 80.0,
-          "final_price": 26.4,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/capsule_231x87_schinese.jpg?t=1791475448",
-          "store_url": "https://store.steampowered.com/app/632360/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1412913",
-          "name": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-          "discount_percent": 65,
-          "original_price": 448.0,
-          "final_price": 156.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-          "store_url": "https://store.steampowered.com/bundle/1412913/",
-          "expires_at": 1796839200,
-          "source": "featured",
-          "type": "bundle"
-        },
-        {
           "id": "381210",
           "name": "黎明杀机",
           "discount_percent": 60,
@@ -215,6 +215,18 @@
           "final_price": 37.5,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/7e30ca9e674a362e7126655b2095c1eea4dd0f42/capsule_231x87_alt_assets_11.jpg?t=1796321605",
           "store_url": "https://store.steampowered.com/app/381210/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "418370",
+          "name": "Resident Evil 7 Biohazard",
+          "discount_percent": 60,
+          "original_price": 98.0,
+          "final_price": 39.2,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/418370/capsule_231x87.jpg?t=1778464947",
+          "store_url": "https://store.steampowered.com/app/418370/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -229,6 +241,18 @@
           "store_url": "https://store.steampowered.com/app/4080220/",
           "expires_at": null,
           "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "78134",
+          "name": "MONSTER HUNTER SERIES PACK",
+          "discount_percent": 58,
+          "original_price": 544.0,
+          "final_price": 149.55,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
+          "store_url": "https://store.steampowered.com/app/78134/",
+          "expires_at": null,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -263,18 +287,6 @@
           "final_price": 134.1,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4356430/92d7aa92bafdd80d200ef25467a3680cf525836a/capsule_231x87.jpg?t=1796237638",
           "store_url": "https://store.steampowered.com/app/4356430/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2686570",
-          "name": "磕磕绊绊圆舞曲",
-          "discount_percent": 51,
-          "original_price": 150.0,
-          "final_price": 72.9,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2686570/d01638cd3aef5b57c89f43f98c6b481f15ba3c6b/capsule_231x87_schinese.jpg?t=1796310196",
-          "store_url": "https://store.steampowered.com/app/2686570/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -323,6 +335,18 @@
           "final_price": 149.0,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1796125511",
           "store_url": "https://store.steampowered.com/app/3768760/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2333000",
+          "name": "银松镇",
+          "discount_percent": 49,
+          "original_price": 140.0,
+          "final_price": 71.55,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/022c6bc39fc88949d1fab784ac7288d9c1c6f1dc/capsule_231x87_schinese.jpg?t=1793974979",
+          "store_url": "https://store.steampowered.com/app/2333000/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -412,18 +436,6 @@
           "type": "app"
         },
         {
-          "id": "1647220",
-          "name": "隐藏真探",
-          "discount_percent": 25,
-          "original_price": 72.0,
-          "final_price": 54.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647220/b6fa4d3e6df2d898255641aa983efe74462eabb0/capsule_231x87_schinese.jpg?t=1796268485",
-          "store_url": "https://store.steampowered.com/app/1647220/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2054970",
           "name": "Dragon's Dogma 2",
           "discount_percent": 25,
@@ -441,10 +453,10 @@
           "discount_percent": 25,
           "original_price": 198.0,
           "final_price": 148.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796260696",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -532,18 +544,6 @@
           "type": "app"
         },
         {
-          "id": "4542740",
-          "name": "定海",
-          "discount_percent": 10,
-          "original_price": 68.0,
-          "final_price": 61.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4542740/9dd85f76742412a4f7e3476e2c4fe057f33f75bf/capsule_231x87_schinese.jpg?t=1796286124",
-          "store_url": "https://store.steampowered.com/app/4542740/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3714450",
           "name": "潜渊症 Barotrauma：港以为家扩展包",
           "discount_percent": 10,
@@ -584,18 +584,6 @@
           "final_price": 5.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992",
           "store_url": "https://store.steampowered.com/app/990080/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "518790",
-          "name": "theHunter: Call of the Wild™",
-          "discount_percent": 85,
-          "original_price": 19.99,
-          "final_price": 2.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/e3cfdc7d56d1ee6f809b0a1f11ce51fc15308500/capsule_231x87_alt_assets_11.jpg?t=1796044028",
-          "store_url": "https://store.steampowered.com/app/518790/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -829,6 +817,18 @@
           "type": "app"
         },
         {
+          "id": "2958130",
+          "name": "Jurassic World Evolution 3",
+          "discount_percent": 50,
+          "original_price": 59.99,
+          "final_price": 29.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2958130/767bbed48a0426d14562f4aba32bd30abefb79ec/capsule_231x87.jpg?t=1796047505",
+          "store_url": "https://store.steampowered.com/app/2958130/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3768760",
           "name": "007 First Light",
           "discount_percent": 50,
@@ -870,10 +870,10 @@
           "discount_percent": 40,
           "original_price": 49.99,
           "final_price": 29.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/1988bcdc421d71cbe4c8c07940967e7a0cd752be/capsule_231x87.jpg?t=1763484567",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
           "store_url": "https://store.steampowered.com/app/2001120/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796666400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -898,6 +898,18 @@
           "store_url": "https://store.steampowered.com/app/3357650/",
           "expires_at": 1797530400,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "1623730",
+          "name": "Palworld",
+          "discount_percent": 30,
+          "original_price": 29.99,
+          "final_price": 20.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/0703d5a0658c7aedaa3be4391d6f5cccc1bb6d7a/capsule_231x87.jpg?t=1795746183",
+          "store_url": "https://store.steampowered.com/app/1623730/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1062,20 +1074,8 @@
           "discount_percent": 15,
           "original_price": 29.99,
           "final_price": 25.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3161310/868b1938e4540924707c8db978d494322757e28d/header.jpg?t=1796310992",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg?t=1796310992",
           "store_url": "https://store.steampowered.com/app/3161310/",
-          "expires_at": 1797357602,
-          "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "1209970",
-          "name": "Blind Descent",
-          "discount_percent": 10,
-          "original_price": 15.99,
-          "final_price": 14.39,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1209970/8b6094c9aab1c1c4271e825bbc2db0fa55515f0b/capsule_231x87.jpg?t=1796253882",
-          "store_url": "https://store.steampowered.com/app/1209970/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
