@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T08:33:03Z",
-  "generated_at_local": "2026-12-04 16:33 (UTC+8)",
+  "generated_at": "2026-12-04T14:18:09Z",
+  "generated_at_local": "2026-12-04 22:18 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,7 +13,7 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 46,
+      "count": 45,
       "items": [
         {
           "id": "641990",
@@ -52,30 +52,6 @@
           "type": "app"
         },
         {
-          "id": "701160",
-          "name": "王国：两位君主",
-          "discount_percent": 80,
-          "original_price": 76.0,
-          "final_price": 15.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/701160/cfba59ba5ca0bb95142f3ede02ddfe42001c2d87/capsule_231x87_alt_assets_19_schinese.jpg?t=1796200664",
-          "store_url": "https://store.steampowered.com/app/701160/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1151340",
-          "name": "Fallout 76",
-          "discount_percent": 80,
-          "original_price": 165.0,
-          "final_price": 33.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151340/d827784a61faee53c2dc56a659f9180d355ec456/capsule_231x87.jpg?t=1796144842",
-          "store_url": "https://store.steampowered.com/app/1151340/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1446780",
           "name": "MONSTER HUNTER RISE",
           "discount_percent": 80,
@@ -100,6 +76,18 @@
           "type": "app"
         },
         {
+          "id": "787480",
+          "name": "Phoenix Wright: Ace Attorney Trilogy",
+          "discount_percent": 75,
+          "original_price": 148.0,
+          "final_price": 37.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/capsule_231x87.jpg?t=1768866317",
+          "store_url": "https://store.steampowered.com/app/787480/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1243830",
           "name": "胡闹厨房 全都好吃",
           "discount_percent": 75,
@@ -107,18 +95,6 @@
           "final_price": 42.5,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1243830/capsule_231x87.jpg?t=1788969190",
           "store_url": "https://store.steampowered.com/app/1243830/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1361210",
-          "name": "战锤40K：暗潮",
-          "discount_percent": 75,
-          "original_price": 188.0,
-          "final_price": 47.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1361210/1b1802b9a9674ff383afb95b37ebacb96a93d05b/capsule_231x87_alt_assets_21.jpg?t=1796091782",
-          "store_url": "https://store.steampowered.com/app/1361210/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -136,12 +112,24 @@
           "type": "app"
         },
         {
+          "id": "1196590",
+          "name": "Resident Evil Village",
+          "discount_percent": 75,
+          "original_price": 198.0,
+          "final_price": 49.5,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1196590/capsule_231x87.jpg?t=1776927117",
+          "store_url": "https://store.steampowered.com/app/1196590/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "2183900",
           "name": "Warhammer 40,000: 星际战士2",
           "discount_percent": 75,
           "original_price": 249.0,
           "final_price": 62.25,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/f9576a17eb27cd72f75fc256ceea56d081e73b5e/capsule_231x87_alt_assets_15_schinese.jpg?t=1795711428",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/f9576a17eb27cd72f75fc256ceea56d081e73b5e/capsule_231x87_alt_assets_15_schinese.jpg?t=1796377677",
           "store_url": "https://store.steampowered.com/app/2183900/",
           "expires_at": null,
           "source": "deep",
@@ -244,18 +232,6 @@
           "type": "app"
         },
         {
-          "id": "78134",
-          "name": "MONSTER HUNTER SERIES PACK",
-          "discount_percent": 58,
-          "original_price": 544.0,
-          "final_price": 149.55,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
-          "store_url": "https://store.steampowered.com/app/78134/",
-          "expires_at": null,
-          "source": "featured",
-          "type": "app"
-        },
-        {
           "id": "3240220",
           "name": "Grand Theft Auto V 增强版",
           "discount_percent": 56,
@@ -265,18 +241,6 @@
           "store_url": "https://store.steampowered.com/app/3240220/",
           "expires_at": 1796666400,
           "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "2904000",
-          "name": "咒语旅团",
-          "discount_percent": 55,
-          "original_price": 50.0,
-          "final_price": 22.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2904000/71c321da3952feb222286c12667aa5d07087f16e/capsule_231x87_alt_assets_5_schinese.jpg?t=1795623173",
-          "store_url": "https://store.steampowered.com/app/2904000/",
-          "expires_at": null,
-          "source": "deep",
           "type": "app"
         },
         {
@@ -316,18 +280,6 @@
           "type": "app"
         },
         {
-          "id": "374320",
-          "name": "DARK SOULS™ III",
-          "discount_percent": 50,
-          "original_price": 268.0,
-          "final_price": 134.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/capsule_231x87.jpg?t=1748630784",
-          "store_url": "https://store.steampowered.com/app/374320/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3768760",
           "name": "007 初露锋芒",
           "discount_percent": 50,
@@ -347,6 +299,18 @@
           "final_price": 71.55,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2333000/022c6bc39fc88949d1fab784ac7288d9c1c6f1dc/capsule_231x87_schinese.jpg?t=1793974979",
           "store_url": "https://store.steampowered.com/app/2333000/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2852190",
+          "name": "Monster Hunter Stories 3: 命运双龙",
+          "discount_percent": 45,
+          "original_price": 298.0,
+          "final_price": 163.9,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2852190/1b0e684b1abc98caaa7dd2f7ba5008aa21c6698c/capsule_231x87_schinese.jpg?t=1796191106",
+          "store_url": "https://store.steampowered.com/app/2852190/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -388,6 +352,18 @@
           "type": "app"
         },
         {
+          "id": "1643320",
+          "name": "潜行者2：切尔诺贝利之心",
+          "discount_percent": 40,
+          "original_price": 268.0,
+          "final_price": 160.8,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_231x87.jpg?t=1793009305",
+          "store_url": "https://store.steampowered.com/app/1643320/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "881020",
           "name": "Granblue Fantasy: Relink",
           "discount_percent": 35,
@@ -412,27 +388,15 @@
           "type": "app"
         },
         {
-          "id": "739630",
-          "name": "Phasmophobia 恐鬼症",
-          "discount_percent": 30,
-          "original_price": 68.0,
-          "final_price": 47.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/739630/ba9a76830cdff3b99ea8e83a440f245beae5b513/capsule_231x87_alt_assets_14.jpg?t=1795522435",
-          "store_url": "https://store.steampowered.com/app/739630/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1623730",
           "name": "Palworld / 幻兽帕鲁",
           "discount_percent": 30,
           "original_price": 108.0,
           "final_price": 75.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/c496ac7460dbe337bec923d54de7f83bfe320249/capsule_231x87_schinese.jpg?t=1795746183",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/e12f9c86ffb8076f351417579296c3b94c3ee901/header_schinese.jpg?t=1796374668",
           "store_url": "https://store.steampowered.com/app/1623730/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797526800,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -453,10 +417,22 @@
           "discount_percent": 25,
           "original_price": 198.0,
           "final_price": 148.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796260696",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2567870",
+          "name": "Chained Together",
+          "discount_percent": 20,
+          "original_price": 22.0,
+          "final_price": 17.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2567870/fe50d80ef2412446a0761056c5d5395e97b525a6/capsule_231x87.jpg?t=1793107565",
+          "store_url": "https://store.steampowered.com/app/2567870/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -544,6 +520,18 @@
           "type": "app"
         },
         {
+          "id": "4922070",
+          "name": "查无此人",
+          "discount_percent": 10,
+          "original_price": 26.0,
+          "final_price": 23.4,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4922070/8d201c7f63e0cfda172060ed79f160c8e57dd13f/capsule_231x87_schinese.jpg?t=1796348861",
+          "store_url": "https://store.steampowered.com/app/4922070/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3714450",
           "name": "潜渊症 Barotrauma：港以为家扩展包",
           "discount_percent": 10,
@@ -561,10 +549,10 @@
           "discount_percent": 10,
           "original_price": 168.0,
           "final_price": 151.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg?t=1796336786",
           "store_url": "https://store.steampowered.com/app/1752080/",
-          "expires_at": 1797530440,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         }
       ]
@@ -576,30 +564,6 @@
       "symbol": "$",
       "count": 45,
       "items": [
-        {
-          "id": "990080",
-          "name": "Hogwarts Legacy",
-          "discount_percent": 90,
-          "original_price": 59.99,
-          "final_price": 5.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/990080/4617336bf98ab04289173328838f18303673457f/capsule_231x87.jpg?t=1790708992",
-          "store_url": "https://store.steampowered.com/app/990080/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "960090",
-          "name": "Bloons TD 6",
-          "discount_percent": 80,
-          "original_price": 13.99,
-          "final_price": 2.79,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/capsule_231x87.jpg?t=1782123772",
-          "store_url": "https://store.steampowered.com/app/960090/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
         {
           "id": "1151340",
           "name": "Fallout 76",
@@ -654,7 +618,7 @@
           "discount_percent": 75,
           "original_price": 59.99,
           "final_price": 14.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/35cf8a49a5e2038f45cb4829dc35c0bf26702ef9/capsule_231x87_alt_assets_15.jpg?t=1795711428",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183900/35cf8a49a5e2038f45cb4829dc35c0bf26702ef9/capsule_231x87_alt_assets_15.jpg?t=1796377677",
           "store_url": "https://store.steampowered.com/app/2183900/",
           "expires_at": null,
           "source": "deep",
@@ -870,10 +834,10 @@
           "discount_percent": 40,
           "original_price": 49.99,
           "final_price": 29.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/header.jpg?t=1763484567",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2001120/1988bcdc421d71cbe4c8c07940967e7a0cd752be/capsule_231x87.jpg?t=1763484567",
           "store_url": "https://store.steampowered.com/app/2001120/",
-          "expires_at": 1796666400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -884,6 +848,18 @@
           "final_price": 35.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_231x87.jpg?t=1793009305",
           "store_url": "https://store.steampowered.com/app/1643320/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2593290",
+          "name": "Dragon's Dogma 2: Dark Arisen Expansion",
+          "discount_percent": 34,
+          "original_price": 29.99,
+          "final_price": 19.79,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2593290/a435e9998c19a773d933eebdbe7c76ed161adef9/capsule_231x87.jpg?t=1791505231",
+          "store_url": "https://store.steampowered.com/app/2593290/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -906,7 +882,7 @@
           "discount_percent": 30,
           "original_price": 29.99,
           "final_price": 20.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/0703d5a0658c7aedaa3be4391d6f5cccc1bb6d7a/capsule_231x87.jpg?t=1795746183",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/32c271413220da84016cd071b7cc8379538147d3/capsule_231x87.jpg?t=1796374668",
           "store_url": "https://store.steampowered.com/app/1623730/",
           "expires_at": null,
           "source": "deep",
@@ -982,6 +958,18 @@
           "store_url": "https://store.steampowered.com/app/4019220/",
           "expires_at": null,
           "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "5275590",
+          "name": "Dirt Town",
+          "discount_percent": 20,
+          "original_price": 24.99,
+          "final_price": 19.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/d94a07a1f6798bd0dfda188926617b9156889f25/header.jpg?t=1796392453",
+          "store_url": "https://store.steampowered.com/app/5275590/",
+          "expires_at": 1797616835,
+          "source": "featured",
           "type": "app"
         },
         {
