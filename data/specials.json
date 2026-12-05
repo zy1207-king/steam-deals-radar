@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-04T20:08:18Z",
-  "generated_at_local": "2026-12-05 04:08 (UTC+8)",
+  "generated_at": "2026-12-05T02:31:00Z",
+  "generated_at_local": "2026-12-05 10:31 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -88,18 +88,6 @@
           "type": "app"
         },
         {
-          "id": "1243830",
-          "name": "胡闹厨房 全都好吃",
-          "discount_percent": 75,
-          "original_price": 170.0,
-          "final_price": 42.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1243830/capsule_231x87.jpg?t=1788969190",
-          "store_url": "https://store.steampowered.com/app/1243830/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2050650",
           "name": "Resident Evil 4",
           "discount_percent": 75,
@@ -124,18 +112,6 @@
           "type": "app"
         },
         {
-          "id": "546560",
-          "name": "Half-Life: Alyx",
-          "discount_percent": 75,
-          "original_price": 208.0,
-          "final_price": 52.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/546560/capsule_231x87.jpg?t=1790202165",
-          "store_url": "https://store.steampowered.com/app/546560/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1174180",
           "name": "Red Dead Redemption 2",
           "discount_percent": 75,
@@ -155,6 +131,30 @@
           "final_price": 38.48,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/582010/capsule_231x87.jpg?t=1791439347",
           "store_url": "https://store.steampowered.com/app/582010/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2124490",
+          "name": "SILENT HILL 2",
+          "discount_percent": 72,
+          "original_price": 298.0,
+          "final_price": 83.44,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_231x87.jpg?t=1744248682",
+          "store_url": "https://store.steampowered.com/app/2124490/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2947440",
+          "name": "SILENT HILL f",
+          "discount_percent": 72,
+          "original_price": 298.0,
+          "final_price": 83.44,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2947440/0059b56f4400fe95555b8145d5f8f05b160a54e5/capsule_231x87.jpg?t=1770169624",
+          "store_url": "https://store.steampowered.com/app/2947440/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -285,10 +285,10 @@
           "discount_percent": 50,
           "original_price": 298.0,
           "final_price": 149.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1796125511",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796666400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -388,15 +388,27 @@
           "type": "app"
         },
         {
+          "id": "739630",
+          "name": "Phasmophobia 恐鬼症",
+          "discount_percent": 30,
+          "original_price": 68.0,
+          "final_price": 47.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/739630/ba9a76830cdff3b99ea8e83a440f245beae5b513/capsule_231x87_alt_assets_14.jpg?t=1795522435",
+          "store_url": "https://store.steampowered.com/app/739630/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1623730",
           "name": "Palworld / 幻兽帕鲁",
           "discount_percent": 30,
           "original_price": 108.0,
           "final_price": 75.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/e12f9c86ffb8076f351417579296c3b94c3ee901/header_schinese.jpg?t=1796374668",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/1339562e82bd878ce24b2f51820662e79fcfe93d/capsule_231x87_schinese.jpg?t=1796374668",
           "store_url": "https://store.steampowered.com/app/1623730/",
-          "expires_at": 1797526800,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -433,18 +445,6 @@
           "store_url": "https://store.steampowered.com/app/2246340/",
           "expires_at": 1797530400,
           "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "2567870",
-          "name": "Chained Together",
-          "discount_percent": 20,
-          "original_price": 22.0,
-          "final_price": 17.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2567870/fe50d80ef2412446a0761056c5d5395e97b525a6/capsule_231x87.jpg?t=1793107565",
-          "store_url": "https://store.steampowered.com/app/2567870/",
-          "expires_at": null,
-          "source": "deep",
           "type": "app"
         },
         {
@@ -642,10 +642,22 @@
           "discount_percent": 75,
           "original_price": 59.99,
           "final_price": 15.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/546560/header.jpg?t=1790202165",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/546560/capsule_231x87.jpg?t=1790202165",
           "store_url": "https://store.steampowered.com/app/546560/",
-          "expires_at": 1796839200,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2947440",
+          "name": "SILENT HILL f",
+          "discount_percent": 72,
+          "original_price": 69.99,
+          "final_price": 19.59,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2947440/0059b56f4400fe95555b8145d5f8f05b160a54e5/capsule_231x87.jpg?t=1770169624",
+          "store_url": "https://store.steampowered.com/app/2947440/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -757,6 +769,18 @@
           "type": "app"
         },
         {
+          "id": "1466060",
+          "name": "Tainted Grail: The Fall of Avalon",
+          "discount_percent": 50,
+          "original_price": 44.99,
+          "final_price": 22.49,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1466060/b206ec038e28366626149529b8e873d1ed9d7a7a/capsule_231x87.jpg?t=1793295003",
+          "store_url": "https://store.steampowered.com/app/1466060/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1172710",
           "name": "Dune: Awakening",
           "discount_percent": 50,
@@ -764,18 +788,6 @@
           "final_price": 24.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1172710/afe015b1cb9890c5cf357164a613f8059debdae1/capsule_231x87_alt_assets_10.jpg?t=1796130508",
           "store_url": "https://store.steampowered.com/app/1172710/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2101960",
-          "name": "Cronos: The New Dawn",
-          "discount_percent": 50,
-          "original_price": 59.99,
-          "final_price": 29.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2101960/a1c111cb6fdc5dd1d3236b0f48abc327338c491d/capsule_231x87_alt_assets_6.jpg?t=1796315186",
-          "store_url": "https://store.steampowered.com/app/2101960/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -798,10 +810,10 @@
           "discount_percent": 50,
           "original_price": 69.99,
           "final_price": 34.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1796125511",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": 1796666400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -822,10 +834,10 @@
           "discount_percent": 40,
           "original_price": 29.99,
           "final_price": 17.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/3d2b6a051a7e2fc4ff654d95d6876c24d6dda13d/capsule_231x87.jpg?t=1794474915",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138330/bdbeea292270b8cd9dde1f2044a411624db58657/header.jpg?t=1794474915",
           "store_url": "https://store.steampowered.com/app/2138330/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796950800,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -961,18 +973,6 @@
           "type": "app"
         },
         {
-          "id": "4504970",
-          "name": "AetherCycle",
-          "discount_percent": 20,
-          "original_price": 14.99,
-          "final_price": 11.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4504970/19f9d20d529582ed0fd4a02fff8d879e609754ce/header.jpg?t=1796407291",
-          "store_url": "https://store.steampowered.com/app/4504970/",
-          "expires_at": 1797616829,
-          "source": "featured",
-          "type": "app"
-        },
-        {
           "id": "4019220",
           "name": "Dressmaker",
           "discount_percent": 20,
@@ -1057,18 +1057,6 @@
           "type": "app"
         },
         {
-          "id": "4461460",
-          "name": "Fantasy Blacksmith Simulator",
-          "discount_percent": 15,
-          "original_price": 12.99,
-          "final_price": 11.04,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4461460/42bdfb2532ce4dd2fd5faefbbf41e5d8bb422a91/capsule_231x87.jpg?t=1796398326",
-          "store_url": "https://store.steampowered.com/app/4461460/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3161310",
           "name": "Hela: of Mice & Magic",
           "discount_percent": 15,
@@ -1076,6 +1064,18 @@
           "final_price": 25.49,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3161310/4b541943e56936aa40d5792991abcfd854005a87/capsule_231x87.jpg?t=1796310992",
           "store_url": "https://store.steampowered.com/app/3161310/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "3224600",
+          "name": "Am I Nima",
+          "discount_percent": 10,
+          "original_price": 17.99,
+          "final_price": 16.19,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3224600/f915f0c7efe298a1939f38ff832dbadf7750a496/capsule_231x87.jpg?t=1795801195",
+          "store_url": "https://store.steampowered.com/app/3224600/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1098,10 +1098,10 @@
           "discount_percent": 10,
           "original_price": 24.99,
           "final_price": 22.49,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3788110/dd874a42b1e7f67f40077689fe1c0f5073eae16e/capsule_231x87.jpg?t=1796411249",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3788110/058085a00bdcd2ab4bc9ccda5ca880d086dae2f4/header.jpg?t=1796411249",
           "store_url": "https://store.steampowered.com/app/3788110/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797616829,
+          "source": "featured",
           "type": "app"
         },
         {
