@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T08:19:01Z",
-  "generated_at_local": "2026-12-05 16:19 (UTC+8)",
+  "generated_at": "2026-12-05T14:05:53Z",
+  "generated_at_local": "2026-12-05 22:05 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,8 +13,20 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 46,
+      "count": 45,
       "items": [
+        {
+          "id": "815370",
+          "name": "绿色地狱",
+          "discount_percent": 90,
+          "original_price": 87.0,
+          "final_price": 8.7,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/6cd4d1f20d34cd1346e0fc93ee354f8f9ac7bcf8/capsule_231x87_schinese.jpg?t=1783077147",
+          "store_url": "https://store.steampowered.com/app/815370/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
         {
           "id": "641990",
           "name": "The Escapists 2",
@@ -71,18 +83,6 @@
           "final_price": 39.6,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/capsule_231x87_schinese.jpg?t=1779433152",
           "store_url": "https://store.steampowered.com/app/883710/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "787480",
-          "name": "Phoenix Wright: Ace Attorney Trilogy",
-          "discount_percent": 75,
-          "original_price": 148.0,
-          "final_price": 37.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/capsule_231x87.jpg?t=1768866317",
-          "store_url": "https://store.steampowered.com/app/787480/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -232,18 +232,6 @@
           "type": "app"
         },
         {
-          "id": "78134",
-          "name": "MONSTER HUNTER SERIES PACK",
-          "discount_percent": 58,
-          "original_price": 544.0,
-          "final_price": 149.55,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
-          "store_url": "https://store.steampowered.com/app/78134/",
-          "expires_at": null,
-          "source": "featured",
-          "type": "app"
-        },
-        {
           "id": "3240220",
           "name": "Grand Theft Auto V 增强版",
           "discount_percent": 56,
@@ -287,18 +275,6 @@
           "final_price": 99.0,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1364780/ae2c6d4eec1081a702aedcffa3581669772873e7/capsule_231x87_alt_assets_21.jpg?t=1796270712",
           "store_url": "https://store.steampowered.com/app/1364780/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "374320",
-          "name": "DARK SOULS™ III",
-          "discount_percent": 50,
-          "original_price": 268.0,
-          "final_price": 134.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/374320/capsule_231x87.jpg?t=1748630784",
-          "store_url": "https://store.steampowered.com/app/374320/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -441,10 +417,10 @@
           "discount_percent": 25,
           "original_price": 198.0,
           "final_price": 148.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796260696",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -455,6 +431,18 @@
           "final_price": 17.6,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2567870/fe50d80ef2412446a0761056c5d5395e97b525a6/capsule_231x87.jpg?t=1793107565",
           "store_url": "https://store.steampowered.com/app/2567870/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "5472080",
+          "name": "SHRED A BILLION",
+          "discount_percent": 20,
+          "original_price": 25.0,
+          "final_price": 20.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5472080/4241e6a58cf5461b96f9ed399e661fa16391d0fa/capsule_231x87.jpg?t=1796396945",
+          "store_url": "https://store.steampowered.com/app/5472080/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -544,13 +532,13 @@
           "type": "app"
         },
         {
-          "id": "3714450",
-          "name": "潜渊症 Barotrauma：港以为家扩展包",
+          "id": "5460910",
+          "name": "Mayday Airways",
           "discount_percent": 10,
-          "original_price": 77.0,
-          "final_price": 69.3,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3714450/323e26da0cd1816b9c66553160b29d75d6c6df10/capsule_231x87_schinese.jpg?t=1796219297",
-          "store_url": "https://store.steampowered.com/app/3714450/",
+          "original_price": 36.67,
+          "final_price": 33.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5460910/5cc25914bf847bca9280caf44619415a50e6bcf0/capsule_231x87.jpg?t=1796129758",
+          "store_url": "https://store.steampowered.com/app/5460910/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -596,18 +584,6 @@
           "final_price": 2.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/518790/e3cfdc7d56d1ee6f809b0a1f11ce51fc15308500/capsule_231x87_alt_assets_11.jpg?t=1796044028",
           "store_url": "https://store.steampowered.com/app/518790/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "960090",
-          "name": "Bloons TD 6",
-          "discount_percent": 80,
-          "original_price": 13.99,
-          "final_price": 2.79,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/960090/capsule_231x87.jpg?t=1782123772",
-          "store_url": "https://store.steampowered.com/app/960090/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -992,6 +968,18 @@
           "final_price": 6.39,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg?t=1796264987",
           "store_url": "https://store.steampowered.com/app/5279840/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "4504970",
+          "name": "AetherCycle",
+          "discount_percent": 20,
+          "original_price": 14.99,
+          "final_price": 11.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4504970/4704136c447e05e2c03f10b86855e77ddec27062/capsule_231x87.jpg?t=1796407291",
+          "store_url": "https://store.steampowered.com/app/4504970/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
