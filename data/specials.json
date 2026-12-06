@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-06T02:13:54Z",
-  "generated_at_local": "2026-12-06 10:13 (UTC+8)",
+  "generated_at": "2026-12-06T08:16:47Z",
+  "generated_at_local": "2026-12-06 16:16 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,8 +13,20 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 48,
+      "count": 47,
       "items": [
+        {
+          "id": "815370",
+          "name": "绿色地狱",
+          "discount_percent": 90,
+          "original_price": 87.0,
+          "final_price": 8.7,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/6cd4d1f20d34cd1346e0fc93ee354f8f9ac7bcf8/capsule_231x87_schinese.jpg?t=1783077147",
+          "store_url": "https://store.steampowered.com/app/815370/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
         {
           "id": "990080",
           "name": "霍格沃茨之遗",
@@ -220,18 +232,6 @@
           "type": "app"
         },
         {
-          "id": "418370",
-          "name": "Resident Evil 7 Biohazard",
-          "discount_percent": 60,
-          "original_price": 98.0,
-          "final_price": 39.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/418370/capsule_231x87.jpg?t=1778464947",
-          "store_url": "https://store.steampowered.com/app/418370/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "32470",
           "name": "《赛博朋克 2077：终极版》",
           "discount_percent": 60,
@@ -256,18 +256,6 @@
           "type": "app"
         },
         {
-          "id": "78134",
-          "name": "MONSTER HUNTER SERIES PACK",
-          "discount_percent": 58,
-          "original_price": 544.0,
-          "final_price": 149.55,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
-          "store_url": "https://store.steampowered.com/app/78134/",
-          "expires_at": null,
-          "source": "featured",
-          "type": "app"
-        },
-        {
           "id": "3240220",
           "name": "Grand Theft Auto V 增强版",
           "discount_percent": 56,
@@ -277,6 +265,18 @@
           "store_url": "https://store.steampowered.com/app/3240220/",
           "expires_at": 1796666400,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "2904000",
+          "name": "咒语旅团",
+          "discount_percent": 55,
+          "original_price": 50.0,
+          "final_price": 22.5,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2904000/71c321da3952feb222286c12667aa5d07087f16e/capsule_231x87_alt_assets_5_schinese.jpg?t=1795623173",
+          "store_url": "https://store.steampowered.com/app/2904000/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -316,27 +316,15 @@
           "type": "app"
         },
         {
-          "id": "374320",
-          "name": "DARK SOULS™ III",
-          "discount_percent": 50,
-          "original_price": 268.0,
-          "final_price": 134.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_231x87.jpg?t=1748630784",
-          "store_url": "https://store.steampowered.com/app/374320/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3768760",
           "name": "007 初露锋芒",
           "discount_percent": 50,
           "original_price": 298.0,
           "final_price": 149.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1796125511",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": 1796666400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -388,18 +376,6 @@
           "type": "app"
         },
         {
-          "id": "1643320",
-          "name": "潜行者2：切尔诺贝利之心",
-          "discount_percent": 40,
-          "original_price": 268.0,
-          "final_price": 160.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_231x87.jpg?t=1793009305",
-          "store_url": "https://store.steampowered.com/app/1643320/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "881020",
           "name": "Granblue Fantasy: Relink",
           "discount_percent": 35,
@@ -424,15 +400,27 @@
           "type": "app"
         },
         {
+          "id": "739630",
+          "name": "Phasmophobia 恐鬼症",
+          "discount_percent": 30,
+          "original_price": 68.0,
+          "final_price": 47.6,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/739630/ba9a76830cdff3b99ea8e83a440f245beae5b513/capsule_231x87_alt_assets_14.jpg?t=1795522435",
+          "store_url": "https://store.steampowered.com/app/739630/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1623730",
           "name": "Palworld / 幻兽帕鲁",
           "discount_percent": 30,
           "original_price": 108.0,
           "final_price": 75.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/1339562e82bd878ce24b2f51820662e79fcfe93d/capsule_231x87_schinese.jpg?t=1796374668",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/e12f9c86ffb8076f351417579296c3b94c3ee901/header_schinese.jpg?t=1796374668",
           "store_url": "https://store.steampowered.com/app/1623730/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797526800,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -544,18 +532,6 @@
           "type": "app"
         },
         {
-          "id": "5575420",
-          "name": "Put Out The Sun",
-          "discount_percent": 15,
-          "original_price": 36.0,
-          "final_price": 30.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/0ba65e3c462707e2e7abf83004f70fdafd279919/capsule_231x87.jpg?t=1796506927",
-          "store_url": "https://store.steampowered.com/app/5575420/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3161310",
           "name": "Hela：鼠鼠奇旅",
           "discount_percent": 15,
@@ -575,6 +551,18 @@
           "final_price": 23.4,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4922070/8d201c7f63e0cfda172060ed79f160c8e57dd13f/capsule_231x87_schinese.jpg?t=1796348861",
           "store_url": "https://store.steampowered.com/app/4922070/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "5460910",
+          "name": "Mayday Airways",
+          "discount_percent": 10,
+          "original_price": 36.67,
+          "final_price": 33.0,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5460910/5cc25914bf847bca9280caf44619415a50e6bcf0/capsule_231x87.jpg?t=1796129758",
+          "store_url": "https://store.steampowered.com/app/5460910/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -817,18 +805,6 @@
           "type": "app"
         },
         {
-          "id": "1466060",
-          "name": "Tainted Grail: The Fall of Avalon",
-          "discount_percent": 50,
-          "original_price": 44.99,
-          "final_price": 22.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1466060/b206ec038e28366626149529b8e873d1ed9d7a7a/capsule_231x87.jpg?t=1793295003",
-          "store_url": "https://store.steampowered.com/app/1466060/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1172710",
           "name": "Dune: Awakening",
           "discount_percent": 50,
@@ -836,6 +812,18 @@
           "final_price": 24.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1172710/afe015b1cb9890c5cf357164a613f8059debdae1/capsule_231x87_alt_assets_10.jpg?t=1796130508",
           "store_url": "https://store.steampowered.com/app/1172710/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "374320",
+          "name": "DARK SOULS™ III",
+          "discount_percent": 50,
+          "original_price": 59.99,
+          "final_price": 29.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_231x87.jpg?t=1748630784",
+          "store_url": "https://store.steampowered.com/app/374320/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -858,10 +846,10 @@
           "discount_percent": 50,
           "original_price": 69.99,
           "final_price": 34.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1796125511",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1796666400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -930,10 +918,10 @@
           "discount_percent": 30,
           "original_price": 29.99,
           "final_price": 20.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg?t=1788661023",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/b00ca313f3ac970c3e412280ecc8a5ed65813a0e/capsule_231x87.jpg?t=1788661023",
           "store_url": "https://store.steampowered.com/app/686060/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -997,18 +985,6 @@
           "type": "app"
         },
         {
-          "id": "5427110",
-          "name": "Lost Bitcoin",
-          "discount_percent": 20,
-          "original_price": 7.99,
-          "final_price": 6.39,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5427110/555822e00b185bc454f5404a39b51817ed295516/capsule_231x87.jpg?t=1796397098",
-          "store_url": "https://store.steampowered.com/app/5427110/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "5527800",
           "name": "No Asteroids",
           "discount_percent": 20,
@@ -1054,6 +1030,18 @@
           "store_url": "https://store.steampowered.com/app/5275590/",
           "expires_at": 1797616835,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "3859630",
+          "name": "METAL GEAR SOLID: MASTER COLLECTION Vol.2",
+          "discount_percent": 20,
+          "original_price": 49.99,
+          "final_price": 39.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3859630/a535e2d0ad9f9483ca1c01b68d4df708e4e673f8/capsule_231x87.jpg?t=1787837610",
+          "store_url": "https://store.steampowered.com/app/3859630/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
