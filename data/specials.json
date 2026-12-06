@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-05T19:53:36Z",
-  "generated_at_local": "2026-12-06 03:53 (UTC+8)",
+  "generated_at": "2026-12-06T02:13:54Z",
+  "generated_at_local": "2026-12-06 10:13 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,7 +13,7 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 47,
+      "count": 48,
       "items": [
         {
           "id": "990080",
@@ -160,18 +160,6 @@
           "type": "app"
         },
         {
-          "id": "548430",
-          "name": "深岩银河",
-          "discount_percent": 70,
-          "original_price": 108.0,
-          "final_price": 32.4,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/548430/e0643f7f530f2ab76bcdf9b115107fa48671bccc/capsule_231x87_alt_assets_31.jpg?t=1796390924",
-          "store_url": "https://store.steampowered.com/app/548430/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "281990",
           "name": "Stellaris",
           "discount_percent": 70,
@@ -265,6 +253,18 @@
           "store_url": "https://store.steampowered.com/app/4080220/",
           "expires_at": null,
           "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "78134",
+          "name": "MONSTER HUNTER SERIES PACK",
+          "discount_percent": 58,
+          "original_price": 544.0,
+          "final_price": 149.55,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
+          "store_url": "https://store.steampowered.com/app/78134/",
+          "expires_at": null,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -429,9 +429,21 @@
           "discount_percent": 30,
           "original_price": 108.0,
           "final_price": 75.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/e12f9c86ffb8076f351417579296c3b94c3ee901/header_schinese.jpg?t=1796374668",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/1339562e82bd878ce24b2f51820662e79fcfe93d/capsule_231x87_schinese.jpg?t=1796374668",
           "store_url": "https://store.steampowered.com/app/1623730/",
-          "expires_at": 1797526800,
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "686060",
+          "name": "喵喵的结合",
+          "discount_percent": 30,
+          "original_price": 108.0,
+          "final_price": 75.6,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg?t=1788661023",
+          "store_url": "https://store.steampowered.com/app/686060/",
+          "expires_at": 1797530400,
           "source": "featured",
           "type": "app"
         },
@@ -537,7 +549,7 @@
           "discount_percent": 15,
           "original_price": 36.0,
           "final_price": 30.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/0ba65e3c462707e2e7abf83004f70fdafd279919/capsule_231x87.jpg?t=1796325278",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5575420/0ba65e3c462707e2e7abf83004f70fdafd279919/capsule_231x87.jpg?t=1796506927",
           "store_url": "https://store.steampowered.com/app/5575420/",
           "expires_at": null,
           "source": "deep",
@@ -608,6 +620,18 @@
           "final_price": 2.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/518790/e3cfdc7d56d1ee6f809b0a1f11ce51fc15308500/capsule_231x87_alt_assets_11.jpg?t=1796044028",
           "store_url": "https://store.steampowered.com/app/518790/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "960090",
+          "name": "Bloons TD 6",
+          "discount_percent": 80,
+          "original_price": 13.99,
+          "final_price": 2.79,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/960090/capsule_231x87.jpg?t=1782123772",
+          "store_url": "https://store.steampowered.com/app/960090/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -817,18 +841,6 @@
           "type": "app"
         },
         {
-          "id": "374320",
-          "name": "DARK SOULS™ III",
-          "discount_percent": 50,
-          "original_price": 59.99,
-          "final_price": 29.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/374320/capsule_231x87.jpg?t=1748630784",
-          "store_url": "https://store.steampowered.com/app/374320/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2958130",
           "name": "Jurassic World Evolution 3",
           "discount_percent": 50,
@@ -846,10 +858,10 @@
           "discount_percent": 50,
           "original_price": 69.99,
           "final_price": 34.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/be65391533f072e79699be70ef2d47b7b2ac57ee/header_alt_assets_5.jpg?t=1796125511",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/b22c316df2d62a2d1edd8e2bbac3e3d503a09cd9/capsule_231x87_alt_assets_5.jpg?t=1796125511",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": 1796666400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -908,6 +920,18 @@
           "final_price": 39.59,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/e32e168b25ed68a0cf6264c220c07e96c2abfb56/header.jpg?t=1791454600",
           "store_url": "https://store.steampowered.com/app/3357650/",
+          "expires_at": 1797530400,
+          "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "686060",
+          "name": "Mewgenics",
+          "discount_percent": 30,
+          "original_price": 29.99,
+          "final_price": 20.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/aa8075d11165fef4d4d0d09c156f0da0623b5da1/header.jpg?t=1788661023",
+          "store_url": "https://store.steampowered.com/app/686060/",
           "expires_at": 1797530400,
           "source": "featured",
           "type": "app"
@@ -1052,18 +1076,6 @@
           "final_price": 47.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/13ac6002a7cd1c867f8bf2f650101fe9d91ce4f9/capsule_231x87.jpg?t=1795526138",
           "store_url": "https://store.steampowered.com/app/4078430/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "3751260",
-          "name": "The Blood of Dawnwalker",
-          "discount_percent": 20,
-          "original_price": 69.99,
-          "final_price": 55.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751260/512cea7b8d6470681fc081ab933290bf14a8f956/capsule_231x87.jpg?t=1795190297",
-          "store_url": "https://store.steampowered.com/app/3751260/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
