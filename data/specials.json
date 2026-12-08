@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T02:23:22Z",
-  "generated_at_local": "2026-12-08 10:23 (UTC+8)",
+  "generated_at": "2026-12-08T08:31:03Z",
+  "generated_at_local": "2026-12-08 16:31 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -304,6 +304,30 @@
           "type": "app"
         },
         {
+          "id": "1217060",
+          "name": "枪火重生",
+          "discount_percent": 45,
+          "original_price": 68.0,
+          "final_price": 37.4,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1217060/0cca74f39c36389ba902a8c904e22f8ba9abfaad/capsule_231x87_schinese.jpg?t=1796718463",
+          "store_url": "https://store.steampowered.com/app/1217060/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "251570",
+          "name": "7 Days to Die",
+          "discount_percent": 45,
+          "original_price": 152.0,
+          "final_price": 83.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/251570/capsule_231x87.jpg?t=1796335623",
+          "store_url": "https://store.steampowered.com/app/251570/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3764200",
           "name": "Resident Evil Requiem",
           "discount_percent": 43,
@@ -352,24 +376,12 @@
           "type": "app"
         },
         {
-          "id": "881020",
-          "name": "Granblue Fantasy: Relink",
-          "discount_percent": 35,
-          "original_price": 258.0,
-          "final_price": 167.7,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/881020/6c0fd615d362313d08d76e530ceb72265bbade2f/capsule_231x87.jpg?t=1796263363",
-          "store_url": "https://store.steampowered.com/app/881020/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1588550",
           "name": "孤山独影",
           "discount_percent": 34,
           "original_price": 108.0,
           "final_price": 71.28,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/4ec0d384540147c84f3c0241cb1124cd2d0f828e/capsule_231x87_schinese.jpg?t=1794939154",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588550/4ec0d384540147c84f3c0241cb1124cd2d0f828e/capsule_231x87_schinese.jpg?t=1796717336",
           "store_url": "https://store.steampowered.com/app/1588550/",
           "expires_at": null,
           "source": "deep",
@@ -407,18 +419,6 @@
           "final_price": 75.6,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/686060/b00ca313f3ac970c3e412280ecc8a5ed65813a0e/capsule_231x87.jpg?t=1788661023",
           "store_url": "https://store.steampowered.com/app/686060/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "3928720",
-          "name": "Hollow Knight: Silksong - Official Soundtrack",
-          "discount_percent": 25,
-          "original_price": 48.0,
-          "final_price": 36.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3928720/417c1be792d34dfef62c23cb1f796453c622e760/capsule_231x87.jpg?t=1757298295",
-          "store_url": "https://store.steampowered.com/app/3928720/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -497,11 +497,11 @@
         },
         {
           "id": "5279840",
-          "name": "SCRAPSCRAP",
+          "name": "哐哐拆 （SCRAPSCRAP）",
           "discount_percent": 20,
           "original_price": 28.0,
           "final_price": 22.4,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg?t=1796672558",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg?t=1796702274",
           "store_url": "https://store.steampowered.com/app/5279840/",
           "expires_at": null,
           "source": "deep",
@@ -532,13 +532,13 @@
           "type": "app"
         },
         {
-          "id": "2638890",
-          "name": "鬼武者 Way of the Sword",
+          "id": "5275590",
+          "name": "Dirt Town",
           "discount_percent": 20,
-          "original_price": 298.0,
-          "final_price": 238.4,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2638890/4aa8bcfcb20173a0250f03ee15473abece15f6b0/capsule_231x87.jpg?t=1794985748",
-          "store_url": "https://store.steampowered.com/app/2638890/",
+          "original_price": 87.0,
+          "final_price": 69.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg?t=1796392453",
+          "store_url": "https://store.steampowered.com/app/5275590/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -556,13 +556,13 @@
           "type": "app"
         },
         {
-          "id": "5460910",
-          "name": "Mayday Airways",
+          "id": "5301730",
+          "name": "枪火重生 - 月海弦音",
           "discount_percent": 10,
-          "original_price": 36.67,
-          "final_price": 33.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5460910/5cc25914bf847bca9280caf44619415a50e6bcf0/capsule_231x87.jpg?t=1796561085",
-          "store_url": "https://store.steampowered.com/app/5460910/",
+          "original_price": 24.0,
+          "final_price": 21.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5301730/10d250f51a97996ae1795c923d5910d6e4537614/capsule_231x87_schinese.jpg?t=1796704683",
+          "store_url": "https://store.steampowered.com/app/5301730/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -600,6 +600,18 @@
       "symbol": "$",
       "count": 45,
       "items": [
+        {
+          "id": "1449690",
+          "name": "The Walking Dead: The Telltale Definitive Series",
+          "discount_percent": 90,
+          "original_price": 49.99,
+          "final_price": 4.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449690/capsule_231x87.jpg?t=1760651835",
+          "store_url": "https://store.steampowered.com/app/1449690/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
         {
           "id": "518790",
           "name": "theHunter: Call of the Wild™",
@@ -673,18 +685,6 @@
           "type": "app"
         },
         {
-          "id": "548430",
-          "name": "Deep Rock Galactic",
-          "discount_percent": 70,
-          "original_price": 29.99,
-          "final_price": 8.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548430/e0643f7f530f2ab76bcdf9b115107fa48671bccc/capsule_231x87_alt_assets_31.jpg?t=1796390924",
-          "store_url": "https://store.steampowered.com/app/548430/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1091500",
           "name": "Cyberpunk 2077",
           "discount_percent": 70,
@@ -750,10 +750,10 @@
           "discount_percent": 50,
           "original_price": 14.99,
           "final_price": 7.49,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/367520/fba7289f4c7e90ae9c0caa87e4225f3f9111d7dd/capsule_231x87.jpg?t=1776125684",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
           "store_url": "https://store.steampowered.com/app/367520/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797271200,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -805,6 +805,18 @@
           "type": "app"
         },
         {
+          "id": "1217060",
+          "name": "Gunfire Reborn",
+          "discount_percent": 45,
+          "original_price": 19.99,
+          "final_price": 10.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1217060/0b6ae1e41c1723c125d3566f0e53eede888b420c/capsule_231x87.jpg?t=1796718463",
+          "store_url": "https://store.steampowered.com/app/1217060/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "251570",
           "name": "7 Days to Die",
           "discount_percent": 45,
@@ -822,10 +834,10 @@
           "discount_percent": 43,
           "original_price": 69.99,
           "final_price": 39.89,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/64f506b9b6210df6055136e7017f2082957e5b22/capsule_231x87.jpg?t=1779840172",
           "store_url": "https://store.steampowered.com/app/3764200/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -884,18 +896,6 @@
           "final_price": 20.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/32c271413220da84016cd071b7cc8379538147d3/capsule_231x87.jpg?t=1796374668",
           "store_url": "https://store.steampowered.com/app/1623730/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "526870",
-          "name": "Satisfactory",
-          "discount_percent": 30,
-          "original_price": 39.99,
-          "final_price": 27.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/526870/fe7cbb345c177f83f829a61f0e0ab951b42c7ab1/capsule_231x87.jpg?t=1791192059",
-          "store_url": "https://store.steampowered.com/app/526870/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -966,7 +966,7 @@
           "discount_percent": 20,
           "original_price": 7.99,
           "final_price": 6.39,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg?t=1796672558",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg?t=1796702274",
           "store_url": "https://store.steampowered.com/app/5279840/",
           "expires_at": null,
           "source": "deep",
@@ -1045,18 +1045,6 @@
           "type": "app"
         },
         {
-          "id": "3219030",
-          "name": "Planet Zoo 2",
-          "discount_percent": 20,
-          "original_price": 49.99,
-          "final_price": 39.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3219030/d4ea06b2e49dbf8c9b3b2f96540613de960b48e1/capsule_231x87.jpg?t=1796056795",
-          "store_url": "https://store.steampowered.com/app/3219030/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "4078430",
           "name": "STAR WARS: Galactic Racer™",
           "discount_percent": 20,
@@ -1076,6 +1064,18 @@
           "final_price": 8.49,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/445964dd45c198cc6c524bb29b1dc7b519aeda09/capsule_231x87.jpg?t=1796397053",
           "store_url": "https://store.steampowered.com/app/2870790/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "5301730",
+          "name": "Gunfire Reborn - Lunar Melody",
+          "discount_percent": 10,
+          "original_price": 6.99,
+          "final_price": 6.29,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5301730/50322e82656743a00410308b97c101c9582e9f84/capsule_231x87.jpg?t=1796704683",
+          "store_url": "https://store.steampowered.com/app/5301730/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1110,10 +1110,10 @@
           "discount_percent": 10,
           "original_price": 39.95,
           "final_price": 35.95,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1752080/header.jpg?t=1796336786",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752080/capsule_231x87.jpg?t=1796336786",
           "store_url": "https://store.steampowered.com/app/1752080/",
-          "expires_at": 1797530440,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1134,10 +1134,10 @@
           "discount_percent": 10,
           "original_price": 49.99,
           "final_price": 44.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3734220/26d28f1c81b073f9ffc2e49779127b6438e07cd2/capsule_231x87.jpg?t=1796687988",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796687988",
           "store_url": "https://store.steampowered.com/app/3734220/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797876036,
+          "source": "featured",
           "type": "app"
         }
       ]
