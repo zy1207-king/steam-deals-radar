@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-08T14:19:51Z",
-  "generated_at_local": "2026-12-08 22:19 (UTC+8)",
+  "generated_at": "2026-12-08T20:03:55Z",
+  "generated_at_local": "2026-12-09 04:03 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -15,18 +15,6 @@
       "symbol": "¥",
       "count": 48,
       "items": [
-        {
-          "id": "815370",
-          "name": "绿色地狱",
-          "discount_percent": 90,
-          "original_price": 80.0,
-          "final_price": 8.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/6cd4d1f20d34cd1346e0fc93ee354f8f9ac7bcf8/capsule_231x87_schinese.jpg?t=1783077147",
-          "store_url": "https://store.steampowered.com/app/815370/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
         {
           "id": "1449690",
           "name": "The Walking Dead: The Telltale Definitive Series",
@@ -64,6 +52,18 @@
           "type": "app"
         },
         {
+          "id": "883710",
+          "name": "Resident Evil 2",
+          "discount_percent": 80,
+          "original_price": 198.0,
+          "final_price": 39.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/883710/capsule_231x87_schinese.jpg?t=1779433152",
+          "store_url": "https://store.steampowered.com/app/883710/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1243830",
           "name": "胡闹厨房 全都好吃",
           "discount_percent": 75,
@@ -71,6 +71,18 @@
           "final_price": 42.5,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1243830/capsule_231x87.jpg?t=1788969190",
           "store_url": "https://store.steampowered.com/app/1243830/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2186680",
+          "name": "Warhammer 40,000: 行商浪人",
+          "discount_percent": 75,
+          "original_price": 188.0,
+          "final_price": 47.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg?t=1796743300",
+          "store_url": "https://store.steampowered.com/app/2186680/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -129,8 +141,20 @@
           "discount_percent": 72,
           "original_price": 298.0,
           "final_price": 83.44,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2947440/0059b56f4400fe95555b8145d5f8f05b160a54e5/capsule_231x87.jpg?t=1770169624",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
           "store_url": "https://store.steampowered.com/app/2947440/",
+          "expires_at": 1796839200,
+          "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "1304930",
+          "name": "The Outlast Trials",
+          "discount_percent": 70,
+          "original_price": 136.0,
+          "final_price": 40.8,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/3771c6025f432f2650d8144d10c84fb71ae56b15/capsule_231x87_alt_assets_5.jpg?t=1796657607",
+          "store_url": "https://store.steampowered.com/app/1304930/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -177,8 +201,20 @@
           "discount_percent": 60,
           "original_price": 93.75,
           "final_price": 37.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/7e30ca9e674a362e7126655b2095c1eea4dd0f42/capsule_231x87_alt_assets_11.jpg?t=1796321605",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/capsule_231x87.jpg?t=1796752952",
           "store_url": "https://store.steampowered.com/app/381210/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "594650",
+          "name": "猎杀：对决 1896",
+          "discount_percent": 60,
+          "original_price": 128.0,
+          "final_price": 51.2,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/594650/665448d307583ad87f115f9028d48f01fa8481d8/capsule_231x87_alt_assets_30.jpg?t=1796729300",
+          "store_url": "https://store.steampowered.com/app/594650/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -193,18 +229,6 @@
           "store_url": "https://store.steampowered.com/app/2668510/",
           "expires_at": 1797530400,
           "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "4080220",
-          "name": "EA SPORTS FC™ 27",
-          "discount_percent": 60,
-          "original_price": 448.0,
-          "final_price": 179.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
-          "store_url": "https://store.steampowered.com/app/4080220/",
-          "expires_at": null,
-          "source": "deep",
           "type": "app"
         },
         {
@@ -465,22 +489,10 @@
           "discount_percent": 25,
           "original_price": 198.0,
           "final_price": 148.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796260696",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796260696",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2567870",
-          "name": "Chained Together",
-          "discount_percent": 20,
-          "original_price": 22.0,
-          "final_price": 17.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2567870/fe50d80ef2412446a0761056c5d5395e97b525a6/capsule_231x87.jpg?t=1793107565",
-          "store_url": "https://store.steampowered.com/app/2567870/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -537,10 +549,10 @@
           "discount_percent": 15,
           "original_price": 35.0,
           "final_price": 29.75,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/28cbe474eba1030e8b59c9801a98f81518ecd050/header_schinese.jpg?t=1796397053",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2870790/1584808369135743bef92cfb1f41307703550f6a/capsule_231x87_schinese.jpg?t=1796397053",
           "store_url": "https://store.steampowered.com/app/2870790/",
-          "expires_at": 1797530436,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -551,18 +563,6 @@
           "final_price": 21.6,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5301730/10d250f51a97996ae1795c923d5910d6e4537614/capsule_231x87_schinese.jpg?t=1796704683",
           "store_url": "https://store.steampowered.com/app/5301730/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "5460910",
-          "name": "Mayday Airways",
-          "discount_percent": 10,
-          "original_price": 36.67,
-          "final_price": 33.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5460910/5cc25914bf847bca9280caf44619415a50e6bcf0/capsule_231x87.jpg?t=1796561085",
-          "store_url": "https://store.steampowered.com/app/5460910/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -601,18 +601,6 @@
       "count": 45,
       "items": [
         {
-          "id": "1449690",
-          "name": "The Walking Dead: The Telltale Definitive Series",
-          "discount_percent": 90,
-          "original_price": 49.99,
-          "final_price": 4.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1449690/capsule_231x87.jpg?t=1760651835",
-          "store_url": "https://store.steampowered.com/app/1449690/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "518790",
           "name": "theHunter: Call of the Wild™",
           "discount_percent": 85,
@@ -637,18 +625,6 @@
           "type": "app"
         },
         {
-          "id": "2050650",
-          "name": "Resident Evil 4",
-          "discount_percent": 75,
-          "original_price": 39.99,
-          "final_price": 9.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_231x87.jpg?t=1772502922",
-          "store_url": "https://store.steampowered.com/app/2050650/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1361210",
           "name": "Warhammer 40,000: Darktide",
           "discount_percent": 75,
@@ -661,15 +637,15 @@
           "type": "app"
         },
         {
-          "id": "2124490",
-          "name": "SILENT HILL 2",
-          "discount_percent": 72,
-          "original_price": 69.99,
-          "final_price": 19.59,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_231x87.jpg?t=1744248682",
-          "store_url": "https://store.steampowered.com/app/2124490/",
-          "expires_at": null,
-          "source": "deep",
+          "id": "2186680",
+          "name": "Warhammer 40,000: Rogue Trader",
+          "discount_percent": 75,
+          "original_price": 49.99,
+          "final_price": 12.49,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2186680/c7b0bd6f233f6c03fa68eee2fd1108a183329230/header.jpg?t=1796743300",
+          "store_url": "https://store.steampowered.com/app/2186680/",
+          "expires_at": 1797519600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -680,6 +656,18 @@
           "final_price": 19.59,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2947440/0059b56f4400fe95555b8145d5f8f05b160a54e5/capsule_231x87.jpg?t=1770169624",
           "store_url": "https://store.steampowered.com/app/2947440/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "1304930",
+          "name": "The Outlast Trials",
+          "discount_percent": 70,
+          "original_price": 39.99,
+          "final_price": 11.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1304930/3771c6025f432f2650d8144d10c84fb71ae56b15/capsule_231x87_alt_assets_5.jpg?t=1796657607",
+          "store_url": "https://store.steampowered.com/app/1304930/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -702,8 +690,20 @@
           "discount_percent": 60,
           "original_price": 19.99,
           "final_price": 7.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/7e30ca9e674a362e7126655b2095c1eea4dd0f42/capsule_231x87_alt_assets_11.jpg?t=1796321605",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/381210/capsule_231x87.jpg?t=1796752952",
           "store_url": "https://store.steampowered.com/app/381210/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "594650",
+          "name": "Hunt: Showdown 1896",
+          "discount_percent": 60,
+          "original_price": 29.99,
+          "final_price": 11.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/594650/665448d307583ad87f115f9028d48f01fa8481d8/capsule_231x87_alt_assets_30.jpg?t=1796729300",
+          "store_url": "https://store.steampowered.com/app/594650/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -738,7 +738,7 @@
           "discount_percent": 60,
           "original_price": 99.99,
           "final_price": 40.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3940610/20bc1dc9ca6f0c349c7a7d6f59afd2ff3320d883/capsule_231x87.jpg?t=1792087154",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3940610/2db4e6d46f6a657c67d41482e1bdef48cc007473/capsule_231x87_alt_assets_1.jpg?t=1796745523",
           "store_url": "https://store.steampowered.com/app/3940610/",
           "expires_at": null,
           "source": "deep",
@@ -757,15 +757,27 @@
           "type": "app"
         },
         {
+          "id": "1284190",
+          "name": "The Planet Crafter",
+          "discount_percent": 50,
+          "original_price": 23.99,
+          "final_price": 11.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1284190/2a6972217abe162208b47b2520a8fb52f96f1c12/capsule_231x87_alt_assets_14.jpg?t=1796740334",
+          "store_url": "https://store.steampowered.com/app/1284190/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3240220",
           "name": "Grand Theft Auto V Enhanced",
           "discount_percent": 50,
           "original_price": 29.99,
           "final_price": 14.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3240220/header.jpg?t=1781187782",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/a318bd9affe8eee32984b18794b273c256e9b2d6/capsule_231x87.jpg?t=1781187782",
           "store_url": "https://store.steampowered.com/app/3240220/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -778,6 +790,18 @@
           "store_url": "https://store.steampowered.com/app/602960/",
           "expires_at": null,
           "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "3065800",
+          "name": "Marathon",
+          "discount_percent": 50,
+          "original_price": 39.99,
+          "final_price": 19.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/7d0276cce495f4f3b661c2d61eab2aecd7c5626f/header.jpg?t=1796752952",
+          "store_url": "https://store.steampowered.com/app/3065800/",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -817,6 +841,18 @@
           "type": "app"
         },
         {
+          "id": "2399420",
+          "name": "Le Mans Ultimate",
+          "discount_percent": 45,
+          "original_price": 39.99,
+          "final_price": 21.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399420/2da0772b63dcb1b58d3dea234fb578de1880f9c3/capsule_231x87.jpg?t=1796739109",
+          "store_url": "https://store.steampowered.com/app/2399420/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "251570",
           "name": "7 Days to Die",
           "discount_percent": 45,
@@ -834,20 +870,8 @@
           "discount_percent": 43,
           "original_price": 69.99,
           "final_price": 39.89,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1779840172",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/64f506b9b6210df6055136e7017f2082957e5b22/capsule_231x87.jpg?t=1779840172",
           "store_url": "https://store.steampowered.com/app/3764200/",
-          "expires_at": 1797530400,
-          "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "2133760",
-          "name": "Tiny Bookshop",
-          "discount_percent": 40,
-          "original_price": 19.99,
-          "final_price": 11.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2133760/c4b48e332931007d7e6d295062cac226c40ab7a6/capsule_231x87.jpg?t=1796667829",
-          "store_url": "https://store.steampowered.com/app/2133760/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -901,18 +925,6 @@
           "type": "app"
         },
         {
-          "id": "1623730",
-          "name": "Palworld",
-          "discount_percent": 30,
-          "original_price": 29.99,
-          "final_price": 20.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/32c271413220da84016cd071b7cc8379538147d3/capsule_231x87.jpg?t=1796374668",
-          "store_url": "https://store.steampowered.com/app/1623730/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1030300",
           "name": "Hollow Knight: Silksong",
           "discount_percent": 25,
@@ -956,18 +968,6 @@
           "final_price": 5.59,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5138990/27189c47032e0930b0963cde1ddac2c945d56065/capsule_231x87.jpg?t=1796674799",
           "store_url": "https://store.steampowered.com/app/5138990/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "5527800",
-          "name": "No Asteroids",
-          "discount_percent": 20,
-          "original_price": 7.99,
-          "final_price": 6.39,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5527800/4035626db4bbe9b8fb5140e6815c9d08665e67c9/capsule_231x87.jpg?t=1796320161",
-          "store_url": "https://store.steampowered.com/app/5527800/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1122,7 +1122,7 @@
           "discount_percent": 10,
           "original_price": 39.99,
           "final_price": 35.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4452700/0f5bb217d21ad7394d15e9a35e2ba6d0e9ab5142/capsule_231x87.jpg?t=1795002091",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4452700/0f5bb217d21ad7394d15e9a35e2ba6d0e9ab5142/capsule_231x87.jpg?t=1796740266",
           "store_url": "https://store.steampowered.com/app/4452700/",
           "expires_at": null,
           "source": "deep",
