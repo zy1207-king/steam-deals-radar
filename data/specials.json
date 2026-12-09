@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-09T14:55:53Z",
-  "generated_at_local": "2026-12-09 22:55 (UTC+8)",
+  "generated_at": "2026-12-09T20:16:35Z",
+  "generated_at_local": "2026-12-10 04:16 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -16,13 +16,25 @@
       "count": 46,
       "items": [
         {
-          "id": "815370",
-          "name": "绿色地狱",
+          "id": "1449690",
+          "name": "The Walking Dead: The Telltale Definitive Series",
           "discount_percent": 90,
-          "original_price": 80.0,
-          "final_price": 8.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/815370/6cd4d1f20d34cd1346e0fc93ee354f8f9ac7bcf8/capsule_231x87_schinese.jpg?t=1783077147",
-          "store_url": "https://store.steampowered.com/app/815370/",
+          "original_price": 168.0,
+          "final_price": 16.8,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1449690/capsule_231x87.jpg?t=1760651835",
+          "store_url": "https://store.steampowered.com/app/1449690/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "534380",
+          "name": "消逝的光芒2: 重装上阵版",
+          "discount_percent": 90,
+          "original_price": 198.0,
+          "final_price": 19.8,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/6116fa251dc3277a1cfa1ed1c9889d4415637a71/capsule_231x87_schinese.jpg?t=1796660655",
+          "store_url": "https://store.steampowered.com/app/534380/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -136,39 +148,15 @@
           "type": "app"
         },
         {
-          "id": "2124490",
-          "name": "SILENT HILL 2",
-          "discount_percent": 72,
-          "original_price": 298.0,
-          "final_price": 83.44,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_231x87.jpg?t=1744248682",
-          "store_url": "https://store.steampowered.com/app/2124490/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2947440",
-          "name": "SILENT HILL f",
-          "discount_percent": 72,
-          "original_price": 298.0,
-          "final_price": 83.44,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/7e5d923ac622bd1775ebc9b5d4b5b0a24bf5ed40/header.jpg?t=1770169624",
-          "store_url": "https://store.steampowered.com/app/2947440/",
-          "expires_at": 1796839200,
-          "source": "featured",
-          "type": "app"
-        },
-        {
           "id": "1304930",
           "name": "The Outlast Trials",
           "discount_percent": 70,
           "original_price": 136.0,
           "final_price": 40.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/3771c6025f432f2650d8144d10c84fb71ae56b15/capsule_231x87_alt_assets_5.jpg?t=1796657607",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/5db73c4b8d5c7095b112804e20ed08bfb070adfd/header_alt_assets_5.jpg?t=1796657607",
           "store_url": "https://store.steampowered.com/app/1304930/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -194,18 +182,6 @@
           "expires_at": null,
           "source": "deep",
           "type": "app"
-        },
-        {
-          "id": "1412913",
-          "name": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-          "discount_percent": 65,
-          "original_price": 448.0,
-          "final_price": 156.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-          "store_url": "https://store.steampowered.com/bundle/1412913/",
-          "expires_at": 1796839200,
-          "source": "featured",
-          "type": "bundle"
         },
         {
           "id": "381210",
@@ -237,8 +213,32 @@
           "discount_percent": 60,
           "original_price": 249.0,
           "final_price": 99.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/ad1f275dd8e5a10aa7016b7392cd03ec10788e7b/capsule_231x87_schinese.jpg?t=1781132266",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2668510/header_schinese.jpg?t=1781132266",
           "store_url": "https://store.steampowered.com/app/2668510/",
+          "expires_at": 1797530400,
+          "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "32470",
+          "name": "《赛博朋克 2077：终极版》",
+          "discount_percent": 60,
+          "original_price": 447.0,
+          "final_price": 164.5,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/32470/5htp7gjbzhjufq5c/d27752ef0c3c2eafe700bc2c8b8fcc17aa7a6828/header_ratio_schinese.jpg?t=1746520128",
+          "store_url": "https://store.steampowered.com/app/32470/",
+          "expires_at": null,
+          "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "4080220",
+          "name": "EA SPORTS FC™ 27",
+          "discount_percent": 60,
+          "original_price": 448.0,
+          "final_price": 179.2,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
+          "store_url": "https://store.steampowered.com/app/4080220/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -251,6 +251,18 @@
           "final_price": 6.0,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2835570/capsule_231x87_schinese.jpg?t=1783085442",
           "store_url": "https://store.steampowered.com/app/2835570/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2753900",
+          "name": "王之凝视 (The King is Watching)",
+          "discount_percent": 50,
+          "original_price": 49.0,
+          "final_price": 24.5,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2753900/29aa213a4c7ba529609e36e38c07df07be498560/capsule_231x87_alt_assets_5_schinese.jpg?t=1796814808",
+          "store_url": "https://store.steampowered.com/app/2753900/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -448,6 +460,18 @@
           "type": "app"
         },
         {
+          "id": "686060",
+          "name": "喵喵的结合",
+          "discount_percent": 30,
+          "original_price": 108.0,
+          "final_price": 75.6,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/686060/b00ca313f3ac970c3e412280ecc8a5ed65813a0e/capsule_231x87.jpg?t=1788661023",
+          "store_url": "https://store.steampowered.com/app/686060/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1030300",
           "name": "Hollow Knight: Silksong",
           "discount_percent": 25,
@@ -479,30 +503,6 @@
           "final_price": 148.5,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796260696",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2567870",
-          "name": "Chained Together",
-          "discount_percent": 20,
-          "original_price": 22.0,
-          "final_price": 17.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2567870/fe50d80ef2412446a0761056c5d5395e97b525a6/capsule_231x87.jpg?t=1793107565",
-          "store_url": "https://store.steampowered.com/app/2567870/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "4019220",
-          "name": "针影裁梦",
-          "discount_percent": 20,
-          "original_price": 59.0,
-          "final_price": 47.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/b2315a87fda958d35d59628bb23ddbe8191e9db1/capsule_231x87_schinese.jpg?t=1796732691",
-          "store_url": "https://store.steampowered.com/app/4019220/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -556,13 +556,13 @@
           "type": "app"
         },
         {
-          "id": "3734220",
-          "name": "末世神枪",
+          "id": "2659460",
+          "name": "Blood of Rome",
           "discount_percent": 10,
-          "original_price": 159.0,
-          "final_price": 143.1,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/1480105c1ecd61aabbde6dfbe84ee6d801d91b95/capsule_231x87_schinese.jpg?t=1796805494",
-          "store_url": "https://store.steampowered.com/app/3734220/",
+          "original_price": 35.0,
+          "final_price": 31.5,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2659460/deb8c14e7fdd563654a171982afccd8ef3b51d28/capsule_231x87.jpg?t=1796836767",
+          "store_url": "https://store.steampowered.com/app/2659460/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -574,7 +574,7 @@
       "label": "美国区",
       "currency": "USD",
       "symbol": "$",
-      "count": 46,
+      "count": 45,
       "items": [
         {
           "id": "518790",
@@ -608,6 +608,18 @@
           "final_price": 7.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1151340/d827784a61faee53c2dc56a659f9180d355ec456/capsule_231x87.jpg?t=1796144842",
           "store_url": "https://store.steampowered.com/app/1151340/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2050650",
+          "name": "Resident Evil 4",
+          "discount_percent": 75,
+          "original_price": 39.99,
+          "final_price": 9.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2050650/capsule_231x87.jpg?t=1772502922",
+          "store_url": "https://store.steampowered.com/app/2050650/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -649,25 +661,13 @@
           "type": "app"
         },
         {
-          "id": "2124490",
-          "name": "SILENT HILL 2",
+          "id": "1527950",
+          "name": "Wartales",
           "discount_percent": 72,
-          "original_price": 69.99,
-          "final_price": 19.59,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_231x87.jpg?t=1744248682",
-          "store_url": "https://store.steampowered.com/app/2124490/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2947440",
-          "name": "SILENT HILL f",
-          "discount_percent": 72,
-          "original_price": 69.99,
-          "final_price": 19.59,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2947440/0059b56f4400fe95555b8145d5f8f05b160a54e5/capsule_231x87.jpg?t=1770169624",
-          "store_url": "https://store.steampowered.com/app/2947440/",
+          "original_price": 34.99,
+          "final_price": 9.79,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1527950/651ba0b6deb3c87de010e48c5459661095462cbd/capsule_231x87_alt_assets_11.jpg?t=1796825500",
+          "store_url": "https://store.steampowered.com/app/1527950/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -707,18 +707,6 @@
           "expires_at": 1796950800,
           "source": "featured",
           "type": "app"
-        },
-        {
-          "id": "1412913",
-          "name": "SILENT HILL 2 & SILENT HILL f Standard Dual Pack",
-          "discount_percent": 65,
-          "original_price": 99.99,
-          "final_price": 34.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1412913/7a18bda5c6ec6a6a53a880ec4451349ab4da1bfe/header_ratio.jpg?t=1764007149",
-          "store_url": "https://store.steampowered.com/bundle/1412913/",
-          "expires_at": 1796839200,
-          "source": "featured",
-          "type": "bundle"
         },
         {
           "id": "381210",
@@ -877,18 +865,6 @@
           "type": "app"
         },
         {
-          "id": "2399420",
-          "name": "Le Mans Ultimate",
-          "discount_percent": 45,
-          "original_price": 39.99,
-          "final_price": 21.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399420/2da0772b63dcb1b58d3dea234fb578de1880f9c3/capsule_231x87.jpg?t=1796739109",
-          "store_url": "https://store.steampowered.com/app/2399420/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3764200",
           "name": "Resident Evil Requiem",
           "discount_percent": 43,
@@ -961,6 +937,18 @@
           "type": "app"
         },
         {
+          "id": "4078430",
+          "name": "STAR WARS: Galactic Racer™",
+          "discount_percent": 30,
+          "original_price": 79.99,
+          "final_price": 55.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/18d6e0c2538931ba38490c9276c9f5027f97ea83/capsule_231x87_alt_assets_0.jpg?t=1796720978",
+          "store_url": "https://store.steampowered.com/app/4078430/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1030300",
           "name": "Hollow Knight: Silksong",
           "discount_percent": 25,
@@ -968,6 +956,18 @@
           "final_price": 14.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/b73ec03fbdb9e21e3c59eb7e59966949d0c17f29/capsule_231x87.jpg?t=1776125736",
           "store_url": "https://store.steampowered.com/app/1030300/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2054970",
+          "name": "Dragon's Dogma 2",
+          "discount_percent": 25,
+          "original_price": 39.99,
+          "final_price": 29.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2054970/capsule_231x87.jpg?t=1791504871",
+          "store_url": "https://store.steampowered.com/app/2054970/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -992,18 +992,6 @@
           "final_price": 6.39,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg?t=1796824070",
           "store_url": "https://store.steampowered.com/app/5279840/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "4019220",
-          "name": "Dressmaker",
-          "discount_percent": 20,
-          "original_price": 14.99,
-          "final_price": 11.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4019220/7f07d1dd7a97e00694481ee7747940989dc5820c/capsule_231x87.jpg?t=1796732691",
-          "store_url": "https://store.steampowered.com/app/4019220/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1038,20 +1026,20 @@
           "discount_percent": 20,
           "original_price": 24.99,
           "final_price": 19.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/15aa660c706316a7fbfe96ba3e71193dbe7aa3f2/capsule_231x87_alt_assets_2.jpg?t=1796685418",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4139890/b80fdc41bbafc01d03602f612dcbcde71f56525b/header_alt_assets_2.jpg?t=1796685418",
           "store_url": "https://store.steampowered.com/app/4139890/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797876021,
+          "source": "featured",
           "type": "app"
         },
         {
-          "id": "4078430",
-          "name": "STAR WARS: Galactic Racer™",
+          "id": "333640",
+          "name": "Caves of Qud",
           "discount_percent": 20,
-          "original_price": 59.99,
-          "final_price": 47.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/18d6e0c2538931ba38490c9276c9f5027f97ea83/capsule_231x87_alt_assets_0.jpg?t=1796720978",
-          "store_url": "https://store.steampowered.com/app/4078430/",
+          "original_price": 29.99,
+          "final_price": 23.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/333640/aba27ae845d4aa6f9e7bee87fcac2e46f3fe1413/capsule_231x87.jpg?t=1796680664",
+          "store_url": "https://store.steampowered.com/app/333640/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1122,7 +1110,7 @@
           "discount_percent": 10,
           "original_price": 49.99,
           "final_price": 44.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796805494",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3734220/d1506ed1c83ae8b6df13c5ea86f68f6a5ec04b2f/header.jpg?t=1796838755",
           "store_url": "https://store.steampowered.com/app/3734220/",
           "expires_at": 1797876036,
           "source": "featured",
