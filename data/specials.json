@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T14:26:35Z",
-  "generated_at_local": "2026-12-12 22:26 (UTC+8)",
+  "generated_at": "2026-12-12T20:21:03Z",
+  "generated_at_local": "2026-12-13 04:21 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -280,6 +280,18 @@
           "type": "app"
         },
         {
+          "id": "78134",
+          "name": "MONSTER HUNTER SERIES PACK",
+          "discount_percent": 58,
+          "original_price": 544.0,
+          "final_price": 149.55,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
+          "store_url": "https://store.steampowered.com/app/78134/",
+          "expires_at": null,
+          "source": "featured",
+          "type": "app"
+        },
+        {
           "id": "2835570",
           "name": "恶魔轮盘",
           "discount_percent": 50,
@@ -297,10 +309,10 @@
           "discount_percent": 50,
           "original_price": 58.0,
           "final_price": 29.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/fba7289f4c7e90ae9c0caa87e4225f3f9111d7dd/capsule_231x87.jpg?t=1776125684",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
           "store_url": "https://store.steampowered.com/app/367520/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797271200,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -352,18 +364,6 @@
           "type": "app"
         },
         {
-          "id": "1217060",
-          "name": "枪火重生",
-          "discount_percent": 45,
-          "original_price": 68.0,
-          "final_price": 37.4,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/0cca74f39c36389ba902a8c904e22f8ba9abfaad/capsule_231x87_schinese.jpg?t=1796718463",
-          "store_url": "https://store.steampowered.com/app/1217060/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3764200",
           "name": "Resident Evil Requiem",
           "discount_percent": 43,
@@ -393,10 +393,10 @@
           "discount_percent": 38,
           "original_price": 33.0,
           "final_price": 20.46,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/8f65bb2b78d37a9147aa79c970a51610e6955bf1/capsule_231x87.jpg?t=1792508550",
           "store_url": "https://store.steampowered.com/app/4001890/",
-          "expires_at": 1797523200,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -453,10 +453,10 @@
           "discount_percent": 30,
           "original_price": 298.0,
           "final_price": 208.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/f72b0d0ef7d7beed96998f1ac0bdfb788a01845f/capsule_231x87.jpg?t=1796699261",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/eafc0bd06e9872144cfe3ec344ee697c24532775/header_alt_assets_0.jpg?t=1796699261",
           "store_url": "https://store.steampowered.com/app/2288340/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -489,10 +489,10 @@
           "discount_percent": 25,
           "original_price": 198.0,
           "final_price": 148.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796956307",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796956307",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -520,6 +520,18 @@
           "type": "app"
         },
         {
+          "id": "1799840",
+          "name": "Queen’s Domain | 女王魔域",
+          "discount_percent": 20,
+          "original_price": 70.0,
+          "final_price": 56.0,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/708a6935bf0be5d74969fe27c3c538a7ef3f4af8/capsule_231x87_schinese.jpg?t=1796296483",
+          "store_url": "https://store.steampowered.com/app/1799840/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "5275590",
           "name": "Dirt Town",
           "discount_percent": 20,
@@ -529,18 +541,6 @@
           "store_url": "https://store.steampowered.com/app/5275590/",
           "expires_at": null,
           "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "78920",
-          "name": "Big Walk and PEAK\t",
-          "discount_percent": 18,
-          "original_price": 111.0,
-          "final_price": 82.35,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78920/my04uwve5ivnm8lt/c0d0045e79b05e38bda73e37952b6f2529ea48dd/header_ratio.jpg?t=1785847914",
-          "store_url": "https://store.steampowered.com/app/78920/",
-          "expires_at": null,
-          "source": "featured",
           "type": "app"
         },
         {
@@ -573,10 +573,10 @@
           "discount_percent": 10,
           "original_price": 55.0,
           "final_price": 49.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/9ae9c54e3eb22d108951634488ab3d1ece84db6b/capsule_231x87_alt_assets_3_schinese.jpg?t=1796994197",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/dae2e6887b68066fd6ba46d17ffc77a79844487b/header_alt_assets_3_schinese.jpg?t=1796994197",
           "store_url": "https://store.steampowered.com/app/4348910/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         }
       ]
@@ -620,18 +620,6 @@
           "final_price": 5.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_231x87.jpg?t=1795528347",
           "store_url": "https://store.steampowered.com/app/2208920/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "534380",
-          "name": "Dying Light 2 Stay Human: Reloaded Edition",
-          "discount_percent": 90,
-          "original_price": 59.99,
-          "final_price": 5.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/e67370be55f518fbfb3dd41a6718e06ddcded4d2/capsule_231x87.jpg?t=1796909649",
-          "store_url": "https://store.steampowered.com/app/534380/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -901,6 +889,18 @@
           "type": "app"
         },
         {
+          "id": "3940610",
+          "name": "EA SPORTS™ Madden NFL 27",
+          "discount_percent": 50,
+          "original_price": 99.99,
+          "final_price": 49.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940610/2db4e6d46f6a657c67d41482e1bdef48cc007473/capsule_231x87_alt_assets_1.jpg?t=1796904874",
+          "store_url": "https://store.steampowered.com/app/3940610/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3764200",
           "name": "Resident Evil Requiem",
           "discount_percent": 43,
@@ -1002,10 +1002,10 @@
           "discount_percent": 25,
           "original_price": 19.99,
           "final_price": 14.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/44da9fb07ebe477387355d7fce29560b55125cce/capsule_231x87.jpg?t=1785911674",
           "store_url": "https://store.steampowered.com/app/1478500/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1014,10 +1014,10 @@
           "discount_percent": 25,
           "original_price": 19.99,
           "final_price": 14.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg?t=1797001238",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
           "store_url": "https://store.steampowered.com/app/1030300/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797271200,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1098,7 +1098,7 @@
           "discount_percent": 15,
           "original_price": 7.99,
           "final_price": 6.79,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/30b68f24092aeeac91c65d7a7a2c1458b6acea64/capsule_231x87.jpg?t=1797077048",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/30b68f24092aeeac91c65d7a7a2c1458b6acea64/capsule_231x87.jpg?t=1797090838",
           "store_url": "https://store.steampowered.com/app/4824220/",
           "expires_at": null,
           "source": "deep",
