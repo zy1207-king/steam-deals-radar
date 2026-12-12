@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-11T20:27:33Z",
-  "generated_at_local": "2026-12-12 04:27 (UTC+8)",
+  "generated_at": "2026-12-12T02:51:29Z",
+  "generated_at_local": "2026-12-12 10:51 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,7 +13,7 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 48,
+      "count": 47,
       "items": [
         {
           "id": "448510",
@@ -74,18 +74,6 @@
           "expires_at": null,
           "source": "deep",
           "type": "app"
-        },
-        {
-          "id": "1150220",
-          "name": "Dying Light 2: Stay Human Digital Extras Edition",
-          "discount_percent": 90,
-          "original_price": 238.0,
-          "final_price": 23.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/ee7997d8a4f25c725aeb41e27a1b70090207f21d/header_ratio_schinese.jpg?t=1738590604",
-          "store_url": "https://store.steampowered.com/bundle/1150220/",
-          "expires_at": 1797530400,
-          "source": "featured",
-          "type": "bundle"
         },
         {
           "id": "1282100",
@@ -201,7 +189,7 @@
           "discount_percent": 65,
           "original_price": 64.0,
           "final_price": 22.4,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/dadbf3c42fcaf90553af21248b121d7c7b498829/capsule_231x87_alt_assets_0_schinese.jpg?t=1796959413",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/dadbf3c42fcaf90553af21248b121d7c7b498829/capsule_231x87_alt_assets_0_schinese.jpg?t=1797027321",
           "store_url": "https://store.steampowered.com/app/8870/",
           "expires_at": null,
           "source": "deep",
@@ -309,22 +297,10 @@
           "discount_percent": 50,
           "original_price": 58.0,
           "final_price": 29.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/fba7289f4c7e90ae9c0caa87e4225f3f9111d7dd/capsule_231x87.jpg?t=1776125684",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/367520/3c3489495136b26b34f8a9543c7f5645b99d388c/header.jpg?t=1776125684",
           "store_url": "https://store.steampowered.com/app/367520/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "252490",
-          "name": "Rust",
-          "discount_percent": 50,
-          "original_price": 138.0,
-          "final_price": 69.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/252490/21aac0b6e20e1ba12f635e7deb730e32a51afbd5/capsule_231x87.jpg?t=1781536981",
-          "store_url": "https://store.steampowered.com/app/252490/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797271200,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -513,10 +489,10 @@
           "discount_percent": 25,
           "original_price": 198.0,
           "final_price": 148.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796956307",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796956307",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -537,10 +513,10 @@
           "discount_percent": 20,
           "original_price": 19.0,
           "final_price": 15.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1796959331",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/6af823df0bcf7678fe15d754c2c59bfa752396ea/capsule_231x87.jpg?t=1796959331",
           "store_url": "https://store.steampowered.com/app/5589670/",
-          "expires_at": 1798135237,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -551,6 +527,18 @@
           "final_price": 56.0,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/708a6935bf0be5d74969fe27c3c538a7ef3f4af8/capsule_231x87_schinese.jpg?t=1796296483",
           "store_url": "https://store.steampowered.com/app/1799840/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "5275590",
+          "name": "Dirt Town",
+          "discount_percent": 20,
+          "original_price": 87.0,
+          "final_price": 69.6,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5275590/4b6066e0bd584f3e24711e3f3910f18bf3964b27/capsule_231x87.jpg?t=1796392453",
+          "store_url": "https://store.steampowered.com/app/5275590/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -601,18 +589,6 @@
       "count": 46,
       "items": [
         {
-          "id": "8850",
-          "name": "BioShock® 2",
-          "discount_percent": 90,
-          "original_price": 19.99,
-          "final_price": 2.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8850/capsule_231x87.jpg?t=1796926904",
-          "store_url": "https://store.steampowered.com/app/8850/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "361420",
           "name": "ASTRONEER",
           "discount_percent": 90,
@@ -630,7 +606,7 @@
           "discount_percent": 90,
           "original_price": 39.99,
           "final_price": 3.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1781038162",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/996580/header.jpg?t=1797034079",
           "store_url": "https://store.steampowered.com/app/996580/",
           "expires_at": 1797530400,
           "source": "featured",
@@ -702,7 +678,7 @@
           "discount_percent": 78,
           "original_price": 59.97,
           "final_price": 7.54,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/1417/vojshx5qg54jyp9p/b422e0e460a2c21eb543898b4442b822e669c912/header_ratio.jpg?t=1796953167",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/1417/vojshx5qg54jyp9p/b422e0e460a2c21eb543898b4442b822e669c912/header_ratio.jpg?t=1797028232",
           "store_url": "https://store.steampowered.com/app/1417/",
           "expires_at": null,
           "source": "featured",
@@ -750,7 +726,7 @@
           "discount_percent": 65,
           "original_price": 19.99,
           "final_price": 7.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/0131086c992c23a9750c4161ebf0cd4e8d785136/capsule_231x87_alt_assets_0.jpg?t=1796959413",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/8870/0131086c992c23a9750c4161ebf0cd4e8d785136/capsule_231x87_alt_assets_0.jpg?t=1797027321",
           "store_url": "https://store.steampowered.com/app/8870/",
           "expires_at": null,
           "source": "deep",
@@ -824,18 +800,6 @@
           "final_price": 39.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/92d7aa92bafdd80d200ef25467a3680cf525836a/capsule_231x87.jpg?t=1796237638",
           "store_url": "https://store.steampowered.com/app/4356430/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1284190",
-          "name": "The Planet Crafter",
-          "discount_percent": 50,
-          "original_price": 23.99,
-          "final_price": 11.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/2a6972217abe162208b47b2520a8fb52f96f1c12/capsule_231x87_alt_assets_14.jpg?t=1796740334",
-          "store_url": "https://store.steampowered.com/app/1284190/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1014,7 +978,7 @@
           "discount_percent": 25,
           "original_price": 7.99,
           "final_price": 5.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/2a81c3991686d00abdb21127ad85a2fdd6e83020/capsule_231x87.jpg?t=1797008738",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/2a81c3991686d00abdb21127ad85a2fdd6e83020/capsule_231x87.jpg?t=1797039131",
           "store_url": "https://store.steampowered.com/app/4738100/",
           "expires_at": null,
           "source": "deep",
@@ -1105,6 +1069,18 @@
           "type": "app"
         },
         {
+          "id": "3669870",
+          "name": "CONTROL Resonant",
+          "discount_percent": 20,
+          "original_price": 59.99,
+          "final_price": 47.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/3b76a9997d1d6bf3dea86bee9160a4ddac8b5b2d/capsule_231x87_alt_assets_0.jpg?t=1796909401",
+          "store_url": "https://store.steampowered.com/app/3669870/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3751260",
           "name": "The Blood of Dawnwalker",
           "discount_percent": 20,
@@ -1124,6 +1100,18 @@
           "final_price": 6.79,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/30b68f24092aeeac91c65d7a7a2c1458b6acea64/capsule_231x87.jpg?t=1796918418",
           "store_url": "https://store.steampowered.com/app/4824220/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2870790",
+          "name": "Dumpster Gang",
+          "discount_percent": 15,
+          "original_price": 9.99,
+          "final_price": 8.49,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/445964dd45c198cc6c524bb29b1dc7b519aeda09/capsule_231x87.jpg?t=1796397053",
+          "store_url": "https://store.steampowered.com/app/2870790/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
