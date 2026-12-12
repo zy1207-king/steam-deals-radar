@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T02:51:29Z",
-  "generated_at_local": "2026-12-12 10:51 (UTC+8)",
+  "generated_at": "2026-12-12T08:47:20Z",
+  "generated_at_local": "2026-12-12 16:47 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -172,6 +172,18 @@
           "type": "app"
         },
         {
+          "id": "582010",
+          "name": "Monster Hunter: World",
+          "discount_percent": 74,
+          "original_price": 148.0,
+          "final_price": 38.48,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/capsule_231x87.jpg?t=1791439347",
+          "store_url": "https://store.steampowered.com/app/582010/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1304930",
           "name": "The Outlast Trials",
           "discount_percent": 70,
@@ -328,18 +340,6 @@
           "type": "app"
         },
         {
-          "id": "1384160",
-          "name": "GUILTY GEAR -STRIVE-",
-          "discount_percent": 50,
-          "original_price": 218.0,
-          "final_price": 109.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1384160/078c6f623ab033c4671a61c1f5391a1a915c7576/capsule_231x87.jpg?t=1796974484",
-          "store_url": "https://store.steampowered.com/app/1384160/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1888160",
           "name": "机战佣兵™VI 境界天火™",
           "discount_percent": 50,
@@ -489,10 +489,10 @@
           "discount_percent": 25,
           "original_price": 198.0,
           "final_price": 148.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796956307",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796956307",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -513,10 +513,10 @@
           "discount_percent": 20,
           "original_price": 19.0,
           "final_price": 15.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/6af823df0bcf7678fe15d754c2c59bfa752396ea/capsule_231x87.jpg?t=1796959331",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1796959331",
           "store_url": "https://store.steampowered.com/app/5589670/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1798135237,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -889,6 +889,18 @@
           "type": "app"
         },
         {
+          "id": "3940610",
+          "name": "EA SPORTS™ Madden NFL 27",
+          "discount_percent": 50,
+          "original_price": 99.99,
+          "final_price": 49.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3940610/2db4e6d46f6a657c67d41482e1bdef48cc007473/capsule_231x87_alt_assets_1.jpg?t=1796904874",
+          "store_url": "https://store.steampowered.com/app/3940610/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3764200",
           "name": "Resident Evil Requiem",
           "discount_percent": 43,
@@ -1064,18 +1076,6 @@
           "final_price": 31.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1867240/11d3bb7607c5568c61108fe70e7c670b4940269e/capsule_231x87.jpg?t=1794488577",
           "store_url": "https://store.steampowered.com/app/1867240/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "3669870",
-          "name": "CONTROL Resonant",
-          "discount_percent": 20,
-          "original_price": 59.99,
-          "final_price": 47.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3669870/3b76a9997d1d6bf3dea86bee9160a4ddac8b5b2d/capsule_231x87_alt_assets_0.jpg?t=1796909401",
-          "store_url": "https://store.steampowered.com/app/3669870/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
