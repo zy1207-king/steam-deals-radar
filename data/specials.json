@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T02:45:30Z",
-  "generated_at_local": "2026-12-13 10:45 (UTC+8)",
+  "generated_at": "2026-12-13T08:57:20Z",
+  "generated_at_local": "2026-12-13 16:57 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -172,6 +172,18 @@
           "type": "app"
         },
         {
+          "id": "582010",
+          "name": "Monster Hunter: World",
+          "discount_percent": 74,
+          "original_price": 148.0,
+          "final_price": 38.48,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/capsule_231x87.jpg?t=1791439347",
+          "store_url": "https://store.steampowered.com/app/582010/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1304930",
           "name": "The Outlast Trials",
           "discount_percent": 70,
@@ -179,18 +191,6 @@
           "final_price": 40.8,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1304930/3771c6025f432f2650d8144d10c84fb71ae56b15/capsule_231x87_alt_assets_5.jpg?t=1796927319",
           "store_url": "https://store.steampowered.com/app/1304930/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "636480",
-          "name": "Ravenfield",
-          "discount_percent": 60,
-          "original_price": 68.0,
-          "final_price": 27.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/636480/capsule_231x87.jpg?t=1791381747",
-          "store_url": "https://store.steampowered.com/app/636480/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -239,18 +239,6 @@
           "final_price": 119.2,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3159330/5960b68c44465f7ad8fd75b9dbb277d0cac23479/capsule_231x87_schinese.jpg?t=1792778493",
           "store_url": "https://store.steampowered.com/app/3159330/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "4080220",
-          "name": "EA SPORTS FC™ 27",
-          "discount_percent": 60,
-          "original_price": 448.0,
-          "final_price": 179.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1796407205",
-          "store_url": "https://store.steampowered.com/app/4080220/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -347,6 +335,18 @@
           "final_price": 169.0,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/3011880540e82c06fcca2226453210e713041d18/capsule_231x87_alt_assets_6.jpg?t=1796919836",
           "store_url": "https://store.steampowered.com/app/3768760/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "1217060",
+          "name": "枪火重生",
+          "discount_percent": 45,
+          "original_price": 68.0,
+          "final_price": 37.4,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1217060/0cca74f39c36389ba902a8c904e22f8ba9abfaad/capsule_231x87_schinese.jpg?t=1796718463",
+          "store_url": "https://store.steampowered.com/app/1217060/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -513,10 +513,10 @@
           "discount_percent": 20,
           "original_price": 19.0,
           "final_price": 15.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/6af823df0bcf7678fe15d754c2c59bfa752396ea/capsule_231x87.jpg?t=1797114468",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1797114468",
           "store_url": "https://store.steampowered.com/app/5589670/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1798135237,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -594,10 +594,10 @@
           "discount_percent": 90,
           "original_price": 29.99,
           "final_price": 2.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/e6322c0930655c479429223f28869058456345cc/capsule_231x87.jpg?t=1796940557",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
           "store_url": "https://store.steampowered.com/app/361420/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -805,6 +805,18 @@
           "type": "app"
         },
         {
+          "id": "1284190",
+          "name": "The Planet Crafter",
+          "discount_percent": 50,
+          "original_price": 23.99,
+          "final_price": 11.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/2a6972217abe162208b47b2520a8fb52f96f1c12/capsule_231x87_alt_assets_14.jpg?t=1796740334",
+          "store_url": "https://store.steampowered.com/app/1284190/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3240220",
           "name": "Grand Theft Auto V Enhanced",
           "discount_percent": 50,
@@ -918,10 +930,10 @@
           "discount_percent": 40,
           "original_price": 24.99,
           "final_price": 14.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/capsule_231x87.jpg?t=1794338497",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/108600/header.jpg?t=1794338497",
           "store_url": "https://store.steampowered.com/app/108600/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797271200,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -990,10 +1002,10 @@
           "discount_percent": 25,
           "original_price": 19.99,
           "final_price": 14.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/44da9fb07ebe477387355d7fce29560b55125cce/capsule_231x87.jpg?t=1785911674",
           "store_url": "https://store.steampowered.com/app/1478500/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1093,27 +1105,15 @@
           "type": "app"
         },
         {
-          "id": "4824220",
-          "name": "Meltdown Crew",
-          "discount_percent": 15,
-          "original_price": 7.99,
-          "final_price": 6.79,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4824220/30b68f24092aeeac91c65d7a7a2c1458b6acea64/capsule_231x87.jpg?t=1797090838",
-          "store_url": "https://store.steampowered.com/app/4824220/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2870790",
           "name": "Dumpster Gang",
           "discount_percent": 15,
           "original_price": 9.99,
           "final_price": 8.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg?t=1796397053",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/445964dd45c198cc6c524bb29b1dc7b519aeda09/capsule_231x87.jpg?t=1796397053",
           "store_url": "https://store.steampowered.com/app/2870790/",
-          "expires_at": 1797530436,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
