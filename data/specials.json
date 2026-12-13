@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-12T20:21:03Z",
-  "generated_at_local": "2026-12-13 04:21 (UTC+8)",
+  "generated_at": "2026-12-13T02:45:30Z",
+  "generated_at_local": "2026-12-13 10:45 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -167,18 +167,6 @@
           "final_price": 62.0,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2399830/dce348bb9faef2c1973d04aa8a87bff18e29699b/capsule_231x87.jpg?t=1793226168",
           "store_url": "https://store.steampowered.com/app/2399830/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "582010",
-          "name": "Monster Hunter: World",
-          "discount_percent": 74,
-          "original_price": 148.0,
-          "final_price": 38.48,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/582010/capsule_231x87.jpg?t=1791439347",
-          "store_url": "https://store.steampowered.com/app/582010/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -412,6 +400,18 @@
           "type": "app"
         },
         {
+          "id": "5467120",
+          "name": "装备大师",
+          "discount_percent": 33,
+          "original_price": 29.0,
+          "final_price": 19.43,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5467120/714b92532983af257e60352fd4fee9fb17b4f3bd/capsule_231x87_schinese.jpg?t=1797056592",
+          "store_url": "https://store.steampowered.com/app/5467120/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1943950",
           "name": "Escape the Backrooms",
           "discount_percent": 30,
@@ -489,10 +489,10 @@
           "discount_percent": 25,
           "original_price": 198.0,
           "final_price": 148.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1796956307",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1796956307",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -513,10 +513,10 @@
           "discount_percent": 20,
           "original_price": 19.0,
           "final_price": 15.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1796959331",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/6af823df0bcf7678fe15d754c2c59bfa752396ea/capsule_231x87.jpg?t=1797114468",
           "store_url": "https://store.steampowered.com/app/5589670/",
-          "expires_at": 1798135237,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -573,10 +573,10 @@
           "discount_percent": 10,
           "original_price": 55.0,
           "final_price": 49.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/dae2e6887b68066fd6ba46d17ffc77a79844487b/header_alt_assets_3_schinese.jpg?t=1796994197",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/9ae9c54e3eb22d108951634488ab3d1ece84db6b/capsule_231x87_alt_assets_3_schinese.jpg?t=1796994197",
           "store_url": "https://store.steampowered.com/app/4348910/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         }
       ]
@@ -594,10 +594,10 @@
           "discount_percent": 90,
           "original_price": 29.99,
           "final_price": 2.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/1c44099d86c824a6fd1098a4215097878d68664e/header.jpg?t=1796940557",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/361420/e6322c0930655c479429223f28869058456345cc/capsule_231x87.jpg?t=1796940557",
           "store_url": "https://store.steampowered.com/app/361420/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -620,6 +620,18 @@
           "final_price": 5.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2208920/capsule_231x87.jpg?t=1795528347",
           "store_url": "https://store.steampowered.com/app/2208920/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "534380",
+          "name": "Dying Light 2 Stay Human: Reloaded Edition",
+          "discount_percent": 90,
+          "original_price": 59.99,
+          "final_price": 5.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/534380/e67370be55f518fbfb3dd41a6718e06ddcded4d2/capsule_231x87.jpg?t=1796909649",
+          "store_url": "https://store.steampowered.com/app/534380/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -788,18 +800,6 @@
           "final_price": 26.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3008130/05b270c6a7ea4f3afc5adf92bfb35501e46e7b6a/capsule_231x87.jpg?t=1794831213",
           "store_url": "https://store.steampowered.com/app/3008130/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1284190",
-          "name": "The Planet Crafter",
-          "discount_percent": 50,
-          "original_price": 23.99,
-          "final_price": 11.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1284190/2a6972217abe162208b47b2520a8fb52f96f1c12/capsule_231x87_alt_assets_14.jpg?t=1796740334",
-          "store_url": "https://store.steampowered.com/app/1284190/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -985,27 +985,15 @@
           "type": "app"
         },
         {
-          "id": "4738100",
-          "name": "10 Million Pixels",
-          "discount_percent": 25,
-          "original_price": 7.99,
-          "final_price": 5.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4738100/2a81c3991686d00abdb21127ad85a2fdd6e83020/capsule_231x87.jpg?t=1797039131",
-          "store_url": "https://store.steampowered.com/app/4738100/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1478500",
           "name": "Big Walk",
           "discount_percent": 25,
           "original_price": 19.99,
           "final_price": 14.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/44da9fb07ebe477387355d7fce29560b55125cce/capsule_231x87.jpg?t=1785911674",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
           "store_url": "https://store.steampowered.com/app/1478500/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1014,10 +1002,10 @@
           "discount_percent": 25,
           "original_price": 19.99,
           "final_price": 14.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/825cc71ed73a41c2c172be2ed8c4d970838a4720/header.jpg?t=1797001238",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/9f502d9a3ac6a5dbf39675285bd6c661c55fb456/capsule_231x87.jpg?t=1797001238",
           "store_url": "https://store.steampowered.com/app/1030300/",
-          "expires_at": 1797271200,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1040,6 +1028,18 @@
           "final_price": 44.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3751950/e38674a3067b5ac028974bbfb42c835d0cf27122/capsule_231x87.jpg?t=1795534981",
           "store_url": "https://store.steampowered.com/app/3751950/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "5279840",
+          "name": "SCRAPSCRAP",
+          "discount_percent": 20,
+          "original_price": 7.99,
+          "final_price": 6.39,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5279840/ac107231ed0c66947858b3b17e620f28914d848e/capsule_231x87.jpg?t=1797020757",
+          "store_url": "https://store.steampowered.com/app/5279840/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1110,10 +1110,10 @@
           "discount_percent": 15,
           "original_price": 9.99,
           "final_price": 8.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/445964dd45c198cc6c524bb29b1dc7b519aeda09/capsule_231x87.jpg?t=1796397053",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2870790/1e0fea89a4a95421f61a597e3ca46ab7708ec3bf/header.jpg?t=1796397053",
           "store_url": "https://store.steampowered.com/app/2870790/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530436,
+          "source": "featured",
           "type": "app"
         },
         {
