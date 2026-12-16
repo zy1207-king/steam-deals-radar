@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-15T20:17:47Z",
-  "generated_at_local": "2026-12-16 04:17 (UTC+8)",
+  "generated_at": "2026-12-16T01:58:27Z",
+  "generated_at_local": "2026-12-16 09:58 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,7 +13,7 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 48,
+      "count": 46,
       "items": [
         {
           "id": "448510",
@@ -86,18 +86,6 @@
           "expires_at": null,
           "source": "deep",
           "type": "app"
-        },
-        {
-          "id": "1150220",
-          "name": "Dying Light 2: Stay Human Digital Extras Edition",
-          "discount_percent": 90,
-          "original_price": 238.0,
-          "final_price": 23.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/ee7997d8a4f25c725aeb41e27a1b70090207f21d/header_ratio_schinese.jpg?t=1738590604",
-          "store_url": "https://store.steampowered.com/bundle/1150220/",
-          "expires_at": 1797530400,
-          "source": "featured",
-          "type": "bundle"
         },
         {
           "id": "1282100",
@@ -280,30 +268,6 @@
           "type": "app"
         },
         {
-          "id": "78134",
-          "name": "MONSTER HUNTER SERIES PACK",
-          "discount_percent": 58,
-          "original_price": 544.0,
-          "final_price": 149.55,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78134/oxcj0ctncsm5bvfu/7acde182204b33b29051f21194aa338d3610ed9b/header_ratio.jpg?t=1782407249",
-          "store_url": "https://store.steampowered.com/app/78134/",
-          "expires_at": null,
-          "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "1601580",
-          "name": "冰汽时代2",
-          "discount_percent": 55,
-          "original_price": 149.0,
-          "final_price": 67.05,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1601580/2c5b053c630a9cb57fa71e6eb018c2a0b008c05b/capsule_231x87.jpg?t=1797276661",
-          "store_url": "https://store.steampowered.com/app/1601580/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2835570",
           "name": "恶魔轮盘",
           "discount_percent": 50,
@@ -424,6 +388,18 @@
           "type": "app"
         },
         {
+          "id": "3216520",
+          "name": "Sandcastle  |  沙堡",
+          "discount_percent": 30,
+          "original_price": 25.0,
+          "final_price": 17.5,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7db8d308395d2a111dbe026b5b064ee93e502d9a/header_schinese.jpg?t=1797358769",
+          "store_url": "https://store.steampowered.com/app/3216520/",
+          "expires_at": 1798567224,
+          "source": "featured",
+          "type": "app"
+        },
+        {
           "id": "1943950",
           "name": "Escape the Backrooms",
           "discount_percent": 30,
@@ -501,10 +477,10 @@
           "discount_percent": 25,
           "original_price": 198.0,
           "final_price": 148.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/header.jpg?t=1797310963",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2246340/970508d58e4f11f6f9ff3e2921b7eec558a50af8/capsule_231x87.jpg?t=1797310963",
           "store_url": "https://store.steampowered.com/app/2246340/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -573,10 +549,10 @@
           "discount_percent": 10,
           "original_price": 55.0,
           "final_price": 49.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4348910/dae2e6887b68066fd6ba46d17ffc77a79844487b/header_alt_assets_3_schinese.jpg?t=1797226482",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4348910/9ae9c54e3eb22d108951634488ab3d1ece84db6b/capsule_231x87_alt_assets_3_schinese.jpg?t=1797226482",
           "store_url": "https://store.steampowered.com/app/4348910/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -618,10 +594,10 @@
           "discount_percent": 90,
           "original_price": 37.49,
           "final_price": 3.74,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1149460/a488275e9860a6170c82ed9b1eca77fb766eb789/header.jpg?t=1796853765",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1149460/a28c2bdd92b1f282815ad66a7beb41b175ae244c/capsule_231x87.jpg?t=1796853765",
           "store_url": "https://store.steampowered.com/app/1149460/",
-          "expires_at": 1797530400,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -656,18 +632,6 @@
           "final_price": 5.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/e67370be55f518fbfb3dd41a6718e06ddcded4d2/capsule_231x87.jpg?t=1796909649",
           "store_url": "https://store.steampowered.com/app/534380/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "7670",
-          "name": "BioShock™ (2007)",
-          "discount_percent": 80,
-          "original_price": 19.99,
-          "final_price": 3.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1796926728",
-          "store_url": "https://store.steampowered.com/app/7670/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -805,6 +769,18 @@
           "type": "app"
         },
         {
+          "id": "3008130",
+          "name": "Dying Light: The Beast",
+          "discount_percent": 55,
+          "original_price": 59.99,
+          "final_price": 26.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3008130/05b270c6a7ea4f3afc5adf92bfb35501e46e7b6a/capsule_231x87.jpg?t=1794831213",
+          "store_url": "https://store.steampowered.com/app/3008130/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3240220",
           "name": "Grand Theft Auto V Enhanced",
           "discount_percent": 50,
@@ -812,6 +788,18 @@
           "final_price": 14.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/a318bd9affe8eee32984b18794b273c256e9b2d6/capsule_231x87.jpg?t=1781187782",
           "store_url": "https://store.steampowered.com/app/3240220/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "1384160",
+          "name": "GUILTY GEAR -STRIVE-",
+          "discount_percent": 50,
+          "original_price": 39.99,
+          "final_price": 19.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384160/078c6f623ab033c4671a61c1f5391a1a915c7576/capsule_231x87.jpg?t=1796974484",
+          "store_url": "https://store.steampowered.com/app/1384160/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -901,18 +889,6 @@
           "type": "app"
         },
         {
-          "id": "1643320",
-          "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-          "discount_percent": 40,
-          "original_price": 59.99,
-          "final_price": 35.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_231x87.jpg?t=1797347610",
-          "store_url": "https://store.steampowered.com/app/1643320/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3357650",
           "name": "PRAGMATA",
           "discount_percent": 34,
@@ -930,10 +906,10 @@
           "discount_percent": 30,
           "original_price": 9.99,
           "final_price": 6.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/32a096d34be1472a135bf1cf2dfd60d1660f8f4a/header.jpg?t=1797358769",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/f79efaa7df72512532f4cb89c976a7cefd5ed172/capsule_231x87.jpg?t=1797358769",
           "store_url": "https://store.steampowered.com/app/3216520/",
-          "expires_at": 1798567224,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -942,10 +918,10 @@
           "discount_percent": 30,
           "original_price": 29.99,
           "final_price": 20.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/8842830ed7d7cde15ef094d59bd7f06e48c48955/capsule_231x87_alt_assets_4.jpg?t=1797307552",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
           "store_url": "https://store.steampowered.com/app/1623730/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797526800,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1110,10 +1086,10 @@
           "discount_percent": 12,
           "original_price": 17.99,
           "final_price": 15.83,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/69bee58f08475dbc59172fde51850c1eb5662a23/capsule_231x87.jpg?t=1797241545",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/29a4f4719ab13747f5db9105eadf43fa60b285bc/header.jpg?t=1797241545",
           "store_url": "https://store.steampowered.com/app/3797790/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1798048853,
+          "source": "featured",
           "type": "app"
         },
         {
