@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T01:58:27Z",
-  "generated_at_local": "2026-12-16 09:58 (UTC+8)",
+  "generated_at": "2026-12-16T07:55:56Z",
+  "generated_at_local": "2026-12-16 15:55 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -21,8 +21,20 @@
           "discount_percent": 90,
           "original_price": 68.0,
           "final_price": 6.8,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/capsule_231x87_schinese.jpg?t=1788969012",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/448510/header_schinese.jpg?t=1788969012",
           "store_url": "https://store.steampowered.com/app/448510/",
+          "expires_at": 1797530400,
+          "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "815370",
+          "name": "绿色地狱",
+          "discount_percent": 90,
+          "original_price": 80.0,
+          "final_price": 8.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/6cd4d1f20d34cd1346e0fc93ee354f8f9ac7bcf8/capsule_231x87_schinese.jpg?t=1783077147",
+          "store_url": "https://store.steampowered.com/app/815370/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -124,6 +136,18 @@
           "type": "app"
         },
         {
+          "id": "1446780",
+          "name": "MONSTER HUNTER RISE",
+          "discount_percent": 80,
+          "original_price": 198.0,
+          "final_price": 39.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1446780/capsule_231x87.jpg?t=1792548454",
+          "store_url": "https://store.steampowered.com/app/1446780/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "812140",
           "name": "Assassin's Creed® Odyssey",
           "discount_percent": 80,
@@ -143,6 +167,18 @@
           "final_price": 22.0,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/capsule_231x87.jpg?t=1777572925",
           "store_url": "https://store.steampowered.com/app/1092790/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "787480",
+          "name": "Phoenix Wright: Ace Attorney Trilogy",
+          "discount_percent": 75,
+          "original_price": 148.0,
+          "final_price": 37.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/787480/capsule_231x87.jpg?t=1768866317",
+          "store_url": "https://store.steampowered.com/app/787480/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -244,18 +280,6 @@
           "type": "app"
         },
         {
-          "id": "2668510",
-          "name": "Red Dead Redemption",
-          "discount_percent": 60,
-          "original_price": 249.0,
-          "final_price": 99.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2668510/ad1f275dd8e5a10aa7016b7392cd03ec10788e7b/capsule_231x87_schinese.jpg?t=1781132266",
-          "store_url": "https://store.steampowered.com/app/2668510/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "4356430",
           "name": "《NBA 2K27》",
           "discount_percent": 60,
@@ -333,10 +357,10 @@
           "discount_percent": 50,
           "original_price": 338.0,
           "final_price": 169.0,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3768760/02b4d5a10e71ab41ed0258064800f9414852e90d/header_alt_assets_6.jpg?t=1796919836",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/3011880540e82c06fcca2226453210e713041d18/capsule_231x87_alt_assets_6.jpg?t=1796919836",
           "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": 1797444000,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -393,10 +417,10 @@
           "discount_percent": 30,
           "original_price": 25.0,
           "final_price": 17.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3216520/7db8d308395d2a111dbe026b5b064ee93e502d9a/header_schinese.jpg?t=1797358769",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3216520/56833d7f129749a7f367075ca021811c7de74bbc/capsule_231x87_schinese.jpg?t=1797358769",
           "store_url": "https://store.steampowered.com/app/3216520/",
-          "expires_at": 1798567224,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -433,18 +457,6 @@
           "store_url": "https://store.steampowered.com/app/1623730/",
           "expires_at": 1797526800,
           "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "3156770",
-          "name": "Witchfire",
-          "discount_percent": 30,
-          "original_price": 139.0,
-          "final_price": 97.3,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3156770/8534175074606b4c36191d3446d10d5e377dc6c3/capsule_231x87.jpg?t=1796999425",
-          "store_url": "https://store.steampowered.com/app/3156770/",
-          "expires_at": null,
-          "source": "deep",
           "type": "app"
         },
         {
@@ -554,18 +566,6 @@
           "expires_at": null,
           "source": "deep",
           "type": "app"
-        },
-        {
-          "id": "4893850",
-          "name": "男性止步！美女公寓的秘密",
-          "discount_percent": 10,
-          "original_price": 77.0,
-          "final_price": 69.3,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4893850/a76df290a8dcc990796548c3442cf622450945f6/capsule_231x87_alt_assets_0_schinese.jpg?t=1797315981",
-          "store_url": "https://store.steampowered.com/app/4893850/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
         }
       ]
     },
@@ -632,6 +632,18 @@
           "final_price": 5.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/e67370be55f518fbfb3dd41a6718e06ddcded4d2/capsule_231x87.jpg?t=1796909649",
           "store_url": "https://store.steampowered.com/app/534380/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "7670",
+          "name": "BioShock™ (2007)",
+          "discount_percent": 80,
+          "original_price": 19.99,
+          "final_price": 3.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1796926728",
+          "store_url": "https://store.steampowered.com/app/7670/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1030,18 +1042,6 @@
           "store_url": "https://store.steampowered.com/app/5275590/",
           "expires_at": 1797616835,
           "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "5533400",
-          "name": "Dropnauts",
-          "discount_percent": 20,
-          "original_price": 24.99,
-          "final_price": 19.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5533400/d6d2b6b9b2282d78400babbfd6bb3ff6c37903f9/capsule_231x87.jpg?t=1797271287",
-          "store_url": "https://store.steampowered.com/app/5533400/",
-          "expires_at": null,
-          "source": "deep",
           "type": "app"
         },
         {
