@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-16T07:55:56Z",
-  "generated_at_local": "2026-12-16 15:55 (UTC+8)",
+  "generated_at": "2026-12-16T13:53:37Z",
+  "generated_at_local": "2026-12-16 21:53 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -13,7 +13,7 @@
       "label": "中国区",
       "currency": "CNY",
       "symbol": "¥",
-      "count": 46,
+      "count": 47,
       "items": [
         {
           "id": "448510",
@@ -21,7 +21,7 @@
           "discount_percent": 90,
           "original_price": 68.0,
           "final_price": 6.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/448510/header_schinese.jpg?t=1788969012",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/448510/header_schinese.jpg?t=1797421491",
           "store_url": "https://store.steampowered.com/app/448510/",
           "expires_at": 1797530400,
           "source": "featured",
@@ -297,7 +297,7 @@
           "discount_percent": 50,
           "original_price": 12.0,
           "final_price": 6.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2835570/capsule_231x87_schinese.jpg?t=1783085442",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2835570/capsule_231x87_schinese.jpg?t=1797423320",
           "store_url": "https://store.steampowered.com/app/2835570/",
           "expires_at": null,
           "source": "deep",
@@ -313,18 +313,6 @@
           "store_url": "https://store.steampowered.com/app/3240220/",
           "expires_at": 1797530400,
           "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "3065800",
-          "name": "失落星船：马拉松",
-          "discount_percent": 50,
-          "original_price": 168.0,
-          "final_price": 84.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3065800/28ac1673e54b0066553ec57e8ad5e2d75d70c052/capsule_231x87_schinese.jpg?t=1797357696",
-          "store_url": "https://store.steampowered.com/app/3065800/",
-          "expires_at": null,
-          "source": "deep",
           "type": "app"
         },
         {
@@ -381,10 +369,10 @@
           "discount_percent": 38,
           "original_price": 33.0,
           "final_price": 20.46,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4001890/8f65bb2b78d37a9147aa79c970a51610e6955bf1/capsule_231x87.jpg?t=1792508550",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4001890/45c4ddff4901e32c4b8b643e1b97d0d01898d299/header.jpg?t=1792508550",
           "store_url": "https://store.steampowered.com/app/4001890/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797523200,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -508,6 +496,18 @@
           "type": "app"
         },
         {
+          "id": "2567870",
+          "name": "Chained Together",
+          "discount_percent": 20,
+          "original_price": 22.0,
+          "final_price": 17.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2567870/4896377820f547df03a16846629e2ca38957b1a5/capsule_231x87_alt_assets_2_schinese.jpg?t=1797415966",
+          "store_url": "https://store.steampowered.com/app/2567870/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1799840",
           "name": "Queen’s Domain | 女王魔域",
           "discount_percent": 20,
@@ -529,6 +529,18 @@
           "store_url": "https://store.steampowered.com/app/5275590/",
           "expires_at": null,
           "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "78920",
+          "name": "Big Walk and PEAK\t",
+          "discount_percent": 18,
+          "original_price": 111.0,
+          "final_price": 82.35,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/78920/my04uwve5ivnm8lt/c0d0045e79b05e38bda73e37952b6f2529ea48dd/header_ratio.jpg?t=1785847914",
+          "store_url": "https://store.steampowered.com/app/78920/",
+          "expires_at": null,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -632,18 +644,6 @@
           "final_price": 5.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/e67370be55f518fbfb3dd41a6718e06ddcded4d2/capsule_231x87.jpg?t=1796909649",
           "store_url": "https://store.steampowered.com/app/534380/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "7670",
-          "name": "BioShock™ (2007)",
-          "discount_percent": 80,
-          "original_price": 19.99,
-          "final_price": 3.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1796926728",
-          "store_url": "https://store.steampowered.com/app/7670/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -930,10 +930,10 @@
           "discount_percent": 30,
           "original_price": 29.99,
           "final_price": 20.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1623730/191f80e09e0374234a87a87a6a258f7f9a7c1eeb/header_alt_assets_4.jpg?t=1797307552",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/8842830ed7d7cde15ef094d59bd7f06e48c48955/capsule_231x87_alt_assets_4.jpg?t=1797307552",
           "store_url": "https://store.steampowered.com/app/1623730/",
-          "expires_at": 1797526800,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -997,6 +997,18 @@
           "type": "app"
         },
         {
+          "id": "2054970",
+          "name": "Dragon's Dogma 2",
+          "discount_percent": 25,
+          "original_price": 39.99,
+          "final_price": 29.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2054970/capsule_231x87.jpg?t=1791504871",
+          "store_url": "https://store.steampowered.com/app/2054970/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "2246340",
           "name": "Monster Hunter Wilds",
           "discount_percent": 25,
@@ -1026,10 +1038,10 @@
           "discount_percent": 20,
           "original_price": 19.99,
           "final_price": 15.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/a6f01f7863ee0be19fa710061f41799b84c1f371/capsule_231x87.jpg?t=1796296483",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1796296483",
           "store_url": "https://store.steampowered.com/app/1799840/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797444000,
+          "source": "featured",
           "type": "app"
         },
         {
