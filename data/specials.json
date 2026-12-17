@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-17T01:50:28Z",
-  "generated_at_local": "2026-12-17 09:50 (UTC+8)",
+  "generated_at": "2026-12-17T07:56:24Z",
+  "generated_at_local": "2026-12-17 15:56 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -23,6 +23,18 @@
           "final_price": 6.8,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/448510/capsule_231x87_schinese.jpg?t=1797421491",
           "store_url": "https://store.steampowered.com/app/448510/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "815370",
+          "name": "绿色地狱",
+          "discount_percent": 90,
+          "original_price": 80.0,
+          "final_price": 8.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/815370/6cd4d1f20d34cd1346e0fc93ee354f8f9ac7bcf8/capsule_231x87_schinese.jpg?t=1783077147",
+          "store_url": "https://store.steampowered.com/app/815370/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -86,18 +98,6 @@
           "expires_at": null,
           "source": "deep",
           "type": "app"
-        },
-        {
-          "id": "1150220",
-          "name": "Dying Light 2: Stay Human Digital Extras Edition",
-          "discount_percent": 90,
-          "original_price": 238.0,
-          "final_price": 23.8,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/subs/1150220/ee7997d8a4f25c725aeb41e27a1b70090207f21d/header_ratio_schinese.jpg?t=1738590604",
-          "store_url": "https://store.steampowered.com/bundle/1150220/",
-          "expires_at": 1797530400,
-          "source": "featured",
-          "type": "bundle"
         },
         {
           "id": "1282100",
@@ -165,10 +165,10 @@
           "discount_percent": 75,
           "original_price": 88.0,
           "final_price": 22.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1092790/capsule_231x87.jpg?t=1777572925",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1092790/header.jpg?t=1777572925",
           "store_url": "https://store.steampowered.com/app/1092790/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1797530400,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -277,18 +277,6 @@
           "store_url": "https://store.steampowered.com/app/261550/",
           "expires_at": 1797526800,
           "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "2668510",
-          "name": "Red Dead Redemption",
-          "discount_percent": 60,
-          "original_price": 249.0,
-          "final_price": 99.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2668510/ad1f275dd8e5a10aa7016b7392cd03ec10788e7b/capsule_231x87_schinese.jpg?t=1781132266",
-          "store_url": "https://store.steampowered.com/app/2668510/",
-          "expires_at": null,
-          "source": "deep",
           "type": "app"
         },
         {
@@ -508,6 +496,18 @@
           "type": "app"
         },
         {
+          "id": "107464",
+          "name": "Drunken Dealer Reflux",
+          "discount_percent": 22,
+          "original_price": 27.0,
+          "final_price": 18.9,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/bundles/107464/9mnlqthxhc20x43i/282bdff032b2d173d492f7131676147c522310bd/header_ratio.jpg?t=1797257584",
+          "store_url": "https://store.steampowered.com/app/107464/",
+          "expires_at": null,
+          "source": "featured",
+          "type": "app"
+        },
+        {
           "id": "5589670",
           "name": "Stuck On Me",
           "discount_percent": 20,
@@ -537,7 +537,7 @@
           "discount_percent": 20,
           "original_price": 118.0,
           "final_price": 94.4,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/61b13b00d891a5942a81b4cb80f9679ff09c20d2/header_schinese.jpg?t=1797469210",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4818880/61b13b00d891a5942a81b4cb80f9679ff09c20d2/header_schinese.jpg?t=1797475390",
           "store_url": "https://store.steampowered.com/app/4818880/",
           "expires_at": 1798653608,
           "source": "featured",
@@ -561,10 +561,10 @@
           "discount_percent": 12,
           "original_price": 55.0,
           "final_price": 48.4,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3797790/35809191dde215209f4e635747507dd24702c7ca/header_schinese.jpg?t=1797241545",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3797790/f47a43a57a5084682a320c42e37612cde9812f3b/capsule_231x87_schinese.jpg?t=1797241545",
           "store_url": "https://store.steampowered.com/app/3797790/",
-          "expires_at": 1798048853,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -656,18 +656,6 @@
           "final_price": 5.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/e67370be55f518fbfb3dd41a6718e06ddcded4d2/capsule_231x87.jpg?t=1796909649",
           "store_url": "https://store.steampowered.com/app/534380/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "7670",
-          "name": "BioShock™ (2007)",
-          "discount_percent": 80,
-          "original_price": 19.99,
-          "final_price": 3.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/7670/capsule_231x87.jpg?t=1796926728",
-          "store_url": "https://store.steampowered.com/app/7670/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -778,18 +766,6 @@
           "store_url": "https://store.steampowered.com/app/2668510/",
           "expires_at": 1797530400,
           "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "4032350",
-          "name": "EA SPORTS™ College Football 27",
-          "discount_percent": 60,
-          "original_price": 99.99,
-          "final_price": 39.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4032350/9fe3f7bc3971418d02ba291647f7509b19f47980/capsule_231x87.jpg?t=1796815444",
-          "store_url": "https://store.steampowered.com/app/4032350/",
-          "expires_at": null,
-          "source": "deep",
           "type": "app"
         },
         {
@@ -910,6 +886,18 @@
           "store_url": "https://store.steampowered.com/app/3764200/",
           "expires_at": 1797530400,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "2552430",
+          "name": "KINGDOM HEARTS -HD 1.5+2.5 ReMIX-",
+          "discount_percent": 40,
+          "original_price": 39.99,
+          "final_price": 23.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2552430/capsule_231x87.jpg?t=1796385773",
+          "store_url": "https://store.steampowered.com/app/2552430/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1054,6 +1042,18 @@
           "store_url": "https://store.steampowered.com/app/5275590/",
           "expires_at": 1797616835,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "4818880",
+          "name": "Sakura no Uta -To Dance Over the Cherry Blossoms-",
+          "discount_percent": 20,
+          "original_price": 34.99,
+          "final_price": 27.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4818880/bccad1c1a40d521ec1afc520c0cfe311d1dc1cd8/capsule_231x87.jpg?t=1797475390",
+          "store_url": "https://store.steampowered.com/app/4818880/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
