@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-19T01:51:22Z",
-  "generated_at_local": "2026-12-19 09:51 (UTC+8)",
+  "generated_at": "2026-12-19T07:45:08Z",
+  "generated_at_local": "2026-12-19 15:45 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -35,6 +35,18 @@
           "final_price": 19.8,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281990/32c71374d9617534661fbfac0ac9fa6849f62215/capsule_231x87.jpg?t=1797529649",
           "store_url": "https://store.steampowered.com/app/281990/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "535930",
+          "name": "双点医院",
+          "discount_percent": 90,
+          "original_price": 198.0,
+          "final_price": 19.8,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/535930/capsule_231x87_schinese.jpg?t=1763648286",
+          "store_url": "https://store.steampowered.com/app/535930/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -160,18 +172,6 @@
           "type": "app"
         },
         {
-          "id": "2124490",
-          "name": "SILENT HILL 2",
-          "discount_percent": 72,
-          "original_price": 278.57,
-          "final_price": 77.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2124490/capsule_231x87.jpg?t=1744248682",
-          "store_url": "https://store.steampowered.com/app/2124490/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1771300",
           "name": "天国：拯救2",
           "discount_percent": 70,
@@ -193,18 +193,6 @@
           "store_url": "https://store.steampowered.com/app/1091500/",
           "expires_at": 1799085600,
           "source": "featured",
-          "type": "app"
-        },
-        {
-          "id": "250900",
-          "name": "The Binding of Isaac: Rebirth",
-          "discount_percent": 67,
-          "original_price": 48.0,
-          "final_price": 15.84,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/250900/capsule_231x87.jpg?t=1731977365",
-          "store_url": "https://store.steampowered.com/app/250900/",
-          "expires_at": null,
-          "source": "deep",
           "type": "app"
         },
         {
@@ -436,6 +424,18 @@
           "type": "app"
         },
         {
+          "id": "949230",
+          "name": "《都市：天际线2》",
+          "discount_percent": 30,
+          "original_price": 198.0,
+          "final_price": 138.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/949230/2b264fcfffbdc89083c626e70d8e5f0b352672a9/capsule_231x87.jpg?t=1796220173",
+          "store_url": "https://store.steampowered.com/app/949230/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1903340",
           "name": "光与影：33号远征队",
           "discount_percent": 30,
@@ -467,6 +467,18 @@
           "final_price": 208.6,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/7b6bd5b490991f24d46bd4a9542a0656a60a70a2/capsule_231x87_schinese.jpg?t=1797360964",
           "store_url": "https://store.steampowered.com/app/4435490/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2288340",
+          "name": "空战奇兵8 希孚之翼 (ACE COMBAT 8: WINGS OF THEVE)",
+          "discount_percent": 30,
+          "original_price": 298.0,
+          "final_price": 208.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2288340/f72b0d0ef7d7beed96998f1ac0bdfb788a01845f/capsule_231x87.jpg?t=1797548492",
+          "store_url": "https://store.steampowered.com/app/2288340/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -515,18 +527,6 @@
           "final_price": 223.5,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/9ebc00142ffce66f708dfdac28cf03959e54ca49/capsule_231x87_alt_assets_7.jpg?t=1797379308",
           "store_url": "https://store.steampowered.com/app/2483190/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "431960",
-          "name": "Wallpaper Engine：壁纸引擎",
-          "discount_percent": 20,
-          "original_price": 22.9,
-          "final_price": 18.32,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/431960/capsule_231x87_schinese.jpg?t=1796771493",
-          "store_url": "https://store.steampowered.com/app/431960/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -786,10 +786,10 @@
           "discount_percent": 50,
           "original_price": 59.99,
           "final_price": 29.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2215430/capsule_231x87.jpg?t=1763409398",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2215430/header.jpg?t=1763409398",
           "store_url": "https://store.steampowered.com/app/2215430/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -954,10 +954,10 @@
           "discount_percent": 30,
           "original_price": 59.99,
           "final_price": 41.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4078430/e1017a02f2a3747c9059d255136fa1331e189b16/header_alt_assets_0.jpg?t=1797531228",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4078430/18d6e0c2538931ba38490c9276c9f5027f97ea83/capsule_231x87_alt_assets_0.jpg?t=1797531228",
           "store_url": "https://store.steampowered.com/app/4078430/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -978,10 +978,10 @@
           "discount_percent": 30,
           "original_price": 69.99,
           "final_price": 48.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/50d218e79ead2650bc6b7360995cc8dd3fbe2c29/capsule_231x87.jpg?t=1797360964",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
