@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T19:37:57Z",
-  "generated_at_local": "2026-12-21 03:37 (UTC+8)",
+  "generated_at": "2026-12-21T02:13:45Z",
+  "generated_at_local": "2026-12-21 10:13 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -577,18 +577,6 @@
           "type": "app"
         },
         {
-          "id": "1142710",
-          "name": "Total War: WARHAMMER III",
-          "discount_percent": 90,
-          "original_price": 59.99,
-          "final_price": 5.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142710/capsule_231x87.jpg?t=1795791045",
-          "store_url": "https://store.steampowered.com/app/1142710/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2183900",
           "name": "Warhammer 40,000: Space Marine 2",
           "discount_percent": 76,
@@ -637,13 +625,13 @@
           "type": "app"
         },
         {
-          "id": "2186680",
-          "name": "Warhammer 40,000: Rogue Trader",
+          "id": "311210",
+          "name": "Call of Duty®: Black Ops III",
           "discount_percent": 75,
-          "original_price": 49.99,
-          "final_price": 12.49,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg?t=1796743300",
-          "store_url": "https://store.steampowered.com/app/2186680/",
+          "original_price": 59.99,
+          "final_price": 14.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/capsule_231x87.jpg?t=1780963650",
+          "store_url": "https://store.steampowered.com/app/311210/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -728,6 +716,18 @@
           "final_price": 27.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813",
           "store_url": "https://store.steampowered.com/app/4080220/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "3240220",
+          "name": "Grand Theft Auto V Enhanced",
+          "discount_percent": 50,
+          "original_price": 29.99,
+          "final_price": 14.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3240220/a318bd9affe8eee32984b18794b273c256e9b2d6/capsule_231x87.jpg?t=1781187782",
+          "store_url": "https://store.steampowered.com/app/3240220/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -966,10 +966,10 @@
           "discount_percent": 30,
           "original_price": 69.99,
           "final_price": 48.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/50d218e79ead2650bc6b7360995cc8dd3fbe2c29/capsule_231x87.jpg?t=1797360964",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1026,10 +1026,10 @@
           "discount_percent": 20,
           "original_price": 8.99,
           "final_price": 7.19,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5335510/471119ea2d95fb96ad91983a5afb8681b022b433/capsule_231x87_alt_assets_0.jpg?t=1797545746",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
           "store_url": "https://store.steampowered.com/app/5335510/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1074,10 +1074,10 @@
           "discount_percent": 20,
           "original_price": 39.99,
           "final_price": 31.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203620/8af4416eb10538ba60047c325789ded4c7f02681/capsule_231x87.jpg?t=1797346238",
           "store_url": "https://store.steampowered.com/app/1203620/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
