@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-22T19:47:32Z",
-  "generated_at_local": "2026-12-23 03:47 (UTC+8)",
+  "generated_at": "2026-12-23T01:57:17Z",
+  "generated_at_local": "2026-12-23 09:57 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -15,18 +15,6 @@
       "symbol": "¥",
       "count": 45,
       "items": [
-        {
-          "id": "1222140",
-          "name": "底特律：化身为人",
-          "discount_percent": 90,
-          "original_price": 136.0,
-          "final_price": 13.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1222140/capsule_231x87_schinese.jpg?t=1667468479",
-          "store_url": "https://store.steampowered.com/app/1222140/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
         {
           "id": "281990",
           "name": "Stellaris",
@@ -316,12 +304,24 @@
           "type": "app"
         },
         {
+          "id": "2185060",
+          "name": "双点博物馆",
+          "discount_percent": 50,
+          "original_price": 158.0,
+          "final_price": 79.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2185060/5841100b4e5a32722697bec9d46fe9db43caa53f/capsule_231x87_alt_assets_5.jpg?t=1797527265",
+          "store_url": "https://store.steampowered.com/app/2185060/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3764200",
           "name": "Resident Evil Requiem",
           "discount_percent": 43,
           "original_price": 348.0,
           "final_price": 198.36,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/64f506b9b6210df6055136e7017f2082957e5b22/capsule_231x87.jpg?t=1797557257",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3764200/64f506b9b6210df6055136e7017f2082957e5b22/capsule_231x87.jpg?t=1797984636",
           "store_url": "https://store.steampowered.com/app/3764200/",
           "expires_at": null,
           "source": "deep",
@@ -412,15 +412,27 @@
           "type": "app"
         },
         {
+          "id": "1623730",
+          "name": "Palworld / 幻兽帕鲁",
+          "discount_percent": 30,
+          "original_price": 108.0,
+          "final_price": 75.6,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/924d7a795e6d9856805dcfbb682f576188b60490/capsule_231x87_alt_assets_4_schinese.jpg?t=1797307552",
+          "store_url": "https://store.steampowered.com/app/1623730/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "2358720",
           "name": "黑神话：悟空",
           "discount_percent": 30,
           "original_price": 268.0,
           "final_price": 187.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/801e841a7975fc29967e30cf799084f4b2987b77/capsule_231x87_schinese.jpg?t=1760601605",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header_schinese.jpg?t=1760601605",
           "store_url": "https://store.steampowered.com/app/2358720/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -429,10 +441,10 @@
           "discount_percent": 30,
           "original_price": 298.0,
           "final_price": 208.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/79d905167ca63114aea0e52cf12111c3c3f5b81e/header_schinese.jpg?t=1797360964",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/7b6bd5b490991f24d46bd4a9542a0656a60a70a2/capsule_231x87_schinese.jpg?t=1797360964",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -441,7 +453,7 @@
           "discount_percent": 30,
           "original_price": 298.0,
           "final_price": 208.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2288340/f72b0d0ef7d7beed96998f1ac0bdfb788a01845f/capsule_231x87.jpg?t=1797845772",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2288340/f72b0d0ef7d7beed96998f1ac0bdfb788a01845f/capsule_231x87.jpg?t=1797977575",
           "store_url": "https://store.steampowered.com/app/2288340/",
           "expires_at": null,
           "source": "deep",
@@ -491,18 +503,6 @@
           "final_price": 223.5,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/9ebc00142ffce66f708dfdac28cf03959e54ca49/capsule_231x87_alt_assets_7.jpg?t=1797379308",
           "store_url": "https://store.steampowered.com/app/2483190/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "5589670",
-          "name": "Stuck On Me",
-          "discount_percent": 20,
-          "original_price": 19.0,
-          "final_price": 15.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589670/6af823df0bcf7678fe15d754c2c59bfa752396ea/capsule_231x87.jpg?t=1797528386",
-          "store_url": "https://store.steampowered.com/app/5589670/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -834,7 +834,7 @@
           "discount_percent": 43,
           "original_price": 69.99,
           "final_price": 39.89,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797557257",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/ce5437442768e38eb575f205ab9397d0264017b0/header.jpg?t=1797984636",
           "store_url": "https://store.steampowered.com/app/3764200/",
           "expires_at": 1799085600,
           "source": "featured",
@@ -848,18 +848,6 @@
           "final_price": 17.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/3d2b6a051a7e2fc4ff654d95d6876c24d6dda13d/capsule_231x87.jpg?t=1794474915",
           "store_url": "https://store.steampowered.com/app/2138330/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "2322010",
-          "name": "God of War Ragnarök",
-          "discount_percent": 40,
-          "original_price": 59.99,
-          "final_price": 35.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_231x87.jpg?t=1776465233",
-          "store_url": "https://store.steampowered.com/app/2322010/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -896,6 +884,18 @@
           "final_price": 39.59,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3357650/3e7cf55cf72a980ac94cf45d4212e8f0cb566f7f/capsule_231x87.jpg?t=1797909207",
           "store_url": "https://store.steampowered.com/app/3357650/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "2622380",
+          "name": "ELDEN RING NIGHTREIGN",
+          "discount_percent": 30,
+          "original_price": 39.99,
+          "final_price": 27.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2622380/8ebc4260af27bc55ba8b88982fd7eb7f970d43c9/capsule_231x87.jpg?t=1791488960",
+          "store_url": "https://store.steampowered.com/app/2622380/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -954,7 +954,7 @@
           "discount_percent": 30,
           "original_price": 69.99,
           "final_price": 48.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797845772",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797977575",
           "store_url": "https://store.steampowered.com/app/2288340/",
           "expires_at": 1799085600,
           "source": "featured",
@@ -966,10 +966,10 @@
           "discount_percent": 30,
           "original_price": 69.99,
           "final_price": 48.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/50d218e79ead2650bc6b7360995cc8dd3fbe2c29/capsule_231x87.jpg?t=1797360964",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1026,10 +1026,10 @@
           "discount_percent": 20,
           "original_price": 8.99,
           "final_price": 7.19,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5335510/471119ea2d95fb96ad91983a5afb8681b022b433/capsule_231x87_alt_assets_0.jpg?t=1797545746",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
           "store_url": "https://store.steampowered.com/app/5335510/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1074,10 +1074,10 @@
           "discount_percent": 20,
           "original_price": 39.99,
           "final_price": 31.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203620/8af4416eb10538ba60047c325789ded4c7f02681/capsule_231x87.jpg?t=1797346238",
           "store_url": "https://store.steampowered.com/app/1203620/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
