@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T08:02:11Z",
-  "generated_at_local": "2026-12-23 16:02 (UTC+8)",
+  "generated_at": "2026-12-23T13:56:48Z",
+  "generated_at_local": "2026-12-23 21:56 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -28,6 +28,18 @@
           "type": "app"
         },
         {
+          "id": "535930",
+          "name": "双点医院",
+          "discount_percent": 90,
+          "original_price": 198.0,
+          "final_price": 19.8,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/535930/capsule_231x87_schinese.jpg?t=1763648286",
+          "store_url": "https://store.steampowered.com/app/535930/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "534380",
           "name": "消逝的光芒2: 重装上阵版",
           "discount_percent": 90,
@@ -35,18 +47,6 @@
           "final_price": 19.8,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/6116fa251dc3277a1cfa1ed1c9889d4415637a71/capsule_231x87_schinese.jpg?t=1797615303",
           "store_url": "https://store.steampowered.com/app/534380/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1142710",
-          "name": "全面战争：战锤3",
-          "discount_percent": 90,
-          "original_price": 298.0,
-          "final_price": 29.8,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142710/fd2737a827aaa64d219981f90e637dd650620e80/capsule_231x87.jpg?t=1797961329",
-          "store_url": "https://store.steampowered.com/app/1142710/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -177,10 +177,10 @@
           "discount_percent": 70,
           "original_price": 298.0,
           "final_price": 89.4,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1091500/4e88035f3a75e69e0ef2005fc611a7fafcb227e1/header_schinese.jpg?t=1794474878",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1091500/47c51dbc7cbec037001f1a23e1289d475be8fd5e/capsule_231x87_schinese.jpg?t=1794474878",
           "store_url": "https://store.steampowered.com/app/1091500/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -225,10 +225,10 @@
           "discount_percent": 60,
           "original_price": 248.0,
           "final_price": 99.2,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813",
           "store_url": "https://store.steampowered.com/app/4080220/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -304,18 +304,6 @@
           "type": "app"
         },
         {
-          "id": "2185060",
-          "name": "双点博物馆",
-          "discount_percent": 50,
-          "original_price": 158.0,
-          "final_price": 79.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2185060/5841100b4e5a32722697bec9d46fe9db43caa53f/capsule_231x87_alt_assets_5.jpg?t=1797527265",
-          "store_url": "https://store.steampowered.com/app/2185060/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3764200",
           "name": "Resident Evil Requiem",
           "discount_percent": 43,
@@ -373,6 +361,18 @@
           "store_url": "https://store.steampowered.com/app/2001120/",
           "expires_at": 1799085600,
           "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "4001890",
+          "name": "渔力全开",
+          "discount_percent": 38,
+          "original_price": 33.0,
+          "final_price": 20.46,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4001890/8f65bb2b78d37a9147aa79c970a51610e6955bf1/capsule_231x87.jpg?t=1797504747",
+          "store_url": "https://store.steampowered.com/app/4001890/",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -465,8 +465,20 @@
           "discount_percent": 25,
           "original_price": 78.0,
           "final_price": 58.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/44da9fb07ebe477387355d7fce29560b55125cce/capsule_231x87.jpg?t=1785911674",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
           "store_url": "https://store.steampowered.com/app/1478500/",
+          "expires_at": 1799085600,
+          "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "553850",
+          "name": "HELLDIVERS™ 绝地潜兵2",
+          "discount_percent": 25,
+          "original_price": 198.0,
+          "final_price": 148.5,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/553850/8bf1da1417c0d7bde96c24382c5f3cd578ae0883/capsule_231x87_schinese.jpg?t=1796723888",
+          "store_url": "https://store.steampowered.com/app/553850/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -501,10 +513,10 @@
           "discount_percent": 20,
           "original_price": 19.0,
           "final_price": 15.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589670/6af823df0bcf7678fe15d754c2c59bfa752396ea/capsule_231x87.jpg?t=1797528386",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5589670/7246f6674aac48d5b848a9df9bcf38dfc376ccac/header.jpg?t=1797528386",
           "store_url": "https://store.steampowered.com/app/5589670/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1798135237,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -527,18 +539,6 @@
           "final_price": 70.4,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2868840/fb0ad136e9eaa4297a1ab3440d88ecb7209f44a2/capsule_231x87.jpg?t=1797608977",
           "store_url": "https://store.steampowered.com/app/2868840/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "3321460",
-          "name": "红色沙漠：增强版",
-          "discount_percent": 20,
-          "original_price": 268.0,
-          "final_price": 214.4,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/b850aad0d2cc638245befbcff22fc9de83988321/capsule_231x87_schinese.jpg?t=1797929664",
-          "store_url": "https://store.steampowered.com/app/3321460/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -572,6 +572,18 @@
           "final_price": 3.74,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1149460/a28c2bdd92b1f282815ad66a7beb41b175ae244c/capsule_231x87.jpg?t=1796853765",
           "store_url": "https://store.steampowered.com/app/1149460/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "1151340",
+          "name": "Fallout 76",
+          "discount_percent": 80,
+          "original_price": 39.99,
+          "final_price": 7.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151340/d827784a61faee53c2dc56a659f9180d355ec456/capsule_231x87.jpg?t=1796144842",
+          "store_url": "https://store.steampowered.com/app/1151340/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -656,18 +668,6 @@
           "final_price": 17.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/ce21314cc82a0f5c19ad1ba80294ad4b04364f66/capsule_231x87.jpg?t=1797938913",
           "store_url": "https://store.steampowered.com/app/1771300/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "632360",
-          "name": "Risk of Rain 2",
-          "discount_percent": 67,
-          "original_price": 24.99,
-          "final_price": 8.24,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/capsule_231x87.jpg?t=1791475448",
-          "store_url": "https://store.steampowered.com/app/632360/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -1026,10 +1026,10 @@
           "discount_percent": 20,
           "original_price": 8.99,
           "final_price": 7.19,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5335510/92148a3acf42721ec2e3fc3791b958d60f8686b9/header_alt_assets_0.jpg?t=1797545746",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5335510/471119ea2d95fb96ad91983a5afb8681b022b433/capsule_231x87_alt_assets_0.jpg?t=1797545746",
           "store_url": "https://store.steampowered.com/app/5335510/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1086,10 +1086,10 @@
           "discount_percent": 20,
           "original_price": 69.99,
           "final_price": 55.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/9fef3b5648defc30432d4b3221296350354b8742/capsule_231x87.jpg?t=1797929664",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798021112",
           "store_url": "https://store.steampowered.com/app/3321460/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
