@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-23T01:57:17Z",
-  "generated_at_local": "2026-12-23 09:57 (UTC+8)",
+  "generated_at": "2026-12-23T08:02:11Z",
+  "generated_at_local": "2026-12-23 16:02 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -23,18 +23,6 @@
           "final_price": 19.8,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/281990/32c71374d9617534661fbfac0ac9fa6849f62215/capsule_231x87.jpg?t=1797529649",
           "store_url": "https://store.steampowered.com/app/281990/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "535930",
-          "name": "双点医院",
-          "discount_percent": 90,
-          "original_price": 198.0,
-          "final_price": 19.8,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/535930/capsule_231x87_schinese.jpg?t=1763648286",
-          "store_url": "https://store.steampowered.com/app/535930/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -237,10 +225,10 @@
           "discount_percent": 60,
           "original_price": 248.0,
           "final_price": 99.2,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4080220/b2e806003c348d3348774cddb10e5b31cd787ecf/capsule_231x87.jpg?t=1797596813",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/ff6a3779f1ca83aae8ad3878454f6c11008ea24d/header.jpg?t=1797596813",
           "store_url": "https://store.steampowered.com/app/4080220/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -263,6 +251,18 @@
           "final_price": 119.2,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4356430/92d7aa92bafdd80d200ef25467a3680cf525836a/capsule_231x87.jpg?t=1796237638",
           "store_url": "https://store.steampowered.com/app/4356430/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "322330",
+          "name": "饥荒联机版",
+          "discount_percent": 50,
+          "original_price": 24.0,
+          "final_price": 12.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322330/5a9d13e19a52032d4e9833326c1b219a4ef73957/capsule_231x87_alt_assets_48_schinese.jpg?t=1797535746",
+          "store_url": "https://store.steampowered.com/app/322330/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -412,27 +412,15 @@
           "type": "app"
         },
         {
-          "id": "1623730",
-          "name": "Palworld / 幻兽帕鲁",
-          "discount_percent": 30,
-          "original_price": 108.0,
-          "final_price": 75.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1623730/924d7a795e6d9856805dcfbb682f576188b60490/capsule_231x87_alt_assets_4_schinese.jpg?t=1797307552",
-          "store_url": "https://store.steampowered.com/app/1623730/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2358720",
           "name": "黑神话：悟空",
           "discount_percent": 30,
           "original_price": 268.0,
           "final_price": 187.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header_schinese.jpg?t=1760601605",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/801e841a7975fc29967e30cf799084f4b2987b77/capsule_231x87_schinese.jpg?t=1760601605",
           "store_url": "https://store.steampowered.com/app/2358720/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -508,6 +496,18 @@
           "type": "app"
         },
         {
+          "id": "5589670",
+          "name": "Stuck On Me",
+          "discount_percent": 20,
+          "original_price": 19.0,
+          "final_price": 15.2,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5589670/6af823df0bcf7678fe15d754c2c59bfa752396ea/capsule_231x87.jpg?t=1797528386",
+          "store_url": "https://store.steampowered.com/app/5589670/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "431960",
           "name": "Wallpaper Engine：壁纸引擎",
           "discount_percent": 20,
@@ -572,18 +572,6 @@
           "final_price": 3.74,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1149460/a28c2bdd92b1f282815ad66a7beb41b175ae244c/capsule_231x87.jpg?t=1796853765",
           "store_url": "https://store.steampowered.com/app/1149460/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1142710",
-          "name": "Total War: WARHAMMER III",
-          "discount_percent": 90,
-          "original_price": 59.99,
-          "final_price": 5.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142710/fd2737a827aaa64d219981f90e637dd650620e80/capsule_231x87.jpg?t=1797961329",
-          "store_url": "https://store.steampowered.com/app/1142710/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -668,6 +656,18 @@
           "final_price": 17.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/ce21314cc82a0f5c19ad1ba80294ad4b04364f66/capsule_231x87.jpg?t=1797938913",
           "store_url": "https://store.steampowered.com/app/1771300/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "632360",
+          "name": "Risk of Rain 2",
+          "discount_percent": 67,
+          "original_price": 24.99,
+          "final_price": 8.24,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/capsule_231x87.jpg?t=1791475448",
+          "store_url": "https://store.steampowered.com/app/632360/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
