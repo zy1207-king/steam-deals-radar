@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-25T19:15:27Z",
-  "generated_at_local": "2026-12-26 03:15 (UTC+8)",
+  "generated_at": "2026-12-26T07:07:47Z",
+  "generated_at_local": "2026-12-26 15:07 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -47,18 +47,6 @@
           "final_price": 19.8,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/6116fa251dc3277a1cfa1ed1c9889d4415637a71/capsule_231x87_schinese.jpg?t=1797615303",
           "store_url": "https://store.steampowered.com/app/534380/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1142710",
-          "name": "全面战争：战锤3",
-          "discount_percent": 90,
-          "original_price": 298.0,
-          "final_price": 29.8,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142710/fd2737a827aaa64d219981f90e637dd650620e80/capsule_231x87.jpg?t=1797961329",
-          "store_url": "https://store.steampowered.com/app/1142710/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -117,10 +105,10 @@
           "discount_percent": 75,
           "original_price": 98.0,
           "final_price": 24.5,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/728880/3ebab1a37d85815dd61b2193adf6232e13446217/header_schinese.jpg?t=1797850430",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/728880/157000546fb1df02a4688dcbe0ffc0127ccf6e8d/capsule_231x87_schinese.jpg?t=1797850430",
           "store_url": "https://store.steampowered.com/app/728880/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -268,6 +256,18 @@
           "type": "app"
         },
         {
+          "id": "105600",
+          "name": "Terraria",
+          "discount_percent": 50,
+          "original_price": 42.0,
+          "final_price": 21.0,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/105600/capsule_231x87.jpg?t=1792530636",
+          "store_url": "https://store.steampowered.com/app/105600/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3240220",
           "name": "Grand Theft Auto V 增强版",
           "discount_percent": 50,
@@ -381,10 +381,10 @@
           "discount_percent": 33,
           "original_price": 77.0,
           "final_price": 51.59,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/capsule_231x87.jpg?t=1727184011",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
           "store_url": "https://store.steampowered.com/app/648800/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -417,10 +417,10 @@
           "discount_percent": 30,
           "original_price": 298.0,
           "final_price": 208.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/79d905167ca63114aea0e52cf12111c3c3f5b81e/header_schinese.jpg?t=1797360964",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/7b6bd5b490991f24d46bd4a9542a0656a60a70a2/capsule_231x87_schinese.jpg?t=1797360964",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -453,10 +453,10 @@
           "discount_percent": 25,
           "original_price": 78.0,
           "final_price": 58.5,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1478500/44da9fb07ebe477387355d7fce29560b55125cce/capsule_231x87.jpg?t=1785911674",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1478500/62eeee1507dbac905e128a62f2ce690550238db0/header.jpg?t=1785911674",
           "store_url": "https://store.steampowered.com/app/1478500/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -601,6 +601,18 @@
           "type": "app"
         },
         {
+          "id": "2399830",
+          "name": "ARK: Survival Ascended",
+          "discount_percent": 75,
+          "original_price": 44.99,
+          "final_price": 11.24,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2399830/dce348bb9faef2c1973d04aa8a87bff18e29699b/capsule_231x87.jpg?t=1797457053",
+          "store_url": "https://store.steampowered.com/app/2399830/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "1174180",
           "name": "Red Dead Redemption 2",
           "discount_percent": 75,
@@ -632,6 +644,18 @@
           "final_price": 17.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1771300/ce21314cc82a0f5c19ad1ba80294ad4b04364f66/capsule_231x87.jpg?t=1797938913",
           "store_url": "https://store.steampowered.com/app/1771300/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
+          "id": "632360",
+          "name": "Risk of Rain 2",
+          "discount_percent": 67,
+          "original_price": 24.99,
+          "final_price": 8.24,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/632360/capsule_231x87.jpg?t=1791475448",
+          "store_url": "https://store.steampowered.com/app/632360/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -805,18 +829,6 @@
           "type": "app"
         },
         {
-          "id": "2322010",
-          "name": "God of War Ragnarök",
-          "discount_percent": 40,
-          "original_price": 59.99,
-          "final_price": 35.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2322010/capsule_231x87.jpg?t=1776465233",
-          "store_url": "https://store.steampowered.com/app/2322010/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "1086940",
           "name": "Baldur's Gate 3",
           "discount_percent": 35,
@@ -870,10 +882,10 @@
           "discount_percent": 30,
           "original_price": 39.99,
           "final_price": 27.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3156770/8534175074606b4c36191d3446d10d5e377dc6c3/capsule_231x87.jpg?t=1796999425",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3156770/3e222a764e93b6f5c10d114a8a82d71f221a7cd9/header.jpg?t=1796999425",
           "store_url": "https://store.steampowered.com/app/3156770/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -882,10 +894,10 @@
           "discount_percent": 30,
           "original_price": 49.99,
           "final_price": 34.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/be3305b02d4db0dffa3458537118423bf2792d7e/header.jpg?t=1797521634",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903340/001d4a5d81e4bb9055b789240e78e04ef6e6da38/capsule_231x87.jpg?t=1797521634",
           "store_url": "https://store.steampowered.com/app/1903340/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -990,10 +1002,10 @@
           "discount_percent": 25,
           "original_price": 69.99,
           "final_price": 52.49,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/27abb1584a118d50d0e3950fd48d557c51981db7/header.jpg?t=1797379308",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2483190/d0d73e4ff499d6cd6fb06f7af898414179997125/capsule_231x87.jpg?t=1797379308",
           "store_url": "https://store.steampowered.com/app/2483190/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1014,10 +1026,10 @@
           "discount_percent": 20,
           "original_price": 19.99,
           "final_price": 15.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/a6f01f7863ee0be19fa710061f41799b84c1f371/capsule_231x87.jpg?t=1797529311",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1797529311",
           "store_url": "https://store.steampowered.com/app/1799840/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -1088,18 +1100,6 @@
           "final_price": 55.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3751260/512cea7b8d6470681fc081ab933290bf14a8f956/capsule_231x87.jpg?t=1797865041",
           "store_url": "https://store.steampowered.com/app/3751260/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "3259780",
-          "name": "FINAL FANTASY RESONANCE",
-          "discount_percent": 10,
-          "original_price": 49.99,
-          "final_price": 44.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3259780/6861c59eb09396b7370536d494c1c1f33f684f14/capsule_231x87.jpg?t=1796385715",
-          "store_url": "https://store.steampowered.com/app/3259780/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
