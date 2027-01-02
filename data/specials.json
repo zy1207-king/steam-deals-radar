@@ -1,6 +1,6 @@
 {
-  "generated_at": "2027-01-01T20:46:00Z",
-  "generated_at_local": "2027-01-02 04:46 (UTC+8)",
+  "generated_at": "2027-01-02T07:39:12Z",
+  "generated_at_local": "2027-01-02 15:39 (UTC+8)",
   "source": "Steam Store Web API",
   "api_endpoints": [
     "https://store.steampowered.com/api/featuredcategories",
@@ -35,18 +35,6 @@
           "final_price": 19.8,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/534380/6116fa251dc3277a1cfa1ed1c9889d4415637a71/capsule_231x87_schinese.jpg?t=1797615303",
           "store_url": "https://store.steampowered.com/app/534380/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1142710",
-          "name": "全面战争：战锤3",
-          "discount_percent": 90,
-          "original_price": 298.0,
-          "final_price": 29.8,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1142710/fd2737a827aaa64d219981f90e637dd650620e80/capsule_231x87.jpg?t=1797961329",
-          "store_url": "https://store.steampowered.com/app/1142710/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -280,18 +268,6 @@
           "type": "app"
         },
         {
-          "id": "3768760",
-          "name": "007 初露锋芒",
-          "discount_percent": 50,
-          "original_price": 298.0,
-          "final_price": 149.0,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3768760/863d9b9782a4e0715f5435db5692eb3620ceaeec/capsule_231x87_schinese.jpg?t=1796919836",
-          "store_url": "https://store.steampowered.com/app/3768760/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "3764200",
           "name": "Resident Evil Requiem",
           "discount_percent": 43,
@@ -352,6 +328,18 @@
           "type": "app"
         },
         {
+          "id": "5175310",
+          "name": "我带过的最差一届",
+          "discount_percent": 35,
+          "original_price": 28.0,
+          "final_price": 18.2,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5175310/7561fba076f506f8d0ef898958b89734a8e9003d/capsule_231x87_schinese.jpg?t=1795427758",
+          "store_url": "https://store.steampowered.com/app/5175310/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "3241660",
           "name": "R.E.P.O.",
           "discount_percent": 35,
@@ -393,8 +381,20 @@
           "discount_percent": 33,
           "original_price": 77.0,
           "final_price": 51.59,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/648800/capsule_231x87.jpg?t=1727184011",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/648800/header.jpg?t=1727184011",
           "store_url": "https://store.steampowered.com/app/648800/",
+          "expires_at": 1799085600,
+          "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "108600",
+          "name": "Project Zomboid",
+          "discount_percent": 33,
+          "original_price": 93.0,
+          "final_price": 62.31,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/capsule_231x87.jpg?t=1794338497",
+          "store_url": "https://store.steampowered.com/app/108600/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -417,10 +417,10 @@
           "discount_percent": 30,
           "original_price": 268.0,
           "final_price": 187.6,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2358720/801e841a7975fc29967e30cf799084f4b2987b77/capsule_231x87_schinese.jpg?t=1760601605",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/header_schinese.jpg?t=1760601605",
           "store_url": "https://store.steampowered.com/app/2358720/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -429,10 +429,10 @@
           "discount_percent": 30,
           "original_price": 298.0,
           "final_price": 208.6,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/79d905167ca63114aea0e52cf12111c3c3f5b81e/header_schinese.jpg?t=1797360964",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4435490/7b6bd5b490991f24d46bd4a9542a0656a60a70a2/capsule_231x87_schinese.jpg?t=1797360964",
           "store_url": "https://store.steampowered.com/app/4435490/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -589,18 +589,6 @@
           "type": "app"
         },
         {
-          "id": "1151340",
-          "name": "Fallout 76",
-          "discount_percent": 80,
-          "original_price": 39.99,
-          "final_price": 7.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1151340/d827784a61faee53c2dc56a659f9180d355ec456/capsule_231x87.jpg?t=1796144842",
-          "store_url": "https://store.steampowered.com/app/1151340/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
           "id": "2183900",
           "name": "Warhammer 40,000: Space Marine 2",
           "discount_percent": 76,
@@ -649,13 +637,13 @@
           "type": "app"
         },
         {
-          "id": "2186680",
-          "name": "Warhammer 40,000: Rogue Trader",
+          "id": "311210",
+          "name": "Call of Duty®: Black Ops III",
           "discount_percent": 75,
-          "original_price": 49.99,
-          "final_price": 12.49,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2186680/ab031cfd5cf227ae2ec17b0ba93c468ec7c06978/capsule_231x87.jpg?t=1796743300",
-          "store_url": "https://store.steampowered.com/app/2186680/",
+          "original_price": 59.99,
+          "final_price": 14.99,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/311210/capsule_231x87.jpg?t=1780963650",
+          "store_url": "https://store.steampowered.com/app/311210/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -829,6 +817,18 @@
           "type": "app"
         },
         {
+          "id": "3164500",
+          "name": "Schedule I",
+          "discount_percent": 40,
+          "original_price": 19.99,
+          "final_price": 11.99,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3164500/header.jpg?t=1798107365",
+          "store_url": "https://store.steampowered.com/app/3164500/",
+          "expires_at": 1799085600,
+          "source": "featured",
+          "type": "app"
+        },
+        {
           "id": "2138330",
           "name": "Cyberpunk 2077: Phantom Liberty",
           "discount_percent": 40,
@@ -836,18 +836,6 @@
           "final_price": 17.99,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2138330/3d2b6a051a7e2fc4ff654d95d6876c24d6dda13d/capsule_231x87.jpg?t=1794474915",
           "store_url": "https://store.steampowered.com/app/2138330/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "1643320",
-          "name": "S.T.A.L.K.E.R. 2: Heart of Chornobyl",
-          "discount_percent": 40,
-          "original_price": 59.99,
-          "final_price": 35.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1643320/290a107e6d65baf58523dfce8bc1d8310a2ee938/capsule_231x87.jpg?t=1797411860",
-          "store_url": "https://store.steampowered.com/app/1643320/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -877,6 +865,18 @@
           "type": "app"
         },
         {
+          "id": "108600",
+          "name": "Project Zomboid",
+          "discount_percent": 33,
+          "original_price": 24.99,
+          "final_price": 16.74,
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/108600/capsule_231x87.jpg?t=1794338497",
+          "store_url": "https://store.steampowered.com/app/108600/",
+          "expires_at": null,
+          "source": "deep",
+          "type": "app"
+        },
+        {
           "id": "2651280",
           "name": "Marvel's Spider-Man 2",
           "discount_percent": 33,
@@ -884,18 +884,6 @@
           "final_price": 40.19,
           "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2651280/379bd114fe5c23850555d1eb67fa8ac996bf702b/capsule_231x87.jpg?t=1763569811",
           "store_url": "https://store.steampowered.com/app/2651280/",
-          "expires_at": null,
-          "source": "deep",
-          "type": "app"
-        },
-        {
-          "id": "3156770",
-          "name": "Witchfire",
-          "discount_percent": 30,
-          "original_price": 39.99,
-          "final_price": 27.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3156770/8534175074606b4c36191d3446d10d5e377dc6c3/capsule_231x87.jpg?t=1796999425",
-          "store_url": "https://store.steampowered.com/app/3156770/",
           "expires_at": null,
           "source": "deep",
           "type": "app"
@@ -942,10 +930,10 @@
           "discount_percent": 30,
           "original_price": 69.99,
           "final_price": 48.99,
-          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2288340/f72b0d0ef7d7beed96998f1ac0bdfb788a01845f/capsule_231x87.jpg?t=1797977575",
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2288340/13dea8084135fd130605b78189c82e39bf944c35/header.jpg?t=1797977575",
           "store_url": "https://store.steampowered.com/app/2288340/",
-          "expires_at": null,
-          "source": "deep",
+          "expires_at": 1799085600,
+          "source": "featured",
           "type": "app"
         },
         {
@@ -956,6 +944,18 @@
           "final_price": 48.99,
           "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4435490/0c492be3204835d71e8b454b6eb1817f8ff68c0d/header.jpg?t=1797360964",
           "store_url": "https://store.steampowered.com/app/4435490/",
+          "expires_at": 1799085600,
+          "source": "featured",
+          "type": "app"
+        },
+        {
+          "id": "5099290",
+          "name": "Dub Night Live",
+          "discount_percent": 25,
+          "original_price": 2.99,
+          "final_price": 2.24,
+          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/5099290/3e685d2a2a8486df03dd001edf581a792597ff5a/header.jpg?t=1798771291",
+          "store_url": "https://store.steampowered.com/app/5099290/",
           "expires_at": 1799085600,
           "source": "featured",
           "type": "app"
@@ -1038,10 +1038,10 @@
           "discount_percent": 20,
           "original_price": 19.99,
           "final_price": 15.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1799840/1a209734951f53b019ec9fa03f835def14f2a968/header.jpg?t=1797529311",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1799840/a6f01f7863ee0be19fa710061f41799b84c1f371/capsule_231x87.jpg?t=1797529311",
           "store_url": "https://store.steampowered.com/app/1799840/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1074,10 +1074,10 @@
           "discount_percent": 20,
           "original_price": 39.99,
           "final_price": 31.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1203620/731368301f231d622bd0b1e34afd2afcd86a1dcf/header.jpg?t=1797346238",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1203620/8af4416eb10538ba60047c325789ded4c7f02681/capsule_231x87.jpg?t=1797346238",
           "store_url": "https://store.steampowered.com/app/1203620/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
@@ -1086,10 +1086,10 @@
           "discount_percent": 20,
           "original_price": 69.99,
           "final_price": 55.99,
-          "header_image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/236f3814be7a97d86831800691b6096d449222a8/header.jpg?t=1798107232",
+          "header_image": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3321460/9fef3b5648defc30432d4b3221296350354b8742/capsule_231x87.jpg?t=1798107232",
           "store_url": "https://store.steampowered.com/app/3321460/",
-          "expires_at": 1799085600,
-          "source": "featured",
+          "expires_at": null,
+          "source": "deep",
           "type": "app"
         },
         {
